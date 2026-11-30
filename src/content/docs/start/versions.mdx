@@ -1,75 +1,73 @@
 ---
 title: Which version you are running
-description: The published Chrome Web Store build is 1.0.13 from April 2025. This documentation describes the 1.7.5.8 source tree, which has not been published. Here is exactly what that means for you.
+description: Evidence-backed distinction between the live Universe Web Wallet (wallet.bitcoinuniverse.io), the live Chrome Web Store build (1.0.13), the 2.0.1 store review candidate, and the 1.7.5.8 Screen Atlas snapshot.
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: docs/STORE-LISTING.md, docs/PUBLIC-CAPABILITY-SUMMARY.json
 lifecycle: experimental
-lastVerified: 2026-09-01
+lastVerified: 2026-11-30
 ---
 
 import { Aside } from '@astrojs/starlight/components';
 import snapshot from '../../../../capability-snapshot.json';
 
-There are two version numbers in play, and confusing them is the easiest way to be misled by this
-site. This page exists so that you cannot be.
+There are multiple wallet surfaces and version numbers in play. This page separates what is live
+for users today from what is under store review and what this site's Screen Atlas was captured
+against. For the complete cross-surface hub covering Web Wallet, Chrome Extension, and Shielded
+Wallet, also see [Universe Wallet on docs.bitcoinuniverse.io](https://docs.bitcoinuniverse.io/products/wallet/versions/).
 
-## The two numbers
+## Live surfaces and documented builds (verified 2026-11-30)
 
-| | Published to users | Described here |
-| --- | --- | --- |
-| Version | 1.0.13 | {snapshot.walletVersion} |
-| Date | 15 April 2025 | Not published |
-| Where | Chrome Web Store item `fjalkkkbjffhgdoheannkodafhemfdba` | The `bitcoinuniverseio/wallet` source tree |
-| Zcash support | Predates it entirely | Present in source |
-| Protocol operations authorized | Not verifiable from this source tree | {snapshot.supportedProtocolCount} of {snapshot.protocolCount} |
+| Surface / Track | Version / Release | Status | Where verified |
+| --- | --- | --- | --- |
+| **Universe Web Wallet** | Commit `1b9570262cdd` (2026-11-30) | **Live** (Bitcoin mainnet, extension-free) | [wallet.bitcoinuniverse.io/release.json](https://wallet.bitcoinuniverse.io/release.json) |
+| **Universe Bitcoin Wallet (Chrome Web Store)** | **1.0.13** (15 April 2025) | **Live** on Chrome Web Store | Chrome Web Store item `fjalkkkbjffhgdoheannkodafhemfdba` |
+| **Universe Bitcoin Wallet (2.0.1 candidate)** | **2.0.1** (commit `b6bae0a1`) | **Submitted (`PENDING_REVIEW`)** | Chrome Web Store API v2 submission (not publicly live until Google review completes) |
+| **Screen Atlas and simulator snapshot on this site** | **{snapshot.walletVersion}** | Historical source snapshot (`{snapshot.supportedProtocolCount}` of `{snapshot.protocolCount}` protocols authorized in committed baseline) | `bitcoinuniverseio/wallet` source snapshot |
 
 <Aside type="danger" title="What this means for you">
-If you installed Universe Wallet from the Chrome Web Store, you are running 1.0.13. Screens described
-on this site may not exist in your build, may be laid out differently, or may behave differently.
-Where this documentation and your wallet disagree, **your wallet is correct**. Never take an action
-because a page here says a screen should be there.
+If you installed Universe Bitcoin Wallet from the Chrome Web Store today, you are running **1.0.13**
+until Google completes review of **2.0.1**. Screens shown in this site's Screen Atlas and simulator
+were captured against the {snapshot.walletVersion} source snapshot and may differ from 1.0.13 or
+2.0.1. Where documentation and your installed wallet disagree, **your wallet is correct**. For an
+extension-free live Bitcoin mainnet wallet today, use [Universe Web Wallet](https://wallet.bitcoinuniverse.io/).
 </Aside>
 
-## Why 1.7.5.8 is not published
+## Evolution from the 1.7.5.8 snapshot to 2.0.1
 
-Two independent blockers were recorded in the product's release ledger. One is closed, one is not.
+Earlier versions of this page recorded two blockers against `1.7.5.8`: release authorization and an
+unavailable Chrome Web Store publishing credential. Both historical notes have since changed:
 
-1. **No authorized artifact existed.** This closed on 30 August 2026. A qualification campaign scoped
-   to Zerdinals and ZRunes completed against one candidate commit, every release gate passed, and an
-   authorization was produced covering thirteen operations across those two protocols and nothing
-   else.
-2. **The Chrome Web Store publishing credential is not available to the repository.** This still
-   blocks submission. Nothing can be submitted regardless of readiness.
+1. **Historical `1.7.5.8` snapshot:** Remains the exact pinned snapshot backing this site's Screen
+   Atlas and interactive journeys until regenerated from a publicly released 2.0.x build.
+2. **Chrome Web Store API v2 publishing:** Automated publishing credentials were configured and
+   **Universe Bitcoin Wallet 2.0.1** was submitted to Google Chrome Web Store review
+   (`PENDING_REVIEW`). It is not yet publicly available to store users until review succeeds.
+3. **Universe Web Wallet:** Shipped live at [https://wallet.bitcoinuniverse.io/](https://wallet.bitcoinuniverse.io/)
+   for desktop and mobile browsers without requiring an extension install.
 
-So an artifact that could be published exists, and it has not been published. Until it is, the wallet
-people actually have installed is the April 2025 build.
+## Why committed source baselines authorize nothing
 
-## Why the committed source authorizes nothing
+The baseline committed in the `bitcoinuniverseio/wallet` repository (both `{snapshot.walletVersion}`
+captured here and the `2.0.0` `PUBLIC-CAPABILITY-SUMMARY.json` baseline) reports **`0` authorized
+protocols** on purpose.
 
-The number above says {snapshot.supportedProtocolCount} of {snapshot.protocolCount}, and that is not an
-outage or an oversight.
-
-Authorization is not written into the source. It is attached at release time to one exact build, from
-externally verified evidence covering the wallet, the API, the indexer, the network, confirmation, and
-reconciliation. The baseline committed in the repository therefore authorizes nothing on purpose, so
-that no build can inherit a claim it did not earn.
-
-The consequence for reading this site: a page describing a protocol action is describing a screen that
-exists, not a screen that will work for you. See
+Authorization is never hard-coded into the source branch. It is attached at release time to one
+exact artifact after end-to-end verification covering the wallet, API, indexer, confirmation policy,
+and reconciliation. If an unauthorized build is run directly, Send reports `"This build cannot send"`
+and provider signing fails closed. See
 [What this release authorizes](/docs-wallet/assets/support-state) and
 [Why an action is unavailable](/docs-wallet/assets/why-unavailable).
 
 ## How to check your own build
 
-1. Open the extension.
-2. Go to **Settings**, then **About**.
-3. Read the version shown there.
+1. For the Chrome extension: open the extension, go to **Settings**, then **About**, and read the version shown there.
+2. For Universe Web Wallet: inspect [https://wallet.bitcoinuniverse.io/release.json](https://wallet.bitcoinuniverse.io/release.json).
 
-That number, and the screens you can actually reach, are the authoritative answer for you.
+That live build version, and the screens you can actually reach, are always the authoritative answer for you.
 
 ## What this site does with that
 
-Every page carries a footer stating the release it was checked against and the date it was checked.
-Anything that could not be verified in the {snapshot.walletVersion} source is stated as unavailable
-rather than described. The things that fell into that category are listed on
-[Known limitations](/docs-wallet/reference/known-limitations).
+Every page carries provenance metadata stating the source snapshot and verification date. Anything
+that could not be verified in source is stated as unavailable rather than described. See
+[Known limitations](/docs-wallet/reference/known-limitations) and the
+[portal version matrix](https://docs.bitcoinuniverse.io/products/wallet/versions/).
