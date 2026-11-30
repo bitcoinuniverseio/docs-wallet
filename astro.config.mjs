@@ -102,7 +102,7 @@ export default defineConfig({
           tag: 'meta',
           attrs: {
             property: 'og:image',
-            content: 'https://bitcoinuniverseio.github.io/docs-wallet/social-card.svg',
+            content: 'https://bitcoinuniverseio.github.io/docs-wallet/social-card.png',
           },
         },
         { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary_large_image' } },
