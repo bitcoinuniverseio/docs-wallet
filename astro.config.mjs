@@ -102,7 +102,7 @@ export default defineConfig({
           tag: 'meta',
           attrs: {
             property: 'og:image',
-            content: 'https://bitcoinuniverseio.github.io/docs-wallet/social-card.svg',
+            content: 'https://bitcoinuniverseio.github.io/docs-wallet/social-card.png',
           },
         },
         { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary_large_image' } },
@@ -130,6 +130,7 @@ export default defineConfig({
             { label: 'Back up your recovery phrase', slug: 'start/back-up' },
             { label: 'Receive for the first time', slug: 'start/first-receive' },
             { label: 'Send for the first time', slug: 'start/first-send' },
+            { label: 'Universe Web Wallet', slug: 'start/web-wallet' },
           ],
         },
         {
