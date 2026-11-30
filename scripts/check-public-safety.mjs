@@ -18,6 +18,7 @@ const ALLOWED_HOSTS = new Set([
   'bitcoinuniverse.io',
   'docs.bitcoinuniverse.io',
   'inscribe.bitcoinuniverse.io',
+  'wallet.bitcoinuniverse.io',
   'github.com',
   'bitcoinuniverseio.github.io',
   'chromewebstore.google.com',
