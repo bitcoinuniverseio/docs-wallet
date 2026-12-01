@@ -1,49 +1,51 @@
 ---
 title: Which version you are running
-description: Evidence-backed distinction between the live Universe Web Wallet (wallet.bitcoinuniverse.io), the live Chrome Web Store build (1.0.13), the 2.0.1 store review candidate, and the 1.7.5.8 Screen Atlas snapshot.
+description: Evidence-backed distinction between the live Universe Web Wallet (wallet.bitcoinuniverse.io), the live Chrome Web Store build (2.0.2), and the 1.7.5.8 Screen Atlas snapshot.
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: docs/STORE-LISTING.md, docs/PUBLIC-CAPABILITY-SUMMARY.json
 lifecycle: experimental
-lastVerified: 2026-11-30
+lastVerified: 2026-12-01
 ---
 
 import { Aside } from '@astrojs/starlight/components';
 import snapshot from '../../../../capability-snapshot.json';
 
 There are multiple wallet surfaces and version numbers in play. This page separates what is live
-for users today from what is under store review and what this site's Screen Atlas was captured
-against. For the complete cross-surface hub covering Web Wallet, Chrome Extension, and Shielded
-Wallet, also see [Universe Wallet on docs.bitcoinuniverse.io](https://docs.bitcoinuniverse.io/products/wallet/versions/).
+for users today from what this site's Screen Atlas was captured against. For the complete
+cross-surface hub covering Web Wallet, Chrome Extension, and Shielded Wallet, also see
+[Universe Wallet on docs.bitcoinuniverse.io](https://docs.bitcoinuniverse.io/products/wallet/versions/).
 
-## Live surfaces and documented builds (verified 2026-11-30)
+## Live surfaces and documented builds (verified 2026-12-01)
 
 | Surface / Track | Version / Release | Status | Where verified |
 | --- | --- | --- | --- |
-| **Universe Web Wallet** | Commit `1b9570262cdd` (2026-11-30) | **Live** (Bitcoin mainnet, extension-free) | [wallet.bitcoinuniverse.io/release.json](https://wallet.bitcoinuniverse.io/release.json) |
-| **Universe Bitcoin Wallet (Chrome Web Store)** | **1.0.13** (15 April 2025) | **Live** on Chrome Web Store | Chrome Web Store item `fjalkkkbjffhgdoheannkodafhemfdba` |
-| **Universe Bitcoin Wallet (2.0.1 candidate)** | **2.0.1** (commit `b6bae0a1`) | **Submitted (`PENDING_REVIEW`)** | Chrome Web Store API v2 submission (not publicly live until Google review completes) |
+| **Universe Web Wallet** | Commit `4b46bbcf0a1b` (2026-12-01) | **Live** (Bitcoin mainnet, extension-free, 11 A2A skills) | [wallet.bitcoinuniverse.io/release.json](https://wallet.bitcoinuniverse.io/release.json) |
+| **Universe Bitcoin Wallet (Chrome Web Store)** | **2.0.2** (2026-12-01) | **Live** on Chrome Web Store | Chrome Web Store item `fjalkkkbjffhgdoheannkodafhemfdba` |
 | **Screen Atlas and simulator snapshot on this site** | **{snapshot.walletVersion}** | Historical source snapshot (`{snapshot.supportedProtocolCount}` of `{snapshot.protocolCount}` protocols authorized in committed baseline) | `bitcoinuniverseio/wallet` source snapshot |
 
-<Aside type="danger" title="What this means for you">
-If you installed Universe Bitcoin Wallet from the Chrome Web Store today, you are running **1.0.13**
-until Google completes review of **2.0.1**. Screens shown in this site's Screen Atlas and simulator
-were captured against the {snapshot.walletVersion} source snapshot and may differ from 1.0.13 or
-2.0.1. Where documentation and your installed wallet disagree, **your wallet is correct**. For an
-extension-free live Bitcoin mainnet wallet today, use [Universe Web Wallet](https://wallet.bitcoinuniverse.io/).
+<Aside type="note" title="What this means for you">
+If you installed Universe Bitcoin Wallet from the Chrome Web Store today, you are running **2.0.2**
+(upgrading from historical 1.0.13). Screens shown in this site's Screen Atlas and simulator were
+captured against the {snapshot.walletVersion} source snapshot and may differ from 2.0.2. Where
+documentation and your installed wallet disagree, **your wallet is correct**. For an extension-free
+live Bitcoin mainnet wallet on desktop or mobile Safari today, use
+[Universe Web Wallet](https://wallet.bitcoinuniverse.io/).
 </Aside>
 
-## Evolution from the 1.7.5.8 snapshot to 2.0.1
+## Evolution from the 1.7.5.8 snapshot to 2.0.2
 
 Earlier versions of this page recorded two blockers against `1.7.5.8`: release authorization and an
 unavailable Chrome Web Store publishing credential. Both historical notes have since changed:
 
 1. **Historical `1.7.5.8` snapshot:** Remains the exact pinned snapshot backing this site's Screen
-   Atlas and interactive journeys until regenerated from a publicly released 2.0.x build.
-2. **Chrome Web Store API v2 publishing:** Automated publishing credentials were configured and
-   **Universe Bitcoin Wallet 2.0.1** was submitted to Google Chrome Web Store review
-   (`PENDING_REVIEW`). It is not yet publicly available to store users until review succeeds.
+   Atlas and interactive journeys until regenerated from a 2.0.x build.
+2. **Chrome Web Store API v2 publishing:** Automated keyless publishing was configured and
+   **Universe Bitcoin Wallet 2.0.2** passed Google Chrome Web Store review and is now publicly live
+   on item `fjalkkkbjffhgdoheannkodafhemfdba`.
 3. **Universe Web Wallet:** Shipped live at [https://wallet.bitcoinuniverse.io/](https://wallet.bitcoinuniverse.io/)
-   for desktop and mobile browsers without requiring an extension install.
+   for desktop and mobile browsers without requiring an extension install, including the Asset
+   Command Center, strict BIP-321 payment URIs, non-secret diagnostics export, and 11 deterministic
+   agent skills (`/.well-known/agent-card.json`).
 
 ## Why committed source baselines authorize nothing
 
