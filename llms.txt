@@ -6,9 +6,9 @@
 
 ## Facts that govern every claim on this site
 
-- Documented version: Universe Wallet 1.7.5.8, from the source tree.
-- Published version: 1.0.13, on the Chrome Web Store since 2025-04-15.
-- 1.7.5.8 has NOT been submitted or published.
+- Screen Atlas documented baseline: Universe Wallet 1.7.5.8, from the historical screen snapshot.
+- Published Chrome Web Store version: 2.0.2 (item fjalkkkbjffhgdoheannkodafhemfdba, live on Chrome Web Store).
+- Live Web Wallet: https://wallet.bitcoinuniverse.io/ (self-custody browser wallet with 11 deterministic A2A skills at /.well-known/agent-card.json).
 - Protocol authorization in the committed baseline: 0 of 42 protocols.
 - No protocol operation is available in any released build. Ordinary Bitcoin sending is also gated.
 - There is no fee bump, no speed up, and no child-pays-for-parent flow anywhere in the product.

@@ -58,9 +58,9 @@ lines.push('> and puts a readable account of every signature in front of the use
 lines.push('');
 lines.push('## Facts that govern every claim on this site');
 lines.push('');
-lines.push(`- Documented version: Universe Wallet ${snapshot.walletVersion}, from the source tree.`);
-lines.push('- Published version: 1.0.13, on the Chrome Web Store since 2025-04-15.');
-lines.push(`- ${snapshot.walletVersion} has NOT been submitted or published.`);
+lines.push(`- Screen Atlas documented baseline: Universe Wallet ${snapshot.walletVersion}, from the historical screen snapshot.`);
+lines.push('- Published Chrome Web Store version: 2.0.2 (item fjalkkkbjffhgdoheannkodafhemfdba, live on Chrome Web Store).');
+lines.push('- Live Web Wallet: https://wallet.bitcoinuniverse.io/ (self-custody browser wallet with 11 deterministic A2A skills at /.well-known/agent-card.json).');
 lines.push(
   `- Protocol authorization in the committed baseline: ${snapshot.supportedProtocolCount} of ${snapshot.protocolCount} protocols.`,
 );
@@ -97,18 +97,21 @@ lines.push('');
 
 const output = lines.join('\n');
 const target = join(root, 'llms.txt');
+const publicTarget = join(root, 'public', 'llms.txt');
 
 if (process.argv.includes('--check')) {
   // Compared with line endings normalised, so a Windows checkout does not
   // report a file as stale when only its line endings differ.
   const normalise = (text) => text.split('\r\n').join('\n');
   const current = readFileSync(target, 'utf8');
-  if (normalise(current) !== normalise(output)) {
-    process.stderr.write('llms.txt is stale. Run `node scripts/generate-llms.mjs`.\n');
+  const publicCurrent = readFileSync(publicTarget, 'utf8');
+  if (normalise(current) !== normalise(output) || normalise(publicCurrent) !== normalise(output)) {
+    process.stderr.write('llms.txt or public/llms.txt is stale. Run `node scripts/generate-llms.mjs`.\n');
     process.exit(1);
   }
-  process.stdout.write('llms.txt is current.\n');
+  process.stdout.write('llms.txt and public/llms.txt are current.\n');
 } else {
   writeFileSync(target, output);
-  process.stdout.write(`Wrote llms.txt with ${pages.length} pages.\n`);
+  writeFileSync(publicTarget, output);
+  process.stdout.write(`Wrote llms.txt and public/llms.txt with ${pages.length} pages.\n`);
 }

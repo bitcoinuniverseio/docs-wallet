@@ -6,9 +6,9 @@
 
 ## Facts that govern every claim on this site
 
-- Documented version: Universe Wallet 1.7.5.8, from the source tree.
-- Published version: 1.0.13, on the Chrome Web Store since 2025-04-15.
-- 1.7.5.8 has NOT been submitted or published.
+- Screen Atlas documented baseline: Universe Wallet 1.7.5.8, from the historical screen snapshot.
+- Published Chrome Web Store version: 2.0.2 (item fjalkkkbjffhgdoheannkodafhemfdba, live on Chrome Web Store).
+- Live Web Wallet: https://wallet.bitcoinuniverse.io/ (self-custody browser wallet with 11 deterministic A2A skills at /.well-known/agent-card.json).
 - Protocol authorization in the committed baseline: 0 of 42 protocols.
 - No protocol operation is available in any released build. Ordinary Bitcoin sending is also gated.
 - There is no fee bump, no speed up, and no child-pays-for-parent flow anywhere in the product.
@@ -26,7 +26,8 @@
 - [Import an existing wallet](https://bitcoinuniverseio.github.io/docs-wallet/start/import-a-wallet): Bring a wallet in from a recovery phrase or a private key, including the derivation-path presets for Unisat, Sparrow, Xverse, and Ordinals Wallet.
 - [Install](https://bitcoinuniverseio.github.io/docs-wallet/start/install): Where the real extension is, which browsers can run it, which permissions it asks for, and how to check that what you installed is what you meant to install.
 - [Holding your own keys](https://bitcoinuniverseio.github.io/docs-wallet/start/self-custody): What self-custody actually transfers to you, the four irreversible facts it creates, and the habits that keep it survivable.
-- [Which version you are running](https://bitcoinuniverseio.github.io/docs-wallet/start/versions): The published Chrome Web Store build is 1.0.13 from April 2025. This documentation describes the 1.7.5.8 source tree, which has not been published. Here is exactly what that means for you.
+- [Which version you are running](https://bitcoinuniverseio.github.io/docs-wallet/start/versions): Evidence-backed distinction between the live Universe Web Wallet (wallet.bitcoinuniverse.io), the live Chrome Web Store build (2.0.2), and the 1.7.5.8 Screen Atlas snapshot.
+- [Universe Web Wallet](https://bitcoinuniverseio.github.io/docs-wallet/start/web-wallet): The extension-free Universe Web Wallet and Universe Shielded Wallet, why they are not yet available, how they differ from the extension, and what a wallet stored in a browser page can lose.
 - [What Universe Wallet is](https://bitcoinuniverseio.github.io/docs-wallet/start/what-this-is): A self-custody browser extension for Bitcoin, Dogecoin, Zcash, and Fractal Bitcoin, built so that coins carrying digital artifacts never fund an ordinary payment.
 
 ## How it works
@@ -48,8 +49,9 @@
 - [Coin control](https://bitcoinuniverseio.github.io/docs-wallet/tasks/coin-control): Where manual coin selection actually exists in this build, what the locked-coins and coin-health screens show, and what is not available.
 - [Connect an application](https://bitcoinuniverseio.github.io/docs-wallet/tasks/connect-an-application): Approve a site's connection request, choose the idle window, and check the one line on the screen that a hostile page cannot forge.
 - [Hardware wallets](https://bitcoinuniverseio.github.io/docs-wallet/tasks/hardware-wallet): Keystone is the one hardware integration present in this build. Ledger and Trezor are shown as coming soon and cannot be connected.
+- [Inspect a Lightning invoice](https://bitcoinuniverseio.github.io/docs-wallet/tasks/inspect-lightning-invoice): Read invoice details without sending a payment.
 - [Locking and passwords](https://bitcoinuniverseio.github.io/docs-wallet/tasks/lock-and-password): What the password actually protects, how to set the auto-lock window, and what changing a password does and does not do.
-- [Manage connections](https://bitcoinuniverseio.github.io/docs-wallet/tasks/manage-connections): See every site that can reach the wallet, what each one can read, when it was last used, and how to end one or all of them.
+- [Manage connections](https://bitcoinuniverseio.github.io/docs-wallet/tasks/manage-connections): Identify connected sites by origin and chain, read the displayed connection state, and verify that revocation was saved.
 - [Receive](https://bitcoinuniverseio.github.io/docs-wallet/tasks/receive): Get an address, create a payment request with an amount and a note, and understand what appears while a payment is still unconfirmed.
 - [Review a PSBT](https://bitcoinuniverseio.github.io/docs-wallet/tasks/review-a-psbt): How to read a partially signed transaction someone else built, which sighash flags change what you are agreeing to, and when to refuse outright.
 - [Review a transaction](https://bitcoinuniverseio.github.io/docs-wallet/tasks/review-a-transaction): How to read the approval screen in the order it is built, the four lines that matter most, and the ones that should make you reject.
@@ -67,7 +69,7 @@
 - [What this release authorizes](https://bitcoinuniverseio.github.io/docs-wallet/assets/support-state): The generated answer to which protocol operations Universe Wallet 1.7.5.8 authorizes, and why the number is what it is.
 - [What a digital artifact is](https://bitcoinuniverseio.github.io/docs-wallet/assets/what-a-digital-artifact-is): How an inscription, a token balance, and a rare satoshi actually exist on Bitcoin, and why that makes them fragile in an ordinary wallet.
 - [Why an action is unavailable](https://bitcoinuniverseio.github.io/docs-wallet/assets/why-unavailable): What the unavailable screen means, what it is not, and the list of things that will not change it.
-- [Zcash market listings](https://bitcoinuniverseio.github.io/docs-wallet/assets/zcash-market-listings): What a Zerdinal listing signature commits you to, why the approval can be blocked outright, and why cancelling a listing is only advisory.
+- [Zcash market listings](https://bitcoinuniverseio.github.io/docs-wallet/assets/zcash-market-listings): Review Zerdinal listings and full token lots with exact total prices, clear quantities, and a separate purchase approval.
 
 ## Safety
 
