@@ -4,39 +4,40 @@ description: What changed between the wallet builds this documentation can verif
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: docs/PRODUCTION-RELEASE-1.7.5.4.md, docs/PRODUCTION-RELEASE-1.7.5.5.md, docs/PRODUCTION-READINESS-1.7.5.6.md
 lifecycle: experimental
-lastVerified: 2026-12-01
+lastVerified: 2026-12-02
 ---
 
 import { Aside } from '@astrojs/starlight/components';
 import snapshot from '../../../../capability-snapshot.json';
 
-<Aside type="note" title="Chrome Web Store 2.0.2 live; Web Wallet live at 4b46bbcf0a1b">
-Chrome Web Store item `fjalkkkbjffhgdoheannkodafhemfdba` now serves **2.0.2** publicly (upgrading
-from historical 1.0.13). Separately, **Universe Web Wallet** is live at
-[wallet.bitcoinuniverse.io](https://wallet.bitcoinuniverse.io/) (commit `4b46bbcf0a1b`) with the
-Asset Command Center, strict BIP-321 payment URI support, non-secret diagnostics export, and 11
-deterministic agent skills at `/.well-known/agent-card.json`. See
+<Aside type="note" title="Chrome Web Store 2.0.3 live; Web Wallet live at 313eae725cdc">
+Chrome Web Store item `fjalkkkbjffhgdoheannkodafhemfdba` now serves **2.0.3** publicly (upgrading
+from historical 1.0.13 and 2.0.2). Separately, **Universe Web Wallet** is live at
+[wallet.bitcoinuniverse.io](https://wallet.bitcoinuniverse.io/) (commit `313eae725cdc`) with the
+Asset Command Center, strict BIP-321 payment URI support, non-secret diagnostics export,
+confirmation-backed settlement verification, and 11 documented agent skills (10 callable over
+`uww-broker/1`) at `/.well-known/agent-card.json`. See
 [Which version you are running](/docs-wallet/start/versions) and the
 [Universe Wallet hub](https://docs.bitcoinuniverse.io/products/wallet/).
 </Aside>
 
-## What is live today (2026-12-01)
+## What is live today (2026-12-02)
 
 | Surface | Version / Release | Date | Where |
 | --- | --- | --- | --- |
-| Universe Web Wallet | Commit `4b46bbcf0a1b` (11 A2A skills) | 1 December 2026 | [wallet.bitcoinuniverse.io](https://wallet.bitcoinuniverse.io/) |
-| Universe Bitcoin Wallet (Chrome extension) | 2.0.2 | 1 December 2026 | Chrome Web Store item `fjalkkkbjffhgdoheannkodafhemfdba` |
+| Universe Web Wallet | Commit `313eae725cdc` (11 documented / 10 broker-callable skills) | 2 December 2026 | [wallet.bitcoinuniverse.io](https://wallet.bitcoinuniverse.io/) |
+| Universe Bitcoin Wallet (Chrome extension) | 2.0.3 | 1 December 2026 | Chrome Web Store item `fjalkkkbjffhgdoheannkodafhemfdba` |
 
 ## What exists as historical snapshots and baselines
 
 | Version | State |
 | --- | --- |
-| 2.0.2 | Publicly live on Chrome Web Store (note: committed baseline keeps `0` of `43` protocols authorized until exact-SHA `signet-journeys` qualification runs). |
-| 2.0.0 / 2.0.1 | Earlier 2.0 store submissions superseded by 2.0.2. |
+| 2.0.3 | Publicly live on Chrome Web Store (committed baseline keeps `0` of `43` protocols authorized until exact-SHA `signet-journeys` qualification runs). |
+| 2.0.0 / 2.0.1 / 2.0.2 | Earlier 2.0 store submissions superseded by 2.0.3. |
 | {snapshot.walletVersion} | Historical source snapshot backing this site's Screen Atlas and simulator (`{snapshot.supportedProtocolCount}` of `{snapshot.protocolCount}` protocols authorized in baseline). |
 | 1.7.5.6 | Historical readiness record (`BLOCKED`). |
 | 1.7.5.5, 1.7.5.4 | Historical tagged release records. |
-| 1.0.13 | Retired 2025 Chrome Web Store release superseded by 2.0.2. |
+| 1.0.13 | Retired 2025 Chrome Web Store release superseded by 2.0.3. |
 
 Candidate builds are published as pre-releases on the
 [wallet releases page](https://github.com/bitcoinuniverseio/wallet/releases), named by their exact
@@ -47,7 +48,7 @@ commit. A pre-release is a candidate that has been built, not a build that has b
 On 30 August 2026, a campaign scoped to Zordinals (then Zerdinals) and ZRunes completed against a
 single candidate commit (`d81346dd`). That historical qualification was superseded by the 2.0
 release track and does not authorize 2.0. Chrome Web Store publishing automation has been
-established via keyless API v2, and **2.0.2** is now publicly live on the Chrome Web Store.
+established via keyless API v2, and **2.0.3** is now publicly live on the Chrome Web Store.
 
 ## What changed in {snapshot.walletVersion} that is visible to a user
 
