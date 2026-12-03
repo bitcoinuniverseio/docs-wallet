@@ -59,7 +59,7 @@ lines.push('');
 lines.push('## Facts that govern every claim on this site');
 lines.push('');
 lines.push(`- Screen Atlas documented baseline: Universe Wallet ${snapshot.walletVersion}, from the historical screen snapshot.`);
-lines.push('- Published Chrome Web Store version: 2.0.3 (item fjalkkkbjffhgdoheannkodafhemfdba, live on Chrome Web Store).');
+lines.push('- Published Chrome Web Store version: 2.0.7 (item fjalkkkbjffhgdoheannkodafhemfdba, live on Chrome Web Store; 2.0.8 submitted/pending review).');
 lines.push('- Live Web Wallet: https://wallet.bitcoinuniverse.io/ (self-custody browser wallet with 11 documented / 10 broker-callable skills at /.well-known/agent-card.json).');
 lines.push(
   `- Protocol authorization in the committed baseline: ${snapshot.supportedProtocolCount} of ${snapshot.protocolCount} protocols.`,
