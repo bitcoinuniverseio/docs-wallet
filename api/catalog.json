@@ -1,0 +1,675 @@
+{
+  "schemaVersion": "universe-docs-catalog-v1",
+  "walletVersion": "1.7.5.8",
+  "releaseCatalog": "api/releases.json",
+  "capabilities": "api/capabilities.json",
+  "journeys": "api/journeys.json",
+  "providerContract": "api/provider-contract.json",
+  "captures": {
+    "count": 57,
+    "walletVersion": "1.7.5.8",
+    "exportManifestSha256": "f25b3ac458f49cf7ef2435cfef9a9500135dc23a6d1c03ec0678aa2e41c6f17d"
+  },
+  "pages": [
+    {
+      "path": "404.html",
+      "markdown": "markdown/404.md",
+      "title": "Page not found | Universe Wallet",
+      "contentSha256": "9ffcebf681a5f47166af9148116d6989785fb99693b7c7fbcd24dd81e418ad43"
+    },
+    {
+      "path": "answer/index.html",
+      "markdown": "markdown/answer.md",
+      "title": "Answer Center | Universe Wallet",
+      "contentSha256": "113561968e655fd66390334a9f2953b1f2f356af2f16175d105f7ee6a8bafea1"
+    },
+    {
+      "path": "assets-and-protocols/dogecoin-marketplace/index.html",
+      "markdown": "markdown/assets-and-protocols/dogecoin-marketplace.md",
+      "title": "Redirecting to: /docs-wallet/assets/dogecoin-marketplace",
+      "contentSha256": "d4fb69858d4b0750f6b71e46e93d3c56b3525a9d904eabd1c336505062bcebdc"
+    },
+    {
+      "path": "assets-and-protocols/overview/index.html",
+      "markdown": "markdown/assets-and-protocols/overview.md",
+      "title": "Redirecting to: /docs-wallet/assets/support-state",
+      "contentSha256": "b61e5edf375bb2bb694d89eebe03e89383228cd5171db8d4fbb1c7d33c2066af"
+    },
+    {
+      "path": "assets-and-protocols/protected-outputs/index.html",
+      "markdown": "markdown/assets-and-protocols/protected-outputs.md",
+      "title": "Redirecting to: /docs-wallet/concepts/protected-outputs",
+      "contentSha256": "c67e1776295b59109e3aba3e5eecd6240d812fd026bb37bef629820a12e1f6b7"
+    },
+    {
+      "path": "assets-and-protocols/supported-protocols/index.html",
+      "markdown": "markdown/assets-and-protocols/supported-protocols.md",
+      "title": "Redirecting to: /docs-wallet/assets/protocol-registry",
+      "contentSha256": "e3f75704966328ba062718acb378263d911c41c1c7635d4c15d1d932d5fd5737"
+    },
+    {
+      "path": "assets-and-protocols/zcash-market-listings/index.html",
+      "markdown": "markdown/assets-and-protocols/zcash-market-listings.md",
+      "title": "Redirecting to: /docs-wallet/assets/zcash-market-listings",
+      "contentSha256": "24ee85627e3e80c5f8e27ec9ce1f827b97ab477914d610129a2008139c61228a"
+    },
+    {
+      "path": "assets/dogecoin-marketplace/index.html",
+      "markdown": "markdown/assets/dogecoin-marketplace.md",
+      "title": "Dogecoin marketplace | Universe Wallet",
+      "contentSha256": "b409780fb5bede1ed07001d0196366b5da5599448640edf91ffa0e1038ddcd82"
+    },
+    {
+      "path": "assets/media-and-performance/index.html",
+      "markdown": "markdown/assets/media-and-performance.md",
+      "title": "Media and large portfolios | Universe Wallet",
+      "contentSha256": "36bf736a491f6c31c29f3d550b215498e21ca44eb04095e64ee7739b627a90fe"
+    },
+    {
+      "path": "assets/protocol-registry/index.html",
+      "markdown": "markdown/assets/protocol-registry.md",
+      "title": "The protocol registry | Universe Wallet",
+      "contentSha256": "d148b282f0d51f808462617ae4e9c279c40ff4a26809c186f194d14a7ed783e3"
+    },
+    {
+      "path": "assets/support-state/index.html",
+      "markdown": "markdown/assets/support-state.md",
+      "title": "What this release authorizes | Universe Wallet",
+      "contentSha256": "e5668f8c6d9648d3dd7b74dee7516c80d10a7918a5a1df94687a316b443922ac"
+    },
+    {
+      "path": "assets/what-a-digital-artifact-is/index.html",
+      "markdown": "markdown/assets/what-a-digital-artifact-is.md",
+      "title": "What a digital artifact is | Universe Wallet",
+      "contentSha256": "58f7b71360ece98124f79b3d169a6b596d7d4d2d6f998c9ae105933102ac7569"
+    },
+    {
+      "path": "assets/why-unavailable/index.html",
+      "markdown": "markdown/assets/why-unavailable.md",
+      "title": "Why an action is unavailable | Universe Wallet",
+      "contentSha256": "7bb8b3cf7089cf26f2bdd833283f726beea102bf8864ebf0372ebed79bf18e37"
+    },
+    {
+      "path": "assets/zcash-market-listings/index.html",
+      "markdown": "markdown/assets/zcash-market-listings.md",
+      "title": "Zcash market listings | Universe Wallet",
+      "contentSha256": "2919db6223b7086f2450b13705bc1b062b86c093191ed2d681483866171a1a2c"
+    },
+    {
+      "path": "atlas/index.html",
+      "markdown": "markdown/atlas.md",
+      "title": "Screen Atlas | Universe Wallet",
+      "contentSha256": "2732990bb7f91e1101a77f04e95928485b86f6b5a30dbd97954f19e46ef67808"
+    },
+    {
+      "path": "concepts/address-types/index.html",
+      "markdown": "markdown/concepts/address-types.md",
+      "title": "Address types | Universe Wallet",
+      "contentSha256": "5724289bb778db6d85f9ce0f15c5a7f90140ed4f0e705fab49b5710f929d8aff"
+    },
+    {
+      "path": "concepts/addresses/index.html",
+      "markdown": "markdown/concepts/addresses.md",
+      "title": "Payment and asset addresses | Universe Wallet",
+      "contentSha256": "634b2282c19b7f520a51ae9ffbe0bb95c737d7ca8aa06f07b861d6a0ed53b3b3"
+    },
+    {
+      "path": "concepts/backup-and-recovery/index.html",
+      "markdown": "markdown/concepts/backup-and-recovery.md",
+      "title": "Backup and recovery | Universe Wallet",
+      "contentSha256": "43b5572883cd76eb6b99c4c5fdd1b9d80953ed7eafe9e5f0e798c5cca17534e0"
+    },
+    {
+      "path": "concepts/chains-and-networks/index.html",
+      "markdown": "markdown/concepts/chains-and-networks.md",
+      "title": "Chains and networks | Universe Wallet",
+      "contentSha256": "7d425938c38fefffd2813766d266cffb56fa6dda5e54510369e7597ad5a3b751"
+    },
+    {
+      "path": "concepts/confidence-marks/index.html",
+      "markdown": "markdown/concepts/confidence-marks.md",
+      "title": "Confidence marks | Universe Wallet",
+      "contentSha256": "3fa108f422f9b2016d60a01861de35520ddd79827b4de57de50a7c3e863e8866"
+    },
+    {
+      "path": "concepts/connections/index.html",
+      "markdown": "markdown/concepts/connections.md",
+      "title": "Connection permissions | Universe Wallet",
+      "contentSha256": "2c2dc1dc56a416e8c18a9953d26bec9c1b543aba59aa9728da9a295087019c8a"
+    },
+    {
+      "path": "concepts/inputs-outputs-fees/index.html",
+      "markdown": "markdown/concepts/inputs-outputs-fees.md",
+      "title": "Inputs, outputs, fees, change | Universe Wallet",
+      "contentSha256": "8266e224a0d74569711e5cef5239dadfedc22f5b414cb0219dcd07c4316a7f4e"
+    },
+    {
+      "path": "concepts/protected-outputs/index.html",
+      "markdown": "markdown/concepts/protected-outputs.md",
+      "title": "Protected outputs | Universe Wallet",
+      "contentSha256": "39266dd3de0882c96c0547e25a9ac9c914f86b46a966730bc3af15a72bb9e744"
+    },
+    {
+      "path": "concepts/what-a-signature-authorizes/index.html",
+      "markdown": "markdown/concepts/what-a-signature-authorizes.md",
+      "title": "What a signature authorizes | Universe Wallet",
+      "contentSha256": "be238b938f8c58f7127732859108c6f0f4b4a4c176795e9bdf9070981ff84b54"
+    },
+    {
+      "path": "developers/integration/index.html",
+      "markdown": "markdown/developers/integration.md",
+      "title": "Integrating with the wallet | Universe Wallet",
+      "contentSha256": "8833516be081b082231829333c6e02c7ca17717333953d94152e0e8499cd2a68"
+    },
+    {
+      "path": "developers/machine-readable/index.html",
+      "markdown": "markdown/developers/machine-readable.md",
+      "title": "Machine-readable documentation and MCP | Universe Wallet",
+      "contentSha256": "9903328d2ba73a93221b01bc725ff5ccd3d111a471457c317d42329ef042748a"
+    },
+    {
+      "path": "developers/provider-api/index.html",
+      "markdown": "markdown/developers/provider-api.md",
+      "title": "Provider API | Universe Wallet",
+      "contentSha256": "df5688af46eeff6adabfd1fe557210ed09dfaecdfb29734d02a95a3f53b4a549"
+    },
+    {
+      "path": "emergency/index.html",
+      "markdown": "markdown/emergency.md",
+      "title": "Emergency handbook | Universe Wallet",
+      "contentSha256": "40e5ddfce7132ad24449a0abdbd801223c1f787d913193f026914fc1fb367ca7"
+    },
+    {
+      "path": "getting-started/connect-hardware/index.html",
+      "markdown": "markdown/getting-started/connect-hardware.md",
+      "title": "Redirecting to: /docs-wallet/tasks/hardware-wallet",
+      "contentSha256": "59a1cedf7c5481fcc1e3baabf885b14c24740596b1026bd6ebccf0f96b4af635"
+    },
+    {
+      "path": "getting-started/create-a-wallet/index.html",
+      "markdown": "markdown/getting-started/create-a-wallet.md",
+      "title": "Redirecting to: /docs-wallet/start/create-a-wallet",
+      "contentSha256": "92affd02ed0c22faa99dccce98373cc7174116a7ea4755856013351ab2b7e52d"
+    },
+    {
+      "path": "getting-started/first-receive/index.html",
+      "markdown": "markdown/getting-started/first-receive.md",
+      "title": "Redirecting to: /docs-wallet/start/first-receive",
+      "contentSha256": "dd45375ed9821012fe37a0bea1b6a69a62941bceaeb8035fc1d295a3fe058076"
+    },
+    {
+      "path": "getting-started/first-send/index.html",
+      "markdown": "markdown/getting-started/first-send.md",
+      "title": "Redirecting to: /docs-wallet/start/first-send",
+      "contentSha256": "087b3ee82f8978efacb2da02e569f9e1605988e7c1c4c6ede2952bcbe3a81fef"
+    },
+    {
+      "path": "getting-started/import-a-wallet/index.html",
+      "markdown": "markdown/getting-started/import-a-wallet.md",
+      "title": "Redirecting to: /docs-wallet/start/import-a-wallet",
+      "contentSha256": "8700bee2c6a49f56c73bdf25e0ef61ce1f996146d7b86558a9f39a08e136677e"
+    },
+    {
+      "path": "getting-started/install/index.html",
+      "markdown": "markdown/getting-started/install.md",
+      "title": "Redirecting to: /docs-wallet/start/install",
+      "contentSha256": "eb68942647111575cf17279b7d092bf60b8571815f3f56f461a57a2e926a27ab"
+    },
+    {
+      "path": "help/faq/index.html",
+      "markdown": "markdown/help/faq.md",
+      "title": "Frequently asked questions | Universe Wallet",
+      "contentSha256": "b27deb8880c1e6032637ae7358c4cc02adc403670535d3f694eddf083c118330"
+    },
+    {
+      "path": "help/support/index.html",
+      "markdown": "markdown/help/support.md",
+      "title": "Support and reporting | Universe Wallet",
+      "contentSha256": "cd1af8c52751c42c6782c1412af2bdf42466636a165ce24855b49438ef294653"
+    },
+    {
+      "path": "help/troubleshooting/index.html",
+      "markdown": "markdown/help/troubleshooting.md",
+      "title": "Troubleshooting | Universe Wallet",
+      "contentSha256": "cbc177516792fff77bf9a9f9bee0bafec6ceae4a4deb8e4674d9c227da2a7e61"
+    },
+    {
+      "path": "index.html",
+      "markdown": "markdown/index.md",
+      "title": "Universe Wallet documentation | Universe Wallet",
+      "contentSha256": "e4a630db9fd6ef0ee61f56a9c91457ffae922a0c25aa95a91cb21b5e5234e432"
+    },
+    {
+      "path": "journeys/compromised-response/index.html",
+      "markdown": "markdown/journeys/compromised-response.md",
+      "title": "Respond to a suspected compromised wallet | Universe Wallet",
+      "contentSha256": "1530585179147c9c708225be32ed28f877af36d0a1832d76d288e30a74687e82"
+    },
+    {
+      "path": "journeys/connect-and-review/index.html",
+      "markdown": "markdown/journeys/connect-and-review.md",
+      "title": "Connect to a site and review requested access | Universe Wallet",
+      "contentSha256": "4a4944caa525db69661c27aae7d09bc4e7f7b2ede5f3028ac1d16b7a801b2b29"
+    },
+    {
+      "path": "journeys/create-a-wallet/index.html",
+      "markdown": "markdown/journeys/create-a-wallet.md",
+      "title": "Create a wallet and secure its recovery material | Universe Wallet",
+      "contentSha256": "fc001373e08b04d0ffe1a819891a519f9a65bf1485543db4dcb078404cb80bc1"
+    },
+    {
+      "path": "journeys/create-or-import/index.html",
+      "markdown": "markdown/journeys/create-or-import.md",
+      "title": "Choose between creating and importing | Universe Wallet",
+      "contentSha256": "60fc38553ee4dc52f7a19c7b73421581d648f938fa857350447924aad11c4840"
+    },
+    {
+      "path": "journeys/developer-first-connection/index.html",
+      "markdown": "markdown/journeys/developer-first-connection.md",
+      "title": "Complete a first developer connection using the simulated provider | Universe Wallet",
+      "contentSha256": "bb88a097eb419beb7cdfc5e028b67f3939b800317faccdc8f92f1e7ea7edff6f"
+    },
+    {
+      "path": "journeys/emergency-offline/index.html",
+      "markdown": "markdown/journeys/emergency-offline.md",
+      "title": "Save the emergency handbook for offline use | Universe Wallet",
+      "contentSha256": "55b146d7d440c4709047f3959b5d58172a800dc7ff959deb1885f3ac07882bdf"
+    },
+    {
+      "path": "journeys/identify-version/index.html",
+      "markdown": "markdown/journeys/identify-version.md",
+      "title": "Identify the installed wallet and the right documentation release | Universe Wallet",
+      "contentSha256": "064303f6211b9e45dbe6b153c3a2412e926f6db52c8663f3b8e9d81069f325d8"
+    },
+    {
+      "path": "journeys/import-safely/index.html",
+      "markdown": "markdown/journeys/import-safely.md",
+      "title": "Import a wallet safely | Universe Wallet",
+      "contentSha256": "1b7d878023eefe6ccff0fe3cc70076c9ebccabc126a21cc9568a2749654327fb"
+    },
+    {
+      "path": "journeys/index.html",
+      "markdown": "markdown/journeys.md",
+      "title": "Guided journeys | Universe Wallet",
+      "contentSha256": "3a49c03be22cd7fb7fb78f29d523e552905a1da2cf3a0645819c8b3e0b702bbe"
+    },
+    {
+      "path": "journeys/inspect-history/index.html",
+      "markdown": "markdown/journeys/inspect-history.md",
+      "title": "Inspect transaction history and confirmation state | Universe Wallet",
+      "contentSha256": "0cb861c382c48906477a8e980bca08e5716b76bbbd746af5d23bc79c0680f9f7"
+    },
+    {
+      "path": "journeys/install-and-verify/index.html",
+      "markdown": "markdown/journeys/install-and-verify.md",
+      "title": "Install and verify the authentic extension | Universe Wallet",
+      "contentSha256": "2300feb8994a4089c630f5cb06828f1e1051a40a6dde69a98369bdca9c87fb0e"
+    },
+    {
+      "path": "journeys/phishing-defense/index.html",
+      "markdown": "markdown/journeys/phishing-defense.md",
+      "title": "Recognize fake support and phishing | Universe Wallet",
+      "contentSha256": "f4a656c0298f1497093625462382eb9ab1b9d96be01c342a841b5640023d3f59"
+    },
+    {
+      "path": "journeys/receive-funds/index.html",
+      "markdown": "markdown/journeys/receive-funds.md",
+      "title": "Receive funds for the first time | Universe Wallet",
+      "contentSha256": "d946c583668a7d4af62be78093eb167206bd902418b27d8d5daae448b6cac9c6"
+    },
+    {
+      "path": "journeys/review-transaction/index.html",
+      "markdown": "markdown/journeys/review-transaction.md",
+      "title": "Review a transaction or PSBT before signing | Universe Wallet",
+      "contentSha256": "92b320cfcf44611c9d281dc86207d673ef815c239bcaa1714f647e99a0dd4385"
+    },
+    {
+      "path": "journeys/send-safely/index.html",
+      "markdown": "markdown/journeys/send-safely.md",
+      "title": "Send funds safely | Universe Wallet",
+      "contentSha256": "3f8495d72d1214d86463d0e6e9b101fe6344d6312758fb47d6877518e9a60a88"
+    },
+    {
+      "path": "journeys/switch-chain-safely/index.html",
+      "markdown": "markdown/journeys/switch-chain-safely.md",
+      "title": "Switch chain or network safely | Universe Wallet",
+      "contentSha256": "2af76f202f8f0401c33fa6de0ce4de9b6e789377e21dcfa324859b0467ef64e6"
+    },
+    {
+      "path": "journeys/understand-balances/index.html",
+      "markdown": "markdown/journeys/understand-balances.md",
+      "title": "Understand available, unavailable, and protected balance | Universe Wallet",
+      "contentSha256": "b7c0585608801055819a43829247fe652681690b574ec147b54a38fc87148c82"
+    },
+    {
+      "path": "reference/capability-evidence/index.html",
+      "markdown": "markdown/reference/capability-evidence.md",
+      "title": "Capability evidence | Universe Wallet",
+      "contentSha256": "0150ef6f5086b6b5b6902d3947ba213e3e6862dedba1eff21353357a791c7c03"
+    },
+    {
+      "path": "reference/diagram-conventions/index.html",
+      "markdown": "markdown/reference/diagram-conventions.md",
+      "title": "Diagram conventions | Universe Wallet",
+      "contentSha256": "a4106791b22672b224ab16d9d006ba660d6426ced4b5b8a37d04c314422f82a0"
+    },
+    {
+      "path": "reference/glossary/index.html",
+      "markdown": "markdown/reference/glossary.md",
+      "title": "Glossary | Universe Wallet",
+      "contentSha256": "870deece347df47d17c81d2f1fc244258a478d5c8ac45a76e9ed0ba6aeae59cb"
+    },
+    {
+      "path": "reference/known-limitations/index.html",
+      "markdown": "markdown/reference/known-limitations.md",
+      "title": "Known limitations | Universe Wallet",
+      "contentSha256": "8ef7745424d053fbd355a9affcde961ea3f8c605cebac610334c661d31a59c69"
+    },
+    {
+      "path": "reference/release-notes/index.html",
+      "markdown": "markdown/reference/release-notes.md",
+      "title": "Release notes | Universe Wallet",
+      "contentSha256": "e293e8ed45ede6064cb852f05f82698ec9f2aca7be714f7cf295c778991e260c"
+    },
+    {
+      "path": "reference/supported-features/index.html",
+      "markdown": "markdown/reference/supported-features.md",
+      "title": "Supported features | Universe Wallet",
+      "contentSha256": "7edeb8d4d0b0e48b2b8aeeefdbea502137916aa63bc45b8a3581cbe03995dd94"
+    },
+    {
+      "path": "safety-lab/index.html",
+      "markdown": "markdown/safety-lab.md",
+      "title": "Transaction and Approval Safety Lab | Universe Wallet",
+      "contentSha256": "25e40a3175c7e5a5970c3842e7e709f8f633235b6eb60a348444078122d95a4e"
+    },
+    {
+      "path": "safety/compromised-wallet/index.html",
+      "markdown": "markdown/safety/compromised-wallet.md",
+      "title": "If your wallet is compromised | Universe Wallet",
+      "contentSha256": "944ebd1b935fa51c4f35c15278c49e4f38baeb392c2bbc671070cde570279b69"
+    },
+    {
+      "path": "safety/phishing/index.html",
+      "markdown": "markdown/safety/phishing.md",
+      "title": "Phishing and impostors | Universe Wallet",
+      "contentSha256": "9b35ffa1b8c84c751e78dd3bda19248b15d6163cbb7f40e42301abb1ca4032af"
+    },
+    {
+      "path": "safety/privacy/index.html",
+      "markdown": "markdown/safety/privacy.md",
+      "title": "Privacy | Universe Wallet",
+      "contentSha256": "61c4e058c67f50278e29928a7e2dbef0049d83ff0beafc8dc5b93caeef04058c"
+    },
+    {
+      "path": "safety/security-model/index.html",
+      "markdown": "markdown/safety/security-model.md",
+      "title": "Security model | Universe Wallet",
+      "contentSha256": "b8278f0c3268a5f401e8035faac598ff33f491e8fa5db304ea439c1e77e8d673"
+    },
+    {
+      "path": "security-and-recovery/backup/index.html",
+      "markdown": "markdown/security-and-recovery/backup.md",
+      "title": "Redirecting to: /docs-wallet/start/back-up",
+      "contentSha256": "89a9a34613d25ed376ea2bdf96bb21ee83470fc78ec4a29ca22fede6e8a6fa5e"
+    },
+    {
+      "path": "security-and-recovery/compromised-wallet/index.html",
+      "markdown": "markdown/security-and-recovery/compromised-wallet.md",
+      "title": "Redirecting to: /docs-wallet/safety/compromised-wallet",
+      "contentSha256": "8aead2233a512070179566503c0c595b397c8f1b91e3103a6b2f74606bd4a1bf"
+    },
+    {
+      "path": "security-and-recovery/privacy/index.html",
+      "markdown": "markdown/security-and-recovery/privacy.md",
+      "title": "Redirecting to: /docs-wallet/safety/privacy",
+      "contentSha256": "dbf35c3722829478218dd237981e8e3974ccda8957371df1c6f6f0cc46333a80"
+    },
+    {
+      "path": "security-and-recovery/restore/index.html",
+      "markdown": "markdown/security-and-recovery/restore.md",
+      "title": "Redirecting to: /docs-wallet/concepts/backup-and-recovery",
+      "contentSha256": "d2c7f438cb3f0d1fd2f94c48e8a5f9156b1d2e96e9f54f5ee73eb747aa6f04d1"
+    },
+    {
+      "path": "security-and-recovery/security-model/index.html",
+      "markdown": "markdown/security-and-recovery/security-model.md",
+      "title": "Redirecting to: /docs-wallet/safety/security-model",
+      "contentSha256": "3491df7522b76e3bb87078ac32331dac41c80c7f3d2b78b33ac3b3b508008be2"
+    },
+    {
+      "path": "security-and-recovery/watch-only/index.html",
+      "markdown": "markdown/security-and-recovery/watch-only.md",
+      "title": "Redirecting to: /docs-wallet/tasks/watch-only",
+      "contentSha256": "992ddbc1ee15cb255765f85f15a93266132f81c6cac8034134bb7735a041de3a"
+    },
+    {
+      "path": "start/back-up/index.html",
+      "markdown": "markdown/start/back-up.md",
+      "title": "Back up your recovery phrase | Universe Wallet",
+      "contentSha256": "316ce96c694e0f67d67ee1143353d776c3e00fe7867616d92d4d77687092e0d8"
+    },
+    {
+      "path": "start/create-a-wallet/index.html",
+      "markdown": "markdown/start/create-a-wallet.md",
+      "title": "Create a wallet | Universe Wallet",
+      "contentSha256": "26996c07e8479f22edde6e72441610507e6718af2bc0e5d72d6cfbd77593592e"
+    },
+    {
+      "path": "start/first-receive/index.html",
+      "markdown": "markdown/start/first-receive.md",
+      "title": "Receive for the first time | Universe Wallet",
+      "contentSha256": "d36700c3c79fd18bfd864fd4ea7af3b768c15069b004dae3b2840c8f90ce8c94"
+    },
+    {
+      "path": "start/first-send/index.html",
+      "markdown": "markdown/start/first-send.md",
+      "title": "Send for the first time | Universe Wallet",
+      "contentSha256": "2a0dc53ae8d632a8e0460e9f4ad8f8aea3b237a48a129bd83846d092bdacc736"
+    },
+    {
+      "path": "start/import-a-wallet/index.html",
+      "markdown": "markdown/start/import-a-wallet.md",
+      "title": "Import an existing wallet | Universe Wallet",
+      "contentSha256": "e3223a3c52b2046417087e10684f3bdc607ea133a18534f0de4f349cde1b4442"
+    },
+    {
+      "path": "start/install/index.html",
+      "markdown": "markdown/start/install.md",
+      "title": "Install | Universe Wallet",
+      "contentSha256": "679b8bbdea17c1d5d001a4b66a92c1ae5d856e1642639cd89290cf6837c3bb0f"
+    },
+    {
+      "path": "start/self-custody/index.html",
+      "markdown": "markdown/start/self-custody.md",
+      "title": "Holding your own keys | Universe Wallet",
+      "contentSha256": "d7c22c15a3b2dd70fcb2f890b1d7d86e60250c584811fcdd7113400adbe81fa7"
+    },
+    {
+      "path": "start/versions/index.html",
+      "markdown": "markdown/start/versions.md",
+      "title": "Which version you are running | Universe Wallet",
+      "contentSha256": "eed9ac531d50dd28e926860e7e57acf5b903e59be0c6bcf8a92c7e016507704a"
+    },
+    {
+      "path": "start/web-wallet/index.html",
+      "markdown": "markdown/start/web-wallet.md",
+      "title": "Universe Web Wallet | Universe Wallet",
+      "contentSha256": "225308df8fe28ae484ec06414de4e9e922676cfffaa07fd0037f2ae164bfe15a"
+    },
+    {
+      "path": "start/what-this-is/index.html",
+      "markdown": "markdown/start/what-this-is.md",
+      "title": "What Universe Wallet is | Universe Wallet",
+      "contentSha256": "e5e8fc4ef2fe13ff88105b11bbe8fd7fa2a9e9c8c4482f8d5af0ba267c7ec2da"
+    },
+    {
+      "path": "studio/index.html",
+      "markdown": "markdown/studio.md",
+      "title": "Developer Integration Studio | Universe Wallet",
+      "contentSha256": "e8088d9e25c9c0a3971fd60daf8a2bf88cdf5d80e89acd073f2cba21088e7920"
+    },
+    {
+      "path": "support/index.html",
+      "markdown": "markdown/support.md",
+      "title": "Redirecting to: /docs-wallet/help/support",
+      "contentSha256": "afb14f93f2c8583d2907846d7cb34a0fca528e4dd25f1943412a62c7fcbc1b5c"
+    },
+    {
+      "path": "tasks/activity/index.html",
+      "markdown": "markdown/tasks/activity.md",
+      "title": "Read your activity | Universe Wallet",
+      "contentSha256": "db6671290c297c74b82bc419971331ce47b274dbb743b394afa6f420278deec2"
+    },
+    {
+      "path": "tasks/choose-a-fee/index.html",
+      "markdown": "markdown/tasks/choose-a-fee.md",
+      "title": "Choose a fee | Universe Wallet",
+      "contentSha256": "2b6439b764cfddb97ff6ad0d21e517369cbb3a09cb756c107f4a3cac5f39d5bf"
+    },
+    {
+      "path": "tasks/coin-control/index.html",
+      "markdown": "markdown/tasks/coin-control.md",
+      "title": "Coin control | Universe Wallet",
+      "contentSha256": "9c938594e53ada0920672b750f6579cb7080a941244ac9f567d2a99d4a263afd"
+    },
+    {
+      "path": "tasks/connect-an-application/index.html",
+      "markdown": "markdown/tasks/connect-an-application.md",
+      "title": "Connect an application | Universe Wallet",
+      "contentSha256": "33170170fae9b32fa2cf6f1eac31a50ed2a4e137900b9d1bee3a434b8ee4d48f"
+    },
+    {
+      "path": "tasks/hardware-wallet/index.html",
+      "markdown": "markdown/tasks/hardware-wallet.md",
+      "title": "Hardware wallets | Universe Wallet",
+      "contentSha256": "bfb71c114e153503cff919c2ed318bc04dd1b6aecc54853664c30049c5fa427f"
+    },
+    {
+      "path": "tasks/inspect-lightning-invoice/index.html",
+      "markdown": "markdown/tasks/inspect-lightning-invoice.md",
+      "title": "Inspect a Lightning invoice | Universe Wallet",
+      "contentSha256": "c34e72f8fcd9f5ca7a46ed5f0bf192a1066287b8a8e1161a32b78495d081205e"
+    },
+    {
+      "path": "tasks/lock-and-password/index.html",
+      "markdown": "markdown/tasks/lock-and-password.md",
+      "title": "Locking and passwords | Universe Wallet",
+      "contentSha256": "b7431097854a877a78b23b0f796e733dfcf67a0813bed55b0f6cf43262d0f5a3"
+    },
+    {
+      "path": "tasks/manage-connections/index.html",
+      "markdown": "markdown/tasks/manage-connections.md",
+      "title": "Manage connections | Universe Wallet",
+      "contentSha256": "002f23f31123c0a7d1393c7fb549e956ee6ffdfaede21baaef569d1110f26d1f"
+    },
+    {
+      "path": "tasks/receive/index.html",
+      "markdown": "markdown/tasks/receive.md",
+      "title": "Receive | Universe Wallet",
+      "contentSha256": "4148e50ec3063a9519a1f8952392daeec9501a8456c4f7aeddf2ee8fce00cae1"
+    },
+    {
+      "path": "tasks/review-a-psbt/index.html",
+      "markdown": "markdown/tasks/review-a-psbt.md",
+      "title": "Review a PSBT | Universe Wallet",
+      "contentSha256": "840ddfd787f353c3647be1a0a5d2196827bbfb8d5dca4cd7af94189567f923a0"
+    },
+    {
+      "path": "tasks/review-a-transaction/index.html",
+      "markdown": "markdown/tasks/review-a-transaction.md",
+      "title": "Review a transaction | Universe Wallet",
+      "contentSha256": "42154fc3ae9635547c12c7a0a5e82dfd3b999add485726be84338d7a27a046c6"
+    },
+    {
+      "path": "tasks/security-dashboard/index.html",
+      "markdown": "markdown/tasks/security-dashboard.md",
+      "title": "Security dashboard | Universe Wallet",
+      "contentSha256": "1d7b56b9da8732f00da04687eede57294ede8ba849696225e22da4a3ee0ba453"
+    },
+    {
+      "path": "tasks/send/index.html",
+      "markdown": "markdown/tasks/send.md",
+      "title": "Send bitcoin | Universe Wallet",
+      "contentSha256": "8e570bd22b1465d9fa0ce842eb0410f8371387e05f6442c1f2253edc3f756277"
+    },
+    {
+      "path": "tasks/sign-a-message/index.html",
+      "markdown": "markdown/tasks/sign-a-message.md",
+      "title": "Sign a message | Universe Wallet",
+      "contentSha256": "cce06fb92faadd3866f76f9d9d925bdc370aff80c437107e9ef5e73dbedf56f7"
+    },
+    {
+      "path": "tasks/switch-chain-and-network/index.html",
+      "markdown": "markdown/tasks/switch-chain-and-network.md",
+      "title": "Switch chain and network | Universe Wallet",
+      "contentSha256": "c5e5db645f14f02572b8bbad5f401b30a08bec8c299c96426088601ed4baf4ec"
+    },
+    {
+      "path": "tasks/watch-only/index.html",
+      "markdown": "markdown/tasks/watch-only.md",
+      "title": "Watch-only wallets | Universe Wallet",
+      "contentSha256": "fb59ecfb20b3dfcef09de243131b8db13f4664bef78cc9a43ca80397a77b99dd"
+    },
+    {
+      "path": "troubleshooting/index.html",
+      "markdown": "markdown/troubleshooting.md",
+      "title": "Redirecting to: /docs-wallet/help/troubleshooting",
+      "contentSha256": "3838626702128e13dce31bc84b0a04c738cd5bd7d718e5f27b322d7d61e26298"
+    },
+    {
+      "path": "using-wallet/coin-control/index.html",
+      "markdown": "markdown/using-wallet/coin-control.md",
+      "title": "Redirecting to: /docs-wallet/tasks/coin-control",
+      "contentSha256": "1fd3b73475b645a093425b789e2aae57678e3af4a95bb7b2a307ab749f1cb576"
+    },
+    {
+      "path": "using-wallet/connections/index.html",
+      "markdown": "markdown/using-wallet/connections.md",
+      "title": "Redirecting to: /docs-wallet/concepts/connections",
+      "contentSha256": "9b9724ace2af86743c26834017b92749b23b617f6655fa44f142f16f9eefaa23"
+    },
+    {
+      "path": "using-wallet/reviewing-a-transaction/index.html",
+      "markdown": "markdown/using-wallet/reviewing-a-transaction.md",
+      "title": "Redirecting to: /docs-wallet/tasks/review-a-transaction",
+      "contentSha256": "8c06d47b7215bfa24e043f1a2377ed9957d73e0c3be023acfde5a066334c6f02"
+    },
+    {
+      "path": "using-wallet/signing-a-message/index.html",
+      "markdown": "markdown/using-wallet/signing-a-message.md",
+      "title": "Redirecting to: /docs-wallet/tasks/sign-a-message",
+      "contentSha256": "c0415b0e81352e5cc99acea1ba63a119ec063de8aaef72fd9b07d81562d63aa1"
+    },
+    {
+      "path": "wallet-basics/accounts-and-networks/index.html",
+      "markdown": "markdown/wallet-basics/accounts-and-networks.md",
+      "title": "Redirecting to: /docs-wallet/concepts/chains-and-networks",
+      "contentSha256": "83a0bfe84cb52a849f9679befddd45618dbedde9df4dfa4b8bc78b2760cea1cf"
+    },
+    {
+      "path": "wallet-basics/activity/index.html",
+      "markdown": "markdown/wallet-basics/activity.md",
+      "title": "Redirecting to: /docs-wallet/tasks/activity",
+      "contentSha256": "3b5a2dd0d244a055610a557d19e553b07c94f7d242ebd3f9db2c01d01a6c9da9"
+    },
+    {
+      "path": "wallet-basics/balances/index.html",
+      "markdown": "markdown/wallet-basics/balances.md",
+      "title": "Redirecting to: /docs-wallet/concepts/inputs-outputs-fees",
+      "contentSha256": "96e3702dfe4f51578536a41614559822bbb699eb383aeae42d41de72ef587dcb"
+    },
+    {
+      "path": "wallet-basics/fees/index.html",
+      "markdown": "markdown/wallet-basics/fees.md",
+      "title": "Redirecting to: /docs-wallet/tasks/choose-a-fee",
+      "contentSha256": "03b600365c4b88605495dfc4297ff00300e215185d276287d4bc18b2a0d2e1f8"
+    },
+    {
+      "path": "wallet-basics/performance-and-media/index.html",
+      "markdown": "markdown/wallet-basics/performance-and-media.md",
+      "title": "Redirecting to: /docs-wallet/assets/media-and-performance",
+      "contentSha256": "b51a791d70810a25c11d8aefcdfb5ce874e0fd82c957a3775d1c6ac06e710b5f"
+    }
+  ]
+}
