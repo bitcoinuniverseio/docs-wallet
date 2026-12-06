@@ -2,7 +2,7 @@
 title: Media and large portfolios
 description: How the wallet renders thousands of assets without stalling, where images come from, and what a dimmed number means.
 sourceRepo: bitcoinuniverseio/wallet
-sourcePath: frontend/ui/components, docs/PERFORMANCE-BASELINE-1.7.5.8.md
+sourcePath: frontend/ui/components, frontend/scripts/perf/
 lifecycle: experimental
 lastVerified: 2026-09-01
 ---
