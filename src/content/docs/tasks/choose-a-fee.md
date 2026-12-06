@@ -46,7 +46,7 @@ A rate below what blocks are currently clearing will sit unconfirmed for a long 
 indefinitely if the network stays busy.
 
 :::danger[Choose carefully, because there is no fee bump here]
-Universe Wallet 1.7.5.8 has no fee-bump, speed-up, or child-pays-for-parent flow. A transaction sent
+Universe Wallet 2.0.14 has no fee-bump, speed-up, or child-pays-for-parent flow. A transaction sent
 at too low a rate can only be waited out, or replaced using separate software. This is different from
 wallets that let you raise the fee afterwards, and it is the single most important thing to know
 before choosing a rate.
