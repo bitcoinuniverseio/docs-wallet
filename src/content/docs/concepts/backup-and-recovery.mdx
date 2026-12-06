@@ -4,7 +4,7 @@ description: What the recovery phrase restores, what it does not, and which of t
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: backend/service/keyring, frontend/ui/pages/Settings/ExportMnemonicsScreen.tsx
 lifecycle: experimental
-lastVerified: 2026-09-01
+lastVerified: 2026-12-06
 ---
 
 import Diagram from '../../../components/Diagram.astro';
@@ -73,15 +73,34 @@ Do one of these today:
 
 The window closes the moment anything happens to that browser profile.
 
+## Compatibility and wallet types
+
+Recovery depends on how the wallet was created or imported:
+
+| Wallet type | What restores it | Notes and limits |
+| --- | --- | --- |
+| HD wallet (12 or 24-word BIP-39 phrase) | Recovery phrase (plus exact BIP-39 passphrase if used) or encrypted `uww-backup/1` file | Default paths: Native SegWit `m/84'/0'/0'/0/{i}` for payments and Taproot `m/86'/0'/0'/0/{i}` for Ordinals. Custom paths must keep payment and Ordinals separate. |
+| Single private key (compressed WIF or 64-char hex) | Original private key or encrypted `uww-backup/1` file | Single-key wallets have no recovery phrase and hold one account. Uncompressed WIF keys (`5...` / `9...`) are not supported. |
+| Encrypted backup file (`uww-backup/1`) | The `.json` file plus the password it was encrypted with | Uses PBKDF2-HMAC-SHA256 (600,000+ iterations) and AES-256-GCM. When restoring or importing an older extension vault export into Web Wallet, you can unlock with the old password and choose a separate new Web Wallet password. |
+| Hardware wallet | Hardware device recovery phrase verified on the device itself | Universe never stores or asks for a hardware wallet recovery phrase. |
+| Watch-only address or BIP-380 public descriptor | Public addresses only (no signing keys) | Watch-only views cannot sign or back up private keys. Back up the signing wallet or hardware device instead. |
+
+## Verifying a backup without changing your wallet
+
+Both the Web Wallet and Chrome Extension separate checking a backup from restoring it:
+
+- **Check backup (read-only):** opens an encrypted `.json` backup locally to confirm the format, password, BIP-39 passphrase requirement, and matching wallet scope with zero writes to your active wallet.
+- **Rehearse restore (isolated):** derives accounts from the backup in a disposable local context so you can verify addresses match without touching your active vault, connected sites, or preferences.
+- **Restore wallet:** commits the backup only after decryption and validation succeed, asks for explicit confirmation before replacing an existing local copy, and revokes prior connected-site permissions so restored wallets start dormant.
+
 ## Restoring, step by step
 
-1. Install the extension from the real store listing. See [Install](/docs-wallet/start/install).
-2. Choose to import a wallet.
-3. Enter the phrase, in order, plus the BIP-39 passphrase if you used one.
-4. Select the address type you used before. If the balance looks wrong, this is almost always why. See
-   [Address types](/docs-wallet/concepts/address-types).
+1. Install the extension from the real store listing, or open the Web Wallet on its official origin. See [Install](/docs-wallet/start/install).
+2. Choose **Import an existing wallet** (for a phrase, compressed WIF/hex key, or legacy extension export) or **Restore or check a backup file** (for an encrypted `.json` backup).
+3. Enter the phrase in order (plus the BIP-39 passphrase if you used one), or select your `.json` backup file and enter its backup password.
+4. Select the address type you used before (choosing **Universe Wallet** in the Chrome Extension restore list matches Universe defaults). If the balance looks wrong, check the address type and BIP-39 passphrase. See [Address types](/docs-wallet/concepts/address-types).
 5. Confirm a known address of yours appears.
-6. Set your password, auto-lock, and any settings you want back.
+6. Set a fresh wallet password if migrating from an older backup, then review auto-lock and settings.
 
 ## Related
 
