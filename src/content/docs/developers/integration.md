@@ -77,6 +77,31 @@ accounts, their other networks, their balances elsewhere, or anything about the 
 
 Ask for a connection when you need an address, not before.
 
+## Release-aware discovery and local request checking
+
+Before sending a request from an application or agent client, inspect the target Wallet origin's published discovery artifacts so your client matches the deployed release, registry version, and enabled networks:
+
+- **Production Web Wallet discovery:** `https://wallet.bitcoinuniverse.io/.well-known/agent-card.json`, `https://wallet.bitcoinuniverse.io/release.json`, and `https://wallet.bitcoinuniverse.io/product-manifest.json`
+- **Target-environment parity:** Always read `/.well-known/agent-card.json`, `/release.json`, and `/product-manifest.json` from the exact Wallet origin your client targets so `registryVersion`, `schemaSha256`, and `allowedNetworks` match the deployed build.
+- **Transport boundary:** Web Wallet uses origin-allowlisted browser `uww-broker/1` MessageChannel transport; Chrome Extension uses `window.universe.agentAction(...)`. Neither exposes a public unauthenticated HTTP A2A RPC server or a Wallet `/openapi.json` endpoint.
+- **Signing coverage:** Registry v3 supports BIP-174 v0 PSBT signing (`wallet.signPsbt`, always requiring explicit user approval). PSBT v2 (BIP-370) and arbitrary message sign/verify (`wallet.signMessage` / `wallet.verifyMessage`) are not exposed in Registry v3.
+
+### Synthetic read-only check (`uww-broker/1` / local checker)
+
+Validate Bitcoin addresses, BIP-321 URIs, and BIP-174 v0 PSBTs locally using synthetic fixtures before prompting a user for approval:
+
+```json
+{
+  "action": "wallet.parseBitcoinUri",
+  "input": {
+    "uri": "bitcoin:tb1qw508d6qejxtdg4y5r3zarvary0c5xw7kxpjzsx?amount=0.0001&label=Synthetic%20Check",
+    "expectedNetworkId": "bitcoin:signet"
+  }
+}
+```
+
+A local structural pass verifies checksums, network compatibility, and BIP-174 v0 structure only. Chain membership, input ownership, UTXO values, fees, origin grants, and human approval are verified exclusively inside the trusted Wallet review flow.
+
 ## Related
 
 - [Provider API](/docs-wallet/developers/provider-api)
