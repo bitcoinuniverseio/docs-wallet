@@ -19,7 +19,7 @@
 
 ## Start here
 
-- [Back up your recovery phrase](https://bitcoinuniverseio.github.io/docs-wallet/start/back-up): How to record the phrase so it survives fire, theft, moving house, and your own memory, and how to prove the backup actually works.
+- [Back up your recovery phrase or private key](https://bitcoinuniverseio.github.io/docs-wallet/start/back-up): How to record recovery phrases and case-sensitive WIF private keys accurately, and how Universe Wallet protects secrets on screen.
 - [Create a wallet](https://bitcoinuniverseio.github.io/docs-wallet/start/create-a-wallet): Generate a new 12-word wallet, choose a password, pick an address type, and finish the backup check before any money is involved.
 - [Receive for the first time](https://bitcoinuniverseio.github.io/docs-wallet/start/first-receive): Get an address, check it in more than one place, and use a small test amount before anything that matters.
 - [Send for the first time](https://bitcoinuniverseio.github.io/docs-wallet/start/first-send): Your first outgoing payment, done in the order that makes a mistake survivable, with the two facts about sending that surprise people most.
@@ -48,7 +48,7 @@
 - [Choose a fee](https://bitcoinuniverseio.github.io/docs-wallet/tasks/choose-a-fee): What the presets mean, how to pick a custom rate, and why the choice matters more here than in most wallets.
 - [Coin control](https://bitcoinuniverseio.github.io/docs-wallet/tasks/coin-control): Where manual coin selection actually exists in this build, what the locked-coins and coin-health screens show, and what is not available.
 - [Connect an application](https://bitcoinuniverseio.github.io/docs-wallet/tasks/connect-an-application): Approve a site's connection request, choose the idle window, and check the one line on the screen that a hostile page cannot forge.
-- [Hardware wallets](https://bitcoinuniverseio.github.io/docs-wallet/tasks/hardware-wallet): Keystone is the one hardware integration present in this build. Ledger and Trezor are shown as coming soon and cannot be connected.
+- [Hardware wallets and offline signing](https://bitcoinuniverseio.github.io/docs-wallet/tasks/hardware-wallet): How Universe Wallet reviews unsigned PSBTs, enforces one-use offline signing sessions, and verifies returned signatures before finalization.
 - [Inspect a Lightning invoice](https://bitcoinuniverseio.github.io/docs-wallet/tasks/inspect-lightning-invoice): Read invoice details without sending a payment.
 - [Locking and passwords](https://bitcoinuniverseio.github.io/docs-wallet/tasks/lock-and-password): What the password actually protects, how to set the auto-lock window, and what changing a password does and does not do.
 - [Manage connections](https://bitcoinuniverseio.github.io/docs-wallet/tasks/manage-connections): Identify connected sites by origin and chain, read the displayed connection state, and verify that revocation was saved.
@@ -59,7 +59,7 @@
 - [Send bitcoin](https://bitcoinuniverseio.github.io/docs-wallet/tasks/send): Make an outgoing payment, understand the replaceable flag, and know what the wallet does not offer if the transaction gets stuck.
 - [Sign a message](https://bitcoinuniverseio.github.io/docs-wallet/tasks/sign-a-message): What message signing proves, why the wallet has no screen for composing one yourself, and why raw data signing is off by default.
 - [Switch chain and network](https://bitcoinuniverseio.github.io/docs-wallet/tasks/switch-chain-and-network): Change which chain and network the wallet is showing, and understand what that does to connected sites and to your addresses.
-- [Watch-only wallets](https://bitcoinuniverseio.github.io/docs-wallet/tasks/watch-only): What the cold-wallet import actually is in this build, where its entry point lives, and what you cannot do with it.
+- [Watch-only wallets](https://bitcoinuniverseio.github.io/docs-wallet/tasks/watch-only): Watch a Bitcoin address, extended public key, public descriptor, COLDCARD Generic JSON, or Sparrow export without moving private keys or using a camera.
 
 ## Assets and protocols
 
