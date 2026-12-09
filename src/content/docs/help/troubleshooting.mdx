@@ -72,6 +72,19 @@ behind confirmations.
 3. Look for a wallet API unreachable notice, which appears only after a health check failed and
    retries every minute.
 
+## Understanding data status and outage recovery
+
+Universe Wallet separates network status, balance, activity, coin safety, and protocol asset checks so one degraded dependency never hides unaffected views or misleads you into thinking an unknown balance is zero.
+
+- **Fresh:** Data was read completely for your active account and network. Only a complete fresh read reports zero balance or an empty list.
+- **Partial:** A provider returned an incomplete snapshot (for example, a mempool blockspace window still indexing or the first page of protocol assets). A partial snapshot with zero analyzed items does not prove zero network activity.
+- **Last known:** Cached results from your current unlocked scope are shown with their observation time while a refresh fails or waits. Switching accounts, networks, or locking the wallet clears private cached views.
+- **Unavailable:** The source could not be verified (503, 429 rate limit, timeout, or network identity mismatch). If coin safety is unavailable, Send stays paused to protect asset-bearing coins while Receive, offline request checking (`/request`), and unaffected reads remain usable.
+
+### Exporting non-secret diagnostics
+
+In Web Wallet, you can preview and download a timestamped non-secret JSON diagnostics file both in **Settings** (when unlocked) and from the **Welcome** screen (when locked). Locked exports omit all account counts, connected sites, and transaction IDs. Exports never include recovery phrases, private keys, addresses, extended keys, or raw transactions.
+
 ## An image will not load
 
 A tile reading media unavailable means every source for that item failed. Other tiles keep loading.
