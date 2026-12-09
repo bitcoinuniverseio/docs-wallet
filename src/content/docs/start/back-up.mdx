@@ -1,24 +1,23 @@
 ---
-title: Back up your recovery phrase
-description: How to record the phrase so it survives fire, theft, moving house, and your own memory, and how to prove the backup actually works.
+title: Back up your recovery phrase or private key
+description: How to record recovery phrases and case-sensitive WIF private keys accurately, and how Universe Wallet protects secrets on screen.
 sourceRepo: bitcoinuniverseio/wallet
-sourcePath: frontend/ui/pages/Settings/ExportMnemonicsScreen.tsx
+sourcePath: frontend/ui/pages/Settings/ExportMnemonicsScreen.tsx, frontend/ui/pages/Settings/ExportPrivateKeyScreen.tsx
 lifecycle: experimental
-lastVerified: 2026-09-01
+lastVerified: 2026-12-09
 ---
 
 import Diagram from '../../../components/Diagram.astro';
 import BackupRecovery from '../../../components/diagrams/BackupRecovery.astro';
 
-**Intended reader:** anyone whose wallet holds, or will hold, anything they would mind losing.
-**Goal:** a physical record of the phrase that you can find in five years.
-**Prerequisites:** the wallet, your password, pen and paper, a private room.
-**Safety:** this is the highest-risk routine action in the whole product. Everything else can be
-retried.
+**Intended reader:** anyone whose wallet holds, or will hold, funds they would mind losing.
+**Goal:** an exact offline record of your recovery phrase or single-key WIF backup that restores reliably.
+**Prerequisites:** an HD or single-key wallet, your local password, pen and paper, and a private screen.
+**Safety:** watch-only and hardware accounts do not store private keys in Universe Wallet and never offer private export or recovery phrase reveal.
 
 ## The rule
 
-Your recovery phrase is the wallet. Not a hint, not a reset code. Whoever has the words has the coins.
+Your recovery phrase (or single-key WIF private key) is the wallet. Whoever holds it can move the funds.
 
 <Diagram title="Which loss the recovery phrase covers, and the one it does not">
   <BackupRecovery />
@@ -30,57 +29,45 @@ Your recovery phrase is the wallet. Not a hint, not a reset code. Whoever has th
   </span>
 </Diagram>
 
+## Exact case and reveal safeguards
+
+- **Masked by default after unlock:** entering your password unlocks a timed reveal session, while keeping WIF keys, hex keys, recovery words, and optional BIP-39 passphrases masked until you deliberately select **Reveal**.
+- **Case-exact WIF rendering:** Base58Check WIF private keys are case-sensitive. Universe Wallet renders WIF and hex values in monospace with no uppercase transform, ligatures, ellipsis, or browser translation (`translate="no"`). Copy upper and lower case exactly when writing a WIF key by hand.
+- **Dedicated copy controls:** use the explicit **Copy** button rather than clicking raw secret text. Browsers cannot guarantee automatic clipboard clearing, so clear your clipboard yourself after pasting.
+- **Automatic masking:** revealed secrets hide immediately on window blur, tab hide, navigation, account change, print (`beforeprint` and print stylesheets), explicit **Hide**, or session expiry (45s for private keys, 60s for recovery phrases).
+
 ## Where to write it
 
 | Do | Do not |
 | --- | --- |
-| Pen on paper, or stamped metal | Photograph it |
+| Pen on paper, or stamped metal | Photograph or screenshot it |
+| Copy WIF upper and lower case verbatim | Convert WIF characters to all uppercase |
 | Two copies, in two separate places | Store it in cloud notes, email, or chat |
-| Numbered, in order | Type it into any website, ever |
-| Somewhere a house fire or a burglary would not reach both copies | Store it in a password manager you do not control the sync of |
-| Somewhere someone you trust could find it if you could not | Split it across services and hope |
-
-Order is part of the secret. Twelve correct words in the wrong order is not your wallet.
+| Numbered recovery words, in exact order | Type it into any website |
 
 ## Steps
 
-1. Open **Settings**, then **Export recovery phrase**.
-2. Enter your password.
-3. Write the words on paper, numbered, in order.
-4. Close the screen before you do anything else.
-5. Put the paper where you decided it goes, now, not later.
+1. Open **Settings**, then **Export recovery phrase** (for HD wallets) or **Export private key** (for single-key accounts).
+2. Enter your wallet password to start the timed session.
+3. Select **Reveal** only when your screen is private, write the words or exact-case WIF on paper, and verify every character.
+4. Select **Hide** as soon as you finish.
 
 ## How to verify the backup works
 
-A backup you have never tested is a hope, not a backup.
-
 1. Note the first receiving address of your wallet.
-2. In a separate browser profile, install the extension and restore from the paper copy alone. Do not
-   look at the screen version.
-3. Confirm the same first address appears.
-4. Remove that test wallet from the second profile.
-
-If the address matches, your paper copy is correct and complete. If it does not, fix it while you can.
-
-## Expected result
-
-You can reconstruct the wallet from paper alone, with no device, no password, and no help.
+2. In a separate browser profile or Web Wallet read-only backup check, verify your encrypted portable backup or restore from your paper copy.
+3. Confirm the exact same first address appears.
 
 ## Common failures
 
 | What happens | What it means |
 | --- | --- |
-| The restored wallet shows a different address | Usually a different address type, not a wrong phrase. Compare all four. See [Address types](/docs-wallet/concepts/address-types). |
-| A word is illegible on the paper | Rewrite the whole phrase from the wallet now, while you still can unlock it. |
-| You used a BIP-39 passphrase and did not record it | The phrase alone is not enough. Record the passphrase separately, in a different place. |
-
-## Recovery path
-
-While you can still unlock the wallet, every backup problem is fixable: open the export screen and
-write it again. Once you cannot unlock it and the paper is wrong, there is no path. That asymmetry is
-the whole reason to do this today.
+| A handwritten WIF key fails to import | One or more letters had the wrong upper/lower case; re-export and check each character carefully |
+| The restored HD wallet shows a different address | Different address type or derivation path; compare all four in [Address types](/docs-wallet/concepts/address-types) |
+| Export option is unavailable | Watch-only and hardware accounts do not store signing keys locally |
 
 ## Related
 
 - [Backup and recovery](/docs-wallet/concepts/backup-and-recovery)
+- [Watch-only wallets](/docs-wallet/tasks/watch-only)
 - [If your wallet is compromised](/docs-wallet/safety/compromised-wallet)

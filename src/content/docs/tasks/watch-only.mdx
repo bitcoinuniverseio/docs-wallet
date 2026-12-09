@@ -1,72 +1,53 @@
 ---
 title: Watch-only wallets
-description: What the cold-wallet import actually is in this build, where its entry point lives, and what you cannot do with it.
+description: Watch a Bitcoin address, extended public key, public descriptor, COLDCARD Generic JSON, or Sparrow export without moving private keys or using a camera.
 sourceRepo: bitcoinuniverseio/wallet
-sourcePath: frontend/ui/pages/Account/CreateColdWalletScreen.tsx
+sourcePath: frontend/ui/pages/Account/CreateColdWalletScreen/index.tsx, frontend/web-wallet/FindAssetsPanel.tsx
 lifecycle: experimental
-lastVerified: 2026-09-01
+lastVerified: 2026-12-09
 ---
 
 import { Aside } from '@astrojs/starlight/components';
 
-**Intended reader:** someone who wants to watch an address without holding its keys in the browser.
-**Goal:** visibility of balances and assets with no signing capability present.
-**Prerequisites:** the extended public key of the wallet you want to watch.
-**Safety:** a watch-only wallet cannot spend. That is its entire value.
+**Intended reader:** someone who wants to check a Bitcoin wallet or hardware account without placing signing keys in the browser.
+**Goal:** verify derived addresses locally, run bounded balance checks, and optionally save an encrypted watch-only list with no signing keys.
+**Prerequisites:** a public Bitcoin address, public extended key, public BIP-380 descriptor, COLDCARD Generic JSON, Sparrow or Bitcoin Core descriptor file, or public Keystone UR text.
+**Safety:** watch-only accounts hold public data only. Private keys, WIF strings, `xprv`/`tprv`/`yprv`/`zprv`, and recovery phrases are blocked locally before any network request or storage write.
 
-## What it is
+## What it supports
 
-A cold wallet import brings in **public key material only**. The wallet can derive addresses, show
-balances, show assets, and build unsigned transactions. It holds nothing that can authorize a spend.
+You can open **Watch a wallet** directly from **Add wallet** in the Chrome extension (developer mode is not required) or from the Web Wallet welcome screen. Every supported format works without a camera through paste or local file selection.
 
-<Aside type="caution" title="Two limits worth knowing before you start">
-1. The import takes an **extended public key**, presented by QR from an air-gapped device. There is no
-   flow in this build for typing or pasting a single address to watch.
-2. The entry point is behind **developer mode**, which you enable by tapping the version number in
-   the About screen repeatedly. It is not on the ordinary setup path.
+- **Single Bitcoin address:** Base58Check or SegWit address validated locally and shown as **One address**. Universe Wallet never expands a single address into a wallet or invents fake public keys.
+- **Public extended keys:** `xpub`, `tpub`, `ypub`, `upub`, `zpub`, and `vpub`. Depth-3 account keys derive receive (`/0/i`) and change (`/1/i`) branches; depth-4 external keys derive `/i` receive-only; depth-4 change keys are marked change-only and excluded from Receive. Neutral `xpub`/`tpub` keys always ask you to pick a script type explicitly instead of guessing.
+- **Public BIP-380 descriptors:** `pkh()`, `sh(wpkh())`, `wpkh()`, key-path-only `tr()`, and inspect-only `rawtr()` (untweaked output key). Original checksums are validated before normalization; unchecked descriptors require local address comparison before saving. Multisig descriptors route to Vaults instead of single-key watch accounts.
+- **COLDCARD Generic JSON:** selects an explicit `bip44`, `bip49`, or `bip84` entry (never assumes the first property), keeps the root master fingerprint separate from node fingerprints, verifies `xpub` against `_pub` and embedded `first` address, and stops if `first` disagrees with locally derived `/0/0`.
+- **Sparrow and Bitcoin Core descriptor files:** imports `.json` or `.txt` public descriptor exports directly with no Wallet-specific wrapper required.
+- **Keystone local UR text or file:** accepts `ur:crypto-account`, `ur:crypto-hdkey`, and `ur:account-descriptor` payloads without opening a camera. Secret UR types and transaction URs are blocked during enrollment.
+
+<Aside type="caution" title="Local preview first, bounded lookup second">
+Previewing and comparing addresses makes zero network requests. When you choose **Check balance**, Universe Wallet sends only the derived addresses for the requested page (1 address or at most 5 per branch, capped at 100 total) to Universe endpoints. Xpubs, descriptors, derivation paths, and local labels stay on your device.
 </Aside>
-
-## What it is for
-
-- **Watching cold storage.** Keys stay on a device that never touches a browser; the extension shows
-  you what is there.
-- **Preparing transactions offline.** Build the transaction in the browser, sign it elsewhere, then
-  broadcast.
-- **Reducing exposure.** Nothing in the browser profile can move those funds, so a compromised browser
-  is a privacy problem rather than a loss.
 
 ## Steps
 
-1. Open **Settings**, then **About**, and enable developer mode by tapping the version repeatedly.
-2. Add a wallet, and choose the cold wallet option.
-3. Scan the extended public key QR from your signing device.
-4. Confirm the derived addresses match the ones your signing device shows.
-
-## Expected result
-
-A wallet entry that shows balances and assets, and that offers no path to sign a transaction. Any
-attempt to spend produces an unsigned transaction for you to sign elsewhere.
-
-## How to verify
-
-Compare the first derived address against what your signing device displays. If they differ, the
-derivation path or account index does not match. Do not receive to an address you have not verified on
-the signing device itself.
+1. Choose **Watch a wallet** in Web Wallet or **Add wallet -> Watch a wallet** in the Chrome extension.
+2. Paste a public address, extended key, or descriptor, open a local `.json`/`.txt` export file, or click **Scan QR code** only if you want camera input.
+3. For neutral `xpub`/`tpub` keys or multi-entry COLDCARD/Sparrow files, pick the exact script type or account entry.
+4. Use **Compare on your device** to confirm the first derived address matches what your other wallet or hardware device displays. Mismatches block saving.
+5. Choose **Check balance** for a bounded lookup, or **Save watch-only** to store the record in an authenticated AES-256-GCM encrypted local container protected by your password (no signing keys are created).
 
 ## Common failures
 
 | What you see | What it means | What to do |
 | --- | --- | --- |
-| No cold wallet option | Developer mode is not enabled | Enable it in About |
-| Addresses do not match the device | Wrong derivation path or account | Recheck the path on the signing device |
-| Balance is zero but the device shows funds | Different address type or path | See [Address types](/docs-wallet/concepts/address-types) |
-
-## Recovery path
-
-A watch-only wallet holds nothing to lose. Remove it and re-import at any time. Your funds are
-governed entirely by the device holding the keys.
+| Private material blocked | Input contains a seed phrase, WIF, `xprv`, or secret JSON field | Export a public address, xpub/ypub/zpub, or public descriptor instead |
+| Payment request URI detected | Input starts with `bitcoin:` | Open the Payment Request Checker instead of Watch a wallet |
+| Address mismatch on comparison | Different script type, network, or derivation path | Do not save or receive until the first address matches your device |
+| COLDCARD first address mismatch | Embedded `first` address disagrees with derived `/0/0` | Re-export Generic JSON from your COLDCARD for the matching network |
 
 ## Related
 
-- [Hardware wallets](/docs-wallet/tasks/hardware-wallet)
+- [Hardware wallets and offline signing](/docs-wallet/tasks/hardware-wallet)
+- [Back up your recovery phrase or private key](/docs-wallet/start/back-up)
 - [Security model](/docs-wallet/safety/security-model)
