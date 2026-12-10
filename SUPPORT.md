@@ -32,6 +32,12 @@ Privately, to `legal@bitcoinuniverse.io`. See [SECURITY.md](SECURITY.md).
 There is no channel that can recover them. See
 [If your wallet is compromised](https://bitcoinuniverseio.github.io/docs-wallet/safety/compromised-wallet).
 
+## Community channels
+
+Join the [Bitcoin Universe Discord](https://discord.gg/Tza3V9aNBx), connect on
+[Telegram](https://t.me/bitcoinunified), follow updates on [X](https://x.com/bitcoinunified), or
+verify official product URLs at [bitcoinuniverse.io/links/](https://bitcoinuniverse.io/links/).
+
 ## Nobody will ask for your recovery phrase
 
 Support never contacts you first, and never needs your phrase. Anyone who asks is committing fraud.
