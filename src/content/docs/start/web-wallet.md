@@ -1,15 +1,15 @@
 ---
 title: Universe Web Wallet
-description: The extension-free Universe Web Wallet and Universe Shielded Wallet, why they are not yet available, how they differ from the extension, and what a wallet stored in a browser page can lose.
+description: The extension-free Universe Web Wallet and Universe Shielded Wallet, how they differ from the extension, and what a wallet stored in a browser page can lose.
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: backend/shared/web-wallet/, frontend/web-wallet/
 lifecycle: experimental
-lastVerified: 2026-09-29
+lastVerified: 2026-12-18
 ---
 
-**Status:** not yet available. The web wallet is built and tested on a private test network, but it
-is not released. The address it will run from, `wallet.bitcoinuniverse.io`, is not live, and Core
-does not offer it yet. Do not type a recovery phrase into any page claiming to be it.
+**Status:** early release. The web wallet runs at `wallet.bitcoinuniverse.io`, and Core links to it
+from its Wallet page. Only type a recovery phrase on that exact address. Any other page asking for it
+is a scam.
 
 ## What it is
 
