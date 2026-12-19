@@ -127,11 +127,16 @@ function Host({
 }
 
 export function mountSimulatorHost(el: HTMLElement) {
+  const scenarios = JSON.parse(el.dataset.scenarios ?? '[]') as Scenario[];
+  // The site is static, so ?scenario= links from journeys and the scenario
+  // list are read here at runtime. Only known scenario ids are accepted.
+  const requested = new URLSearchParams(window.location.search).get('scenario');
+  const fromUrl = scenarios.find((candidate) => candidate.id === requested)?.id;
   render(
     <Host
-      scenarios={JSON.parse(el.dataset.scenarios ?? '[]')}
+      scenarios={scenarios}
       artifactPath={el.dataset.artifact ?? '/simulator/'}
-      initialScenario={el.dataset.scenario ?? 'first-launch'}
+      initialScenario={fromUrl ?? el.dataset.scenario ?? 'first-launch'}
       walletVersion={el.dataset.walletVersion ?? ''}
     />,
     el,

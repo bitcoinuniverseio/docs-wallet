@@ -112,8 +112,8 @@ for (const theme of ['light', 'dark']) {
       const hero = document.querySelector('.u-hero');
       return {
         hero: bounds('.u-hero'),
-        shot: bounds('.u-hero .u-shot'),
-        status: bounds('.u-status'),
+        shot: bounds('.u-hero .u-hero__device'),
+        status: bounds('.u-benefits'),
         hasHorizontalOverflow: hero ? hero.scrollWidth > hero.clientWidth : false,
       };
     });

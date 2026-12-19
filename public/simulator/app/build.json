@@ -1,8 +1,8 @@
 {
   "artifact": "docs-simulator",
   "walletVersion": "2.0.14",
-  "walletSourceCommit": "46268e201bd3fc277d7f4bef0ad32cbd204077b4",
-  "builtAt": "2026-12-19T13:18:22.888Z",
+  "walletSourceCommit": "58d20aa3f869af478e2e2f97640f3edc4b9cf044",
+  "builtAt": "2026-12-19T18:22:29.574Z",
   "entry": "ui/docs-simulator/main.tsx",
   "isolation": {
     "offlineByConstruction": true,

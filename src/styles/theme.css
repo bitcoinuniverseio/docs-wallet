@@ -1416,6 +1416,34 @@
 .u-release-lens__status {
   font-size: 0.78rem;
   color: var(--u-dim);
+  white-space: nowrap;
+}
+.u-release-lens .u-button {
+  white-space: nowrap;
+}
+/* Detection results are full sentences; let them wrap under the controls. */
+.u-release-lens__status[role='status'] {
+  white-space: normal;
+  max-inline-size: 16rem;
+}
+@media (max-width: 72rem) {
+  .u-release-lens__status:not([role='status']) {
+    display: none;
+  }
+}
+
+/* Screen-reader-only labels (release and appearance selects). */
+.u-visually-hidden {
+  position: absolute !important;
+  inline-size: 1px;
+  block-size: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
 }
 
 /* ------------------------------------------------------------- feedback ---- */
@@ -1476,6 +1504,9 @@ select:focus-visible {
   flex-direction: column;
   align-items: center;
   justify-content: center;
+}
+.u-lightbox-dialog:not([open]) {
+  display: none;
 }
 .u-lightbox-dialog::backdrop {
   background: rgba(0, 0, 0, 0.85);
@@ -1797,4 +1828,147 @@ select:focus-visible {
 /* Header trigger: never wraps, even beside the release lens. */
 .u-palette-trigger {
   white-space: nowrap;
+}
+
+/* --------------------------------------------------------- landing hero ---- */
+
+.u-hero--land h1 {
+  font-size: clamp(2rem, 4.2vw, 3rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+.u-hero--land .u-hero__lead {
+  font-size: 1.15rem;
+  color: var(--u-dim);
+  margin: 0.75rem 0 0;
+}
+.u-btn--store {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.05rem;
+  padding-inline: 1.4rem;
+  min-block-size: 3rem;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+.u-btn--store:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 22px rgba(194, 0, 88, 0.35);
+}
+.u-chainlogos {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  padding: 0;
+  margin: 1.25rem 0 0;
+}
+.u-chainlogos li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.u-chainlogos img {
+  inline-size: 28px;
+  block-size: 28px;
+  border-radius: 50%;
+}
+.u-hero__fine {
+  margin: 0.9rem 0 0;
+  font-size: 0.85rem;
+  color: var(--u-dim);
+}
+.u-benefits {
+  list-style: none;
+  display: grid;
+  gap: 0.75rem;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+@media (min-width: 40rem) {
+  .u-benefits {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.u-benefits li {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid var(--u-hairline);
+  border-radius: var(--u-radius-lg);
+  background: var(--u-surface);
+}
+.u-benefits b {
+  font-size: 1rem;
+}
+.u-benefits li > span:last-child {
+  color: var(--u-dim);
+  font-size: 0.9rem;
+}
+.u-benefits__icon {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  border-radius: 0.75rem;
+  color: var(--sl-color-text-accent);
+  background: color-mix(in srgb, var(--sl-color-text-accent) 14%, transparent);
+  margin-block-end: 0.35rem;
+}
+.u-caution-line {
+  margin: 1rem 0 0;
+  font-size: 0.9rem;
+  color: var(--u-dim);
+}
+@media (prefers-reduced-motion: reduce) {
+  .u-btn--store {
+    transition: none;
+  }
+  .u-btn--store:hover {
+    transform: none;
+  }
+}
+
+.u-hero--land .u-shot__caption {
+  display: none;
+}
+.u-hero__sample {
+  display: flex;
+  justify-content: center;
+  margin: 0.6rem 0 0;
+}
+.u-hero__device {
+  margin: 0 auto;
+  max-inline-size: min(100%, 300px);
+  border-radius: 1.4rem;
+  padding: 0.45rem;
+  background: linear-gradient(160deg, #2a2d33, #101215);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35), inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  animation: u-hero-rise 600ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.u-hero__device img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  border-radius: 1rem;
+}
+@keyframes u-hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .u-hero__device {
+    animation: none;
+  }
 }
