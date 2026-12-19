@@ -4,7 +4,7 @@ description: The extension-free Universe Web Wallet and Universe Shielded Wallet
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: backend/shared/web-wallet/, frontend/web-wallet/
 lifecycle: experimental
-lastVerified: 2026-12-18
+lastVerified: 2026-12-19
 ---
 
 **Status:** early release. The web wallet runs at `wallet.bitcoinuniverse.io`, and Core links to it
@@ -27,7 +27,7 @@ end of this page.
 | Install | From the Chrome Web Store | Nothing to install |
 | Where keys are kept | Extension storage | Storage of the wallet page in this browser |
 | Chains | Bitcoin, Dogecoin, Zcash, Fractal Bitcoin | Bitcoin only |
-| What it can do | See [What this release authorizes](/docs-wallet/assets/support-state) | View, receive, and send bitcoin |
+| What it can do | See [What this release authorizes](/docs-wallet/assets/support-state) | View, receive, and send bitcoin. See your collectibles and tokens |
 | Addresses from the same phrase | Payment and ordinals addresses | The same payment and ordinals addresses |
 
 You can import your extension's recovery phrase, or an export of the extension's encrypted keys, and
@@ -43,6 +43,21 @@ see the same addresses. The two stay separate: connecting one never connects the
 - Send bitcoin. The review shows what leaves, the fee, and the change, before you approve.
 - Show the recovery phrase again, after entering your password. Change the password. Add accounts.
 - See which sites are connected, and disconnect them.
+
+## Screens
+
+On a computer the screens sit in a side rail. On a phone they sit in tabs at the bottom.
+
+- **Home.** Your balance, Send, Receive, Pay link and Coins, with a preview of your collectibles,
+  tokens and recent activity.
+- **Collectibles.** Your inscriptions and other collectibles as a gallery. Open one to see its art,
+  number and type, copy its ID, pin it, or view it on Universe.
+- **Tokens.** Runes, BRC-20 and the other token balances Universe can read for your addresses.
+- **Activity.** Your payments, with filters and a plain explanation of each one.
+- **Explore.** Universe apps, protocol hubs and featured collections. It works without a wallet.
+
+If Universe cannot check one kind of asset, the wallet says so and offers Retry. A missing answer is
+never shown as a zero balance.
 
 The wallet locks after 15 minutes without use. A send only uses coins that Universe has checked
 carry no inscription, rune, or Atomicals asset.
