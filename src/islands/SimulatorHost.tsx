@@ -99,6 +99,13 @@ function Host({
       </div>
 
       <div class="u-simhost__frame-wrap">
+        <p class="u-simhost__sample">
+          <span class="u-badge u-badge--caution">
+            <span class="u-badge-dot" aria-hidden="true" />
+            Sample data
+          </span>
+          <span>Nothing here is real or sent.</span>
+        </p>
         <iframe
           ref={frameRef}
           key={scenario}

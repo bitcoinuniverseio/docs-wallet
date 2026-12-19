@@ -1,6 +1,6 @@
 {
   "appName": {
-    "message": "Universe"
+    "message": "Universe Bitcoin Wallet"
   },
   "appDescription": {
     "message": "Self-custody wallet for Bitcoin, Dogecoin and Zcash. Coins that carry assets never fund a payment, and every signature is readable."
@@ -3222,12 +3222,12 @@
     "message": "Critical"
   },
   "assets_no_protocol_title": {
-    "message": "No asset protocol in this release"
+    "message": "No assets to show"
   },
   "assets_no_protocol_body": {
-    "message": "This build does not authorize any Bitcoin asset protocol, so there is nothing for the wallet to list here. Nothing is loading and nothing is hidden."
+    "message": "Asset protocols are not enabled in this version."
   },
   "assets_no_protocol_action": {
-    "message": "See protected outputs"
+    "message": "Protected outputs"
   }
 }

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkuniverse_bitcoin_wallet=self.webpackChunkuniverse_bitcoin_wallet||[]).push([[3577],{43577(e,n,s){async function u(e){return null}s.d(n,{requestInAppsInference:()=>u})}}]);

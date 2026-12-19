@@ -1683,6 +1683,14 @@ select:focus-visible {
   padding: 0.6rem;
   max-inline-size: 27rem;
 }
+.u-simhost__sample {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 0.5rem;
+  font-size: 0.8rem;
+  color: #c3c7cc; /* the frame wrap is black in both themes */
+}
 .u-simhost__frame {
   display: block;
   inline-size: 100%;

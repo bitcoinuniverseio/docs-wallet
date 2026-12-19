@@ -1,6 +1,6 @@
 {
   "appName": {
-    "message": "Universe"
+    "message": "Universe Bitcoin Wallet"
   },
   "appDescription": {
     "message": "Billetera de autocustodia para Bitcoin, Dogecoin y Zcash. Las monedas con activos nunca pagan un envío, y cada firma es legible."
@@ -2397,12 +2397,12 @@
     "message": "Crítico"
   },
   "assets_no_protocol_title": {
-    "message": "Esta version no incluye ningun protocolo de activos"
+    "message": "No hay activos que mostrar"
   },
   "assets_no_protocol_body": {
-    "message": "Esta compilacion no autoriza ningun protocolo de activos de Bitcoin, asi que no hay nada que mostrar aqui. No se esta cargando nada y no se oculta nada."
+    "message": "Los protocolos de activos no están activados en esta versión."
   },
   "assets_no_protocol_action": {
-    "message": "Ver salidas protegidas"
+    "message": "Salidas protegidas"
   }
 }

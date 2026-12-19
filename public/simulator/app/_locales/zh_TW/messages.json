@@ -1,6 +1,6 @@
 {
   "appName": {
-    "message": "Universe"
+    "message": "Universe Bitcoin Wallet"
   },
   "appDescription": {
     "message": "Bitcoin、Dogecoin 和 Zcash 的自我保管錢包。承載資產的幣不會用於支付，每一次簽名都清楚可讀。"
@@ -2415,12 +2415,12 @@
     "message": "嚴重"
   },
   "assets_no_protocol_title": {
-    "message": "此版本不包含資產協定"
+    "message": "沒有可顯示的資產"
   },
   "assets_no_protocol_body": {
-    "message": "此建置未授權任何比特幣資產協定，因此這裡沒有可顯示的內容。沒有正在載入的內容，也沒有隱藏任何內容。"
+    "message": "此版本未啟用資產協定。"
   },
   "assets_no_protocol_action": {
-    "message": "查看被保留的輸出"
+    "message": "受保護的輸出"
   }
 }

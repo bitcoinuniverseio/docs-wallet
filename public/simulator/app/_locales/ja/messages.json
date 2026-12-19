@@ -1,6 +1,6 @@
 {
   "appName": {
-    "message": "Universe"
+    "message": "Universe Bitcoin Wallet"
   },
   "appDescription": {
     "message": "Bitcoin、Dogecoin、Zcash のセルフカストディウォレット。資産を含むコインは支払いに使われず、すべての署名を読んで確認できます。"
@@ -2409,12 +2409,12 @@
     "message": "重大"
   },
   "assets_no_protocol_title": {
-    "message": "このリリースには資産プロトコルがありません"
+    "message": "表示する資産はありません"
   },
   "assets_no_protocol_body": {
-    "message": "このビルドは Bitcoin の資産プロトコルを一切許可していないため、ここに表示するものはありません。読み込み中ではなく、隠しているものもありません。"
+    "message": "このバージョンでは資産プロトコルは有効になっていません。"
   },
   "assets_no_protocol_action": {
-    "message": "保留中のアウトプットを見る"
+    "message": "保護された出力"
   }
 }

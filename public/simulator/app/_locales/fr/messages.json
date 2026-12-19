@@ -1,6 +1,6 @@
 {
   "appName": {
-    "message": "Universe"
+    "message": "Universe Bitcoin Wallet"
   },
   "appDescription": {
     "message": "Portefeuille autonome pour Bitcoin, Dogecoin et Zcash. Une pièce portant un actif ne paie jamais, et chaque signature est lisible."
@@ -2409,12 +2409,12 @@
     "message": "Critique"
   },
   "assets_no_protocol_title": {
-    "message": "Aucun protocole d'actifs dans cette version"
+    "message": "Aucun actif à afficher"
   },
   "assets_no_protocol_body": {
-    "message": "Cette version n'autorise aucun protocole d'actifs Bitcoin, il n'y a donc rien a afficher ici. Rien n'est en cours de chargement et rien n'est masque."
+    "message": "Les protocoles d'actifs ne sont pas activés dans cette version."
   },
   "assets_no_protocol_action": {
-    "message": "Voir les sorties protegees"
+    "message": "Sorties protégées"
   }
 }
