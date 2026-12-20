@@ -4,7 +4,7 @@ description: Watch a Bitcoin address, extended public key, public descriptor, CO
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: frontend/ui/pages/Account/CreateColdWalletScreen/index.tsx, frontend/web-wallet/FindAssetsPanel.tsx
 lifecycle: experimental
-lastVerified: 2026-12-09
+lastVerified: 2026-12-20
 ---
 
 import { Aside } from '@astrojs/starlight/components';
@@ -16,7 +16,7 @@ import { Aside } from '@astrojs/starlight/components';
 
 ## What it supports
 
-You can open **Watch a wallet** directly from **Add wallet** in the Chrome extension (developer mode is not required) or from the Web Wallet welcome screen. Every supported format works without a camera through paste or local file selection.
+You can open **Watch a wallet** directly from **Add wallet** or **Restore wallet** in the Chrome extension (developer mode is not required) or from the Web Wallet welcome screen. Every supported format works without a camera through paste or local file selection. Watch-only accounts hold zero signing privileges across every provider, deep-link, and agent route.
 
 - **Single Bitcoin address:** Base58Check or SegWit address validated locally and shown as **One address**. Universe Wallet never expands a single address into a wallet or invents fake public keys.
 - **Public extended keys:** `xpub`, `tpub`, `ypub`, `upub`, `zpub`, and `vpub`. Depth-3 account keys derive receive (`/0/i`) and change (`/1/i`) branches; depth-4 external keys derive `/i` receive-only; depth-4 change keys are marked change-only and excluded from Receive. Neutral `xpub`/`tpub` keys always ask you to pick a script type explicitly instead of guessing.
@@ -35,7 +35,7 @@ Previewing and comparing addresses makes zero network requests. When you choose 
 2. Paste a public address, extended key, or descriptor, open a local `.json`/`.txt` export file, or click **Scan QR code** only if you want camera input.
 3. For neutral `xpub`/`tpub` keys or multi-entry COLDCARD/Sparrow files, pick the exact script type or account entry.
 4. Use **Compare on your device** to confirm the first derived address matches what your other wallet or hardware device displays. Mismatches block saving.
-5. Choose **Check balance** for a bounded lookup, or **Save watch-only** to store the record in an authenticated AES-256-GCM encrypted local container protected by your password (no signing keys are created).
+5. Choose **Check balance** for a bounded lookup, or **Save watch-only** to store the record in an authenticated AES-256-GCM encrypted local container protected by your password (no signing keys are created). Encrypted per-account monitoring cursors reconcile chain reorganizations, suppress stale alarms, and redact external notifications so addresses, xpubs, and amounts never leak.
 
 ## Common failures
 
