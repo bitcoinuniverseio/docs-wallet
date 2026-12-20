@@ -1,6 +1,6 @@
 ---
 title: Known limitations
-description: Every limit of Universe Wallet 2.0.14 that could be established from source, including the ones that are inconvenient to admit.
+description: Every limit of Universe Wallet that could be established from source, including the ones that are inconvenient to admit.
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: docs/ROUTE-INVENTORY.json, docs/PUBLIC-CAPABILITY-SUMMARY.json, docs/STORE-LISTING.md
 lifecycle: experimental
@@ -14,8 +14,8 @@ it through [support](/docs-wallet/help/support).
 
 ## Release position
 
-- **The published build is 1.0.13, from April 2025.** This documentation describes the
-  {snapshot.walletVersion} source tree, which has not been submitted or published. See
+- **The Chrome Web Store build is 2.0.22, updated 9 December 2026.** This documentation describes the
+  {snapshot.walletVersion} source tree, which can be ahead of the store build. See
   [Which version you are running](/docs-wallet/start/versions).
 - **No protocol operation is authorized in the committed baseline.**
   {snapshot.supportedProtocolCount} of {snapshot.protocolCount}. Authorization is attached at release
@@ -82,13 +82,12 @@ it through [support](/docs-wallet/help/support).
 Stated here rather than described elsewhere, because an unverifiable claim in a wallet manual is a
 liability.
 
-- **No screenshots of the product exist in this documentation.** The product's own capture harness
-  currently runs the wallet offline, so every screen it captures settles into an empty or error state.
-  Rather than present a mock as a real capture, this site uses hand-authored diagrams and describes
-  interfaces in words.
-- **The behaviour of the published 1.0.13 build could not be verified.** Its source is not the tree
-  this documentation was written against. Where this site and your wallet disagree, your wallet is
-  correct.
+- **Screenshots use sample data.** The product's capture harness runs the wallet offline with fixed
+  sample accounts, so every capture and the simulator carry a Sample data label. No balance, address
+  or activity shown is real.
+- **The store build's behaviour is described, not separately tested.** This documentation was
+  written against the {snapshot.walletVersion} source tree. Where this site and your wallet disagree,
+  your wallet is correct.
 
 ## Related
 

@@ -420,6 +420,9 @@
   font-weight: 500;
   letter-spacing: 0;
 }
+.BalanceCard_usdValue__4ioTu:empty {
+  display: none;
+}
 .BalanceCard_detailsWrapper__7hd6h {
   width: 100%;
   max-width: 100%;

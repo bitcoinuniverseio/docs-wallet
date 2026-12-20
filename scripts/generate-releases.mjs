@@ -39,31 +39,36 @@ if (existsSync(contractPath)) {
   }
 }
 
-// The store build's publication date is recorded in the wallet repository's
-// store listing and in this site's versions page. It predates the current
-// source tree by more than a year and carries no capability snapshot here.
+// The store build's version and update date are read from the public Chrome
+// Web Store listing (item fjalkkkbjffhgdoheannkodafhemfdba). Update STORE when
+// a new build goes live there.
+const STORE = { version: '2.0.22', publishedAt: '2026-12-09' };
+const chains = snapshot.chains.map((chain) => ({
+        chain: chain.id,
+        networks: chain.networks.map((network) => network.toLowerCase()),
+      }));
+
 const catalog = {
   schemaVersion: 'universe-doc-releases-v1',
   generatedAt: new Date().toISOString(),
   defaultReleaseId: `wallet-${snapshot.walletVersion}`,
   releases: [
     {
-      id: 'wallet-1.0.13-store',
-      version: '1.0.13',
+      id: `wallet-${STORE.version}-store`,
+      version: STORE.version,
       channel: 'store',
       publicationStatus: 'published',
-      publishedAt: '2025-04-15',
+      publishedAt: STORE.publishedAt,
       sourceCommit: null,
       capabilitySnapshotSha256: null,
-      chains: [{ chain: 'bitcoin', networks: ['mainnet'] }],
+      chains,
       documentationStatus: 'reference-only',
       knownLimitations: [
-        'Predates the current documentation by more than a year; screens described here may not exist in this build.',
-        'Predates Zcash support entirely.',
-        'Protocol authorization state is not verifiable from this site for this build.',
+        `This source tree authorizes ${snapshot.supportedProtocolCount} of ${snapshot.protocolCount} protocols; every write operation fails closed.`,
+        'Built before the art-first screens shown in the atlas and simulator.',
       ],
       notes:
-        'The build published to the Chrome Web Store in April 2025. Where this documentation and that build disagree, the installed build is correct for you.',
+        'The build on the Chrome Web Store. Where this documentation and that build disagree, the installed build is correct for you.',
     },
     {
       id: `wallet-${snapshot.walletVersion}`,
@@ -73,34 +78,27 @@ const catalog = {
       publishedAt: null,
       sourceCommit,
       capabilitySnapshotSha256: snapshotSha256,
-      chains: snapshot.chains.map((chain) => ({
-        chain: chain.id,
-        networks: chain.networks.map((network) => network.toLowerCase()),
-      })),
+      chains,
       documentationStatus: 'described',
       knownLimitations: [
         `This source tree authorizes ${snapshot.supportedProtocolCount} of ${snapshot.protocolCount} protocols; every write operation fails closed.`,
-        'Not submitted to the Chrome Web Store; no user has this build unless they built it from source.',
+        'Screens in the atlas and simulator come from this source tree, which can be ahead of the store build.',
       ],
       notes:
         'The source tree every page on this site was verified against. Its capture set, simulator, and provider contract all pin this version.',
     },
     {
-      id: 'wallet-qualification-candidate-2026-08',
-      version: snapshot.walletVersion,
-      channel: 'candidate',
-      publicationStatus: 'unpublished',
-      publishedAt: null,
+      id: 'wallet-1.0.13-store',
+      version: '1.0.13',
+      channel: 'store',
+      publicationStatus: 'superseded',
+      publishedAt: '2025-04-15',
       sourceCommit: null,
       capabilitySnapshotSha256: null,
       chains: [{ chain: 'bitcoin', networks: ['mainnet'] }],
       documentationStatus: 'not-described',
-      knownLimitations: [
-        'A qualification campaign covering thirteen Zerdinals and ZRunes operations completed against one candidate commit, and that authorization was never published.',
-        'The candidate build is not documented on this site because no artifact users could install came from it.',
-      ],
-      notes:
-        'Recorded so the release history is honest: an authorizable artifact exists, and it has not been published.',
+      knownLimitations: ['Replaced on the Chrome Web Store by the 2.0 builds.'],
+      notes: 'The first store build, kept so the release history is complete.',
     },
   ],
 };
