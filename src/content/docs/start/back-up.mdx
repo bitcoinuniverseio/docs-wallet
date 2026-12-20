@@ -4,7 +4,7 @@ description: How to record recovery phrases and case-sensitive WIF private keys 
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: frontend/ui/pages/Settings/ExportMnemonicsScreen.tsx, frontend/ui/pages/Settings/ExportPrivateKeyScreen.tsx
 lifecycle: experimental
-lastVerified: 2026-12-09
+lastVerified: 2026-12-20
 ---
 
 import Diagram from '../../../components/Diagram.astro';
@@ -34,7 +34,8 @@ Your recovery phrase (or single-key WIF private key) is the wallet. Whoever hold
 - **Masked by default after unlock:** entering your password unlocks a timed reveal session, while keeping WIF keys, hex keys, recovery words, and optional BIP-39 passphrases masked until you deliberately select **Reveal**.
 - **Case-exact WIF rendering:** Base58Check WIF private keys are case-sensitive. Universe Wallet renders WIF and hex values in monospace with no uppercase transform, ligatures, ellipsis, or browser translation (`translate="no"`). Copy upper and lower case exactly when writing a WIF key by hand.
 - **Dedicated copy controls:** use the explicit **Copy** button rather than clicking raw secret text. Browsers cannot guarantee automatic clipboard clearing, so clear your clipboard yourself after pasting.
-- **Automatic masking:** revealed secrets hide immediately on window blur, tab hide, navigation, account change, print (`beforeprint` and print stylesheets), explicit **Hide**, or session expiry (45s for private keys, 60s for recovery phrases).
+- **Private local WIF check:** inside the unlocked Private Key screen, select **Verify backup locally** to type or paste your handwritten WIF key in memory and immediately detect exact case match or uppercase corruption. Nothing is uploaded, logged, or stored, and the input wipes automatically on hide, blur, print, or expiry.
+- **Automatic masking:** revealed secrets hide immediately on window blur, tab hide, navigation, account change, print (`beforeprint` and `@media print` rules covering both legacy and v3 secret cards and word grids), explicit **Hide**, or session expiry (45s for private keys, 60s for recovery phrases).
 
 ## Where to write it
 
