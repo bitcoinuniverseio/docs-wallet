@@ -1,9 +1,9 @@
 {
   "schemaVersion": "universe-docs-captures-imported-v1",
-  "importedAt": "2026-12-20T07:28:12.346Z",
+  "importedAt": "2026-12-20T07:55:57.605Z",
   "releaseId": "wallet-2.0.23",
   "walletVersion": "2.0.23",
-  "exportManifestSha256": "487393675eeb2eab7d999eb956e9e5366805ce0b77d3042eec7839a7650e44c1",
+  "exportManifestSha256": "522f0c157057e415598834c0aa5a67bc0aac5091cff621e37e4cc972c8bb83a0",
   "captures": [
     {
       "captureId": "address-type--dark--360",
@@ -36,7 +36,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
@@ -100,7 +100,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -167,7 +167,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 600,
@@ -234,7 +234,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 600,
@@ -299,35 +299,35 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 600,
-      "masterSha256": "78a5ebbe54ff1bf7e6620865545c526b1d21b2f467ad2b6157ef3da0a384200b",
+      "masterSha256": "53ea294e3a208ffd36c11c8118d38f20e3e6af2ced40b128821de5d1237a76a7",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 600,
           "path": "captures/approval-switch-chain--dark--400.png",
-          "sha256": "78a5ebbe54ff1bf7e6620865545c526b1d21b2f467ad2b6157ef3da0a384200b",
-          "byteSize": 38057
+          "sha256": "53ea294e3a208ffd36c11c8118d38f20e3e6af2ced40b128821de5d1237a76a7",
+          "byteSize": 38065
         },
         {
           "format": "webp",
           "width": 400,
           "height": 600,
           "path": "captures/approval-switch-chain--dark--400.webp",
-          "sha256": "570e169e7f1f74fdc321b3b8e0e175795867fb636f8d767459bd3c4cd1397cf5",
-          "byteSize": 10248
+          "sha256": "60816646852762c0a3770393b084ad11cb55def44cf722d5706cc0710fadf8ef",
+          "byteSize": 10250
         },
         {
           "format": "avif",
           "width": 400,
           "height": 600,
           "path": "captures/approval-switch-chain--dark--400.avif",
-          "sha256": "2ea85aab0434b3d8bd0829f5c4f8385140865d0d26d5f9768a06b0ecc285e44f",
-          "byteSize": 5758
+          "sha256": "881de1aa0ba89cc1cb0ccc30cbadb13e8db366571ee871ea2deb35ae4fc0dbe3",
+          "byteSize": 5759
         }
       ],
       "blurPlaceholder": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoQABgAPxFysVAsJqSisAgBgCIJYgABHvCBHPPGX+9wAAD++97FifL7jmnw0eeEInA5c0fs2lU+hA8fJgKImuHazu5fijpy5tbAAA=="
@@ -364,26 +364,26 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 600,
-      "masterSha256": "2dcd031f6a944db10eb2f9d8c3464520a7ccbeccc8c15d5c407346c345807697",
+      "masterSha256": "02a86285b6aefdc0ffb777c8bb0f95d944a24c76af19f23281a1ab13eb143ad8",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 600,
           "path": "captures/approval-switch-chain--light--400.png",
-          "sha256": "2dcd031f6a944db10eb2f9d8c3464520a7ccbeccc8c15d5c407346c345807697",
-          "byteSize": 30772
+          "sha256": "02a86285b6aefdc0ffb777c8bb0f95d944a24c76af19f23281a1ab13eb143ad8",
+          "byteSize": 30781
         },
         {
           "format": "webp",
           "width": 400,
           "height": 600,
           "path": "captures/approval-switch-chain--light--400.webp",
-          "sha256": "c11eff8fd03d7703ee218d5b88134aecb3933dfbc2c78757b81021cb87e5eb44",
+          "sha256": "f8c1c61279b28edbaced8f2fcc4a8defa2ad6acfad5b619c6672e7a4d396331f",
           "byteSize": 10220
         },
         {
@@ -391,8 +391,8 @@
           "width": 400,
           "height": 600,
           "path": "captures/approval-switch-chain--light--400.avif",
-          "sha256": "037ec776487f0525efdf538aaa3f1c5d0ee8fb1b43ffd70526b25beebe4afd02",
-          "byteSize": 5796
+          "sha256": "b19231829f31d79c60fb39d451965f9e5ac6bcab2de8bfb56f97068a35ff9bcc",
+          "byteSize": 5797
         }
       ],
       "blurPlaceholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAABwAwCdASoQABgAPxFysFAsJqSisAgBgCIJYmDrWUEw+xsImAAA/vjG49YovYYMRhkdCP7no8Xi6OTz6zWxa9PlN1AWAAAA"
@@ -431,7 +431,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 600,
@@ -498,7 +498,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 600,
@@ -561,7 +561,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
@@ -624,7 +624,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -686,7 +686,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 1100,
       "intrinsicHeight": 800,
@@ -748,7 +748,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
@@ -810,7 +810,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -872,7 +872,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -935,7 +935,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
@@ -998,7 +998,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -1061,7 +1061,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -1125,35 +1125,35 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 1100,
       "intrinsicHeight": 800,
-      "masterSha256": "ba823ebf5ec6b80a766ae8b3e25f8dd16bdbf1e575703101aa37cc584fcae88f",
+      "masterSha256": "5638b344d70e990e0068e81a80b0cdb02387ff3334d1998d94ddb2037cd1fd9a",
       "derivatives": [
         {
           "format": "png",
           "width": 1100,
           "height": 800,
           "path": "captures/home--dark--1100.png",
-          "sha256": "ba823ebf5ec6b80a766ae8b3e25f8dd16bdbf1e575703101aa37cc584fcae88f",
-          "byteSize": 198688
+          "sha256": "5638b344d70e990e0068e81a80b0cdb02387ff3334d1998d94ddb2037cd1fd9a",
+          "byteSize": 199738
         },
         {
           "format": "webp",
           "width": 1100,
           "height": 800,
           "path": "captures/home--dark--1100.webp",
-          "sha256": "75e343c009d9fed7809575e4129b77d14fb239400e71f63d2f97097f0def2e8d",
-          "byteSize": 21226
+          "sha256": "6cfb2072a268390560e8efcce2fd53e22325749af17f2bd6f324ea5dc9d75708",
+          "byteSize": 21740
         },
         {
           "format": "avif",
           "width": 1100,
           "height": 800,
           "path": "captures/home--dark--1100.avif",
-          "sha256": "06854a2b6eaee78623b7df58c9261b281d5759c39d42feed428442f8bc581b02",
-          "byteSize": 12758
+          "sha256": "7edb7251716901a25e971a21c7c923464d654102d10722fc393d5949953e7d6f",
+          "byteSize": 12816
         }
       ],
       "blurPlaceholder": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoQAAwABABoJbAAAuda7qYbYgD+8qDX/zVYeBHKDI/wGIG24A/9k7UGpX1HAAAA"
@@ -1189,38 +1189,38 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
-      "masterSha256": "50d3b104a19043ac271f997ce26a53cab68c46f4ee52493af3940f88c8410c32",
+      "masterSha256": "090698f9d4bf4da2362c6d41413897a6ea9499ea744903c9300c070be05fc27a",
       "derivatives": [
         {
           "format": "png",
           "width": 360,
           "height": 720,
           "path": "captures/home--dark--360.png",
-          "sha256": "50d3b104a19043ac271f997ce26a53cab68c46f4ee52493af3940f88c8410c32",
-          "byteSize": 98378
+          "sha256": "090698f9d4bf4da2362c6d41413897a6ea9499ea744903c9300c070be05fc27a",
+          "byteSize": 99149
         },
         {
           "format": "webp",
           "width": 360,
           "height": 720,
           "path": "captures/home--dark--360.webp",
-          "sha256": "dfbf47e162aa9adc9728df0dd44f98da71ec139007d7797458386f49c2850e75",
-          "byteSize": 15208
+          "sha256": "85e75ed1cb378623a457d3cf2cce1cdb5d1c495bcec181589ce2eb64cf8a4f22",
+          "byteSize": 15610
         },
         {
           "format": "avif",
           "width": 360,
           "height": 720,
           "path": "captures/home--dark--360.avif",
-          "sha256": "cd45eba1e051946b209275545603f81a6d3ded864921a9e1ea493c9db37ff324",
-          "byteSize": 9728
+          "sha256": "17c646a5a58d8b409c3376c5bfeaa038bc40769a55083f1532e78b4d30ccd65a",
+          "byteSize": 9957
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAwAwCdASoQACAAPxFysFAsJqSisAgBgCIJZWM+ADsAligAAP7ugISUnlQbYUiIJoAHE5/afKLh3YBTqNmh/dMg6jIQAA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAwCdASoQACAAPxF0sFCsJqSisAgBgCIJZWM+ADr+ZDAA/u6AhJSeVBthSIgmgAbos38ybtz8Gt6UsOzXqEt8F7HCEAAA"
     },
     {
       "captureId": "home--dark--400",
@@ -1253,38 +1253,38 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "2c65d190a797aafd3fb0505598d49fcbded3b2f53b6041e316e2f528c56c27ce",
+      "masterSha256": "435634698b4be0a229f62003be4c8e70875a8c9eb8d0a84d20ec5d6ae30abe77",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/home--dark--400.png",
-          "sha256": "2c65d190a797aafd3fb0505598d49fcbded3b2f53b6041e316e2f528c56c27ce",
-          "byteSize": 102470
+          "sha256": "435634698b4be0a229f62003be4c8e70875a8c9eb8d0a84d20ec5d6ae30abe77",
+          "byteSize": 103159
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/home--dark--400.webp",
-          "sha256": "4c8cf9ce3144391da2e3a6690fb7d5ca4573c650208814dd9893236fd5bd9db4",
-          "byteSize": 15108
+          "sha256": "4296e7c69346431a1d3d9e77502a3aaa33323ae3a400351578c78c60586e247a",
+          "byteSize": 15534
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/home--dark--400.avif",
-          "sha256": "8e00d9ef83194157d137d9ba2c823925d0b0290435394bedd6d53f3f08291549",
-          "byteSize": 9961
+          "sha256": "c61b25c2b5bdae2dcc8a9b49c3062ac1953b2aed4c9d0c419eb025274dcb8281",
+          "byteSize": 10089
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAABQAwCdASoQAB0APxFysFAsJqSisAgBgCIJZ2R5ADZ/t6MvAAD+7rDDozqClqF2xIE7ypNFZuTj6a/tYS1fTmLDgAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAgCdASoQAB0APxFysFAsJqSisAgBgCIJZ2BfADdYAAD+7rDDozkqbxoW6bsNgxWRJNtqZml3DaxnTEKsPe4diAAAAA=="
     },
     {
       "captureId": "home--dark--430",
@@ -1317,38 +1317,38 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 430,
       "intrinsicHeight": 720,
-      "masterSha256": "4484713cc7e96cbcf2dfc46e369c231ec202e58bdc7b56eac20b4b01260c8ee5",
+      "masterSha256": "06a9c78f973cb4aa993a2938f30e88d84054e4e65c3a56f710e558116077bb90",
       "derivatives": [
         {
           "format": "png",
           "width": 430,
           "height": 720,
           "path": "captures/home--dark--430.png",
-          "sha256": "4484713cc7e96cbcf2dfc46e369c231ec202e58bdc7b56eac20b4b01260c8ee5",
-          "byteSize": 106017
+          "sha256": "06a9c78f973cb4aa993a2938f30e88d84054e4e65c3a56f710e558116077bb90",
+          "byteSize": 106661
         },
         {
           "format": "webp",
           "width": 430,
           "height": 720,
           "path": "captures/home--dark--430.webp",
-          "sha256": "7ce0b47f0965161db49fc24b6e9eb02a4393e2029818f052c7c24fe67a86bf8b",
-          "byteSize": 15362
+          "sha256": "43fe0336f4186dfad3327e08b4522e326bc21126dc3c4d3e080c7d6f75f2ecb3",
+          "byteSize": 15652
         },
         {
           "format": "avif",
           "width": 430,
           "height": 720,
           "path": "captures/home--dark--430.avif",
-          "sha256": "7cb5127e2e77b89bb24cb66d7a4047fb582cb92f03d3371163eb913a4e3e9deb",
-          "byteSize": 9997
+          "sha256": "bc42897683adbb30275cf08d5cdd43696b4d9b471cbe0bac6b579305ee0bb867",
+          "byteSize": 10141
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAABQAwCdASoQABsAPxFwsFAsJiSisAgBgCIJZwAAeta8YVDGmAD+7rDZWHeZY31Q4sx1XPXdoyq0NbQAAAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAABQAwCdASoQABsAPxFysFCsJqSisAgBgCIJZwAAetbB/gppPAD+7rDZWHeZY31Q4sx07PHPxoXF/7M4AAA="
     },
     {
       "captureId": "home--dark--536",
@@ -1381,38 +1381,38 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 536,
       "intrinsicHeight": 720,
-      "masterSha256": "a8beee72f3abd560b121526bc85fd87b292e143251a45cf5e30fe7a18e89dac4",
+      "masterSha256": "ef19b10f01aa7033fbec3a54c4a0d619b33c4c0bf4ce4405277fd3ecb2e489b1",
       "derivatives": [
         {
           "format": "png",
           "width": 536,
           "height": 720,
           "path": "captures/home--dark--536.png",
-          "sha256": "a8beee72f3abd560b121526bc85fd87b292e143251a45cf5e30fe7a18e89dac4",
-          "byteSize": 116555
+          "sha256": "ef19b10f01aa7033fbec3a54c4a0d619b33c4c0bf4ce4405277fd3ecb2e489b1",
+          "byteSize": 117194
         },
         {
           "format": "webp",
           "width": 536,
           "height": 720,
           "path": "captures/home--dark--536.webp",
-          "sha256": "8b5981bcd433abc5cc473c9ffa8b82fd59fa1ab1dc686f55a8f7386eaec7e536",
-          "byteSize": 15860
+          "sha256": "70e7ee7b54be9561cddaa1e8fef63836cad965992fd6c0cdc23d351dca186721",
+          "byteSize": 16110
         },
         {
           "format": "avif",
           "width": 536,
           "height": 720,
           "path": "captures/home--dark--536.avif",
-          "sha256": "47cbc88372fc740c7e8c6b4828b789518bd33e1183d8b2a14241d9e053db5c08",
-          "byteSize": 10362
+          "sha256": "790d637f6dc4462b26078a28e21c610b340e4ae960c3a3e5eaf21e5d4b5dae80",
+          "byteSize": 10469
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAAAwAwCdASoQABUAPxFysFAsJqSisAgBgCIJaQAAewDLOXkgAP7u3cyZlyoaQGs5xWqLOigA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAgCdASoQABUAPxFysFAsJqSisAgBgCIJaQAAeyAA/u7dzJmXKhr7jEPliSwja4ZTBgKEzhcAAAAA"
     },
     {
       "captureId": "home--light--400",
@@ -1445,38 +1445,38 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "fc84db2a84f1ff48dd233940a1af7737c9f79b5e90df19a895f3f7b8032d61ed",
+      "masterSha256": "92dbda3d18dca95b65553a01a37a59b7a3a7d5e4c632e66d122413639c3033de",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/home--light--400.png",
-          "sha256": "fc84db2a84f1ff48dd233940a1af7737c9f79b5e90df19a895f3f7b8032d61ed",
-          "byteSize": 91605
+          "sha256": "92dbda3d18dca95b65553a01a37a59b7a3a7d5e4c632e66d122413639c3033de",
+          "byteSize": 92446
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/home--light--400.webp",
-          "sha256": "68e4950eee2208afca7e4a903328577b922e5c094819956c90681c6e27d909d3",
-          "byteSize": 15126
+          "sha256": "86136b6f921ceed07034f09abe1685d458fb4f024bdc095f01f7dfce446064c5",
+          "byteSize": 15510
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/home--light--400.avif",
-          "sha256": "e11976789ebe43731761e5f3cb8e30672232207d466271cd11c729742828d83c",
-          "byteSize": 9897
+          "sha256": "970f74af62a2c36ee8eff4bb7300463d3c78a0b0c5b1cfca8fef141b688a9714",
+          "byteSize": 10005
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAgCdASoQAB0APxFysFCsJqSisAgBgCIJZwDKADKUAAD+729i8fyL0ccd/qjBchrTtnXpsZaUdSJwAAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAABwAwCdASoQAB0APxFysFAsJqSisAgBgCIJZwDKADJzWYQDFgAA/u9vYvH8i9HHs6dM08DwvHaLfFHTEPYjOERAAAA="
     },
     {
       "captureId": "home--oled--400",
@@ -1509,38 +1509,38 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "ef349c731f5046c7385fd82414acf65899389c1afb4cdc02d08c63798ff61e88",
+      "masterSha256": "c799f191b19883810db0a25af9f8517aa1d03d42d474d980d4e84d3f11149871",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/home--oled--400.png",
-          "sha256": "ef349c731f5046c7385fd82414acf65899389c1afb4cdc02d08c63798ff61e88",
-          "byteSize": 85149
+          "sha256": "c799f191b19883810db0a25af9f8517aa1d03d42d474d980d4e84d3f11149871",
+          "byteSize": 85973
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/home--oled--400.webp",
-          "sha256": "21b8f73a2f04b540ef1bf0482c5970f16781670928e4d3aab7aeb0a535562e7d",
-          "byteSize": 15334
+          "sha256": "da1659e608b006fdbaff86f02a42261f3ec5a9ba0aaba9cbaa8ac1c138287aa5",
+          "byteSize": 15856
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/home--oled--400.avif",
-          "sha256": "e4d332fb9af5094a7d5b6c47cb047112792f598de257d1776af6fba1826c7be7",
-          "byteSize": 9824
+          "sha256": "1690850132b6a82e589fc4c508d674ae556b04ce3a439507f9b5fdeb1059183e",
+          "byteSize": 9949
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAwCdASoQAB0APxFysFAsJqSisAgBgCIJZwAAUrfo2RKWlP8osAD+6eq5HxJEEhXlnnasdAF4YJznON2IIjp5Ceg0AAAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACQAwCdASoQAB0APxFysFAsJqSisAgBgCIJZwAAUrfo2RJnJQIAAP7p6rkfEkQSFeWedqx0AXhgnOc/VTiec/KeHrAuLh0AAAA="
     },
     {
       "captureId": "home-populated--dark--360",
@@ -1576,7 +1576,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
@@ -1643,7 +1643,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -1710,7 +1710,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -1773,7 +1773,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -1836,7 +1836,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -1897,7 +1897,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
@@ -1958,7 +1958,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -2019,7 +2019,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -2080,7 +2080,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
@@ -2141,7 +2141,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -2202,7 +2202,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -2264,7 +2264,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -2326,7 +2326,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -2388,7 +2388,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -2450,7 +2450,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -2514,7 +2514,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -2578,7 +2578,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -2644,38 +2644,38 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
-      "masterSha256": "f16406dbbeefb8ea1b8dfdec34bb98608074aa240a7af7713b53772c74ce5507",
+      "masterSha256": "e5453439b20a812b1e4024a412853b2815023d62d43adf3c758896ec36ab8f06",
       "derivatives": [
         {
           "format": "png",
           "width": 360,
           "height": 720,
           "path": "captures/receive--dark--360.png",
-          "sha256": "f16406dbbeefb8ea1b8dfdec34bb98608074aa240a7af7713b53772c74ce5507",
-          "byteSize": 111726
+          "sha256": "e5453439b20a812b1e4024a412853b2815023d62d43adf3c758896ec36ab8f06",
+          "byteSize": 111589
         },
         {
           "format": "webp",
           "width": 360,
           "height": 720,
           "path": "captures/receive--dark--360.webp",
-          "sha256": "c4034741ed367506bb6e53ca04f2ba1d8cdc62b8a68562b600054b47f0d1bcb0",
-          "byteSize": 18460
+          "sha256": "ca8b629f3c3c352fd34c34936f508e1f283af27c8acb26943c474008a3ca9a24",
+          "byteSize": 18450
         },
         {
           "format": "avif",
           "width": 360,
           "height": 720,
           "path": "captures/receive--dark--360.avif",
-          "sha256": "dd7c6c4676912262f64be605056de7f78ac0cf80bf6b1d79fe593d289dcd8956",
-          "byteSize": 8209
+          "sha256": "43bac48fae6e8b7b015f226a7f02f27da474ed77c174ceb3cdaadffbd8bc14bc",
+          "byteSize": 8218
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwBACdASoQACAAPxF8tFGsKCUisAgBgCIJQBdgDSwwkqGszBkROu9dhLAA/vnKlK1AhJ+GEQ/k/ZrhtlVBYz7+QhaDLk/aadMKjhOg4UK0C5QgWuEDSX+sWJ/tfDUc6qqAAA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwBACdASoQACAAPxF0tFAsJyUisAgBgCIJQBdgDSv/yZ0UOAmt/+PFeOAA/vr9Z2ZtQH3ToWebqv7xR/k+xjlLzKBW6C5SLgO4dxaC0rVgWmGGpTRaE/fT7a0b5UzXHIbLFrxwAAA="
     },
     {
       "captureId": "receive--dark--400",
@@ -2710,35 +2710,35 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "917967ebf5ba0154436aee637112e8a24bcb6f036ca7c3ba0382babe58a7304b",
+      "masterSha256": "828c404a8202ad3883cfb79049467e8edd698ca796355ea87da7696952dc51c5",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/receive--dark--400.png",
-          "sha256": "917967ebf5ba0154436aee637112e8a24bcb6f036ca7c3ba0382babe58a7304b",
-          "byteSize": 122893
+          "sha256": "828c404a8202ad3883cfb79049467e8edd698ca796355ea87da7696952dc51c5",
+          "byteSize": 122777
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/receive--dark--400.webp",
-          "sha256": "a8faa5f027758e494879427e98ae472f4c8e86cd29842dd9cc71f26c69bc4914",
-          "byteSize": 18762
+          "sha256": "15e5863b7108d403fdede4b467b75c8beee41e6195dc7a646801d69323609188",
+          "byteSize": 18756
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/receive--dark--400.avif",
-          "sha256": "c9a67bac9e32d8fd2722d82d9893ee9b210f1470faca2e83f0afc912d509b938",
-          "byteSize": 8169
+          "sha256": "7bbf0fd496506068f916486fe5740b85cca90d08568a94e84711f5b9f69b2a68",
+          "byteSize": 8149
         }
       ],
       "blurPlaceholder": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoQAB0ALtGIxGIkLCwsDADQSgDE2EOpXZ1QnPi/uDUeRhAAAP7y1bvYX1RP+MEFNgef/XElTo1c6KHNxxR6W+qFt7sQs+ZxjoTpPCDdpA42eqIAzHCPPhdeiAAAAA=="
@@ -2776,35 +2776,35 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "d2d25dd5881cbba910722c8dbe05bb626abfa5f7cb910715c7e35b8095de8ff4",
+      "masterSha256": "7e2470523ea33b94e258ded9a60bb5cf75046a7b6ecc1ab2a2fa512ae73a598d",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/receive--light--400.png",
-          "sha256": "d2d25dd5881cbba910722c8dbe05bb626abfa5f7cb910715c7e35b8095de8ff4",
-          "byteSize": 124135
+          "sha256": "7e2470523ea33b94e258ded9a60bb5cf75046a7b6ecc1ab2a2fa512ae73a598d",
+          "byteSize": 124061
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/receive--light--400.webp",
-          "sha256": "521f49873733882c8e1239d4c875dc8515044e64b523dab0af11b8237c5248b7",
-          "byteSize": 18154
+          "sha256": "1887e865b83385612653520d9963e8f29a57acdbe872555e30ea5e32403cca90",
+          "byteSize": 18146
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/receive--light--400.avif",
-          "sha256": "d1f349ae2bbe82f6df68ce4d1d0b41fcd1b3821df88a5b49d248969d208d5610",
-          "byteSize": 8122
+          "sha256": "0b12cd58c4e411ea92fbf2125bb3529eec2aef709900c5b897885f97e64961e0",
+          "byteSize": 8097
         }
       ],
       "blurPlaceholder": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABQBACdASoQAB0APxF4slEsJ6SisAgBgCIJQBidyAAG0A4LnqecJGobNWwAAP7tPGJBDe29pIrDscveh9MRzFhgh60y/dXJGR3UrHd4Aq09vG8HRjieJx+hbq5ZdqOe3DYoAA=="
@@ -2839,7 +2839,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
@@ -2902,7 +2902,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -2967,7 +2967,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
@@ -3032,7 +3032,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -3102,7 +3102,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
@@ -3172,7 +3172,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -3242,7 +3242,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -3306,7 +3306,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 1100,
       "intrinsicHeight": 800,
@@ -3370,7 +3370,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
@@ -3434,7 +3434,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -3498,7 +3498,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -3562,7 +3562,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -3626,7 +3626,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -3690,7 +3690,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -3752,7 +3752,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
@@ -3814,7 +3814,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -3876,7 +3876,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -3937,7 +3937,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -3998,7 +3998,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -4059,7 +4059,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
@@ -4120,7 +4120,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -4181,7 +4181,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -4242,7 +4242,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
@@ -4303,7 +4303,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -4364,7 +4364,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
@@ -4430,7 +4430,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
@@ -4496,7 +4496,7 @@
       },
       "releaseId": "wallet-2.0.23",
       "walletVersion": "2.0.23",
-      "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+      "walletSourceCommit": "aadaa5d89252252da3c359275959ac2d99de42df",
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
