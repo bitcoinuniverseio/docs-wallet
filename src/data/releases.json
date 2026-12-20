@@ -1,14 +1,14 @@
 {
   "schemaVersion": "universe-doc-releases-v1",
-  "generatedAt": "2026-12-20T07:25:31.215Z",
+  "generatedAt": "2026-12-20T12:26:33.191Z",
   "defaultReleaseId": "wallet-2.0.23",
   "releases": [
     {
-      "id": "wallet-2.0.22-store",
-      "version": "2.0.22",
+      "id": "wallet-2.0.23-store",
+      "version": "2.0.23",
       "channel": "store",
       "publicationStatus": "published",
-      "publishedAt": "2026-12-09",
+      "publishedAt": "2026-12-20",
       "sourceCommit": null,
       "capabilitySnapshotSha256": null,
       "chains": [
@@ -68,7 +68,7 @@
       "channel": "source-development",
       "publicationStatus": "unpublished",
       "publishedAt": null,
-      "sourceCommit": "a8967c03823c1b988c8d36f061af2ecd0227d514",
+      "sourceCommit": null,
       "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
       "chains": [
         {

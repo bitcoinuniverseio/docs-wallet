@@ -42,7 +42,7 @@ if (existsSync(contractPath)) {
 // The store build's version and update date are read from the public Chrome
 // Web Store listing (item fjalkkkbjffhgdoheannkodafhemfdba). Update STORE when
 // a new build goes live there.
-const STORE = { version: '2.0.22', publishedAt: '2026-12-09' };
+const STORE = { version: '2.0.23', publishedAt: '2026-12-20' };
 const chains = snapshot.chains.map((chain) => ({
         chain: chain.id,
         networks: chain.networks.map((network) => network.toLowerCase()),
