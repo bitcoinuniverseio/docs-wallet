@@ -397,3 +397,14 @@
 .protocol-explore-token-list {
   margin-top: 2px;
 }
+/* Official protocol marks fill their tile; the tile border stays as a frame. */
+.universe-protocol-mark {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+  display: block;
+  /* Some marks are white on transparent (Ordinals); a dark backing keeps
+     them visible in the light theme, as the Discover grid does. */
+  background: #0b0c0e;
+}

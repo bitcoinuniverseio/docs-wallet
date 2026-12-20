@@ -1008,6 +1008,11 @@
   color: var(--u-dim);
   line-height: 1.4;
 }
+.u-shot__caption .u-shot__sample {
+  margin-inline-end: 0.4rem;
+  vertical-align: 0.1em;
+}
+
 .u-shot__caption .u-shot__meta {
   color: var(--u-dim);
   font-size: 0.78rem;

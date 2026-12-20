@@ -213,7 +213,7 @@
     "message": "Advance Options"
   },
   "switch_wallet": {
-    "message": "Switch Wallet"
+    "message": "Switch wallet"
   },
   "derivation_path": {
     "message": "Derivation Path"
@@ -231,7 +231,7 @@
     "message": "Password"
   },
   "change_password": {
-    "message": "Change Password"
+    "message": "Change password"
   },
   "current_password": {
     "message": "Current Password"
@@ -243,7 +243,7 @@
     "message": "Confirm Password"
   },
   "connected_sites": {
-    "message": "Connected Sites"
+    "message": "Connected sites"
   },
   "user_rejected_the_request": {
     "message": "User rejected the request."
@@ -429,7 +429,7 @@
     "message": "I already have a wallet"
   },
   "connect_to_hardware_wallet": {
-    "message": "Connect to Hardware Wallet"
+    "message": "Hardware wallet"
   },
   "hardware_wallet_feature_is_experimental_use_it_with_caution_as_potential_issues_may_arise": {
     "message": "The hardware wallet feature is experimental. Use it with caution as potential issues may arise"
@@ -759,16 +759,16 @@
     "message": "Allow this site to switch the network?"
   },
   "switch_account": {
-    "message": "Switch Account"
+    "message": "Switch account"
   },
   "switch_network": {
     "message": "Switch network"
   },
   "allow_this_site_to_switch_the_chain": {
-    "message": "Allow this site to switch the chain?"
+    "message": "Switch chain?"
   },
   "switch_chain": {
-    "message": "Switch Chain"
+    "message": "Switch chain"
   },
   "signature_request": {
     "message": "Signature request"
@@ -954,10 +954,10 @@
     "message": "Copy address"
   },
   "private_key": {
-    "message": "Private Key"
+    "message": "Private key"
   },
   "address_type": {
-    "message": "Address Type"
+    "message": "Address type"
   },
   "invalid_privatekey": {
     "message": "Invalid PrivateKey"
@@ -1035,7 +1035,7 @@
     "message": "Create with mnemonics (12-words)"
   },
   "restore_wallet": {
-    "message": "Restore Wallet"
+    "message": "Restore wallet"
   },
   "restore_from_mnemonics_12words24words": {
     "message": "Restore from mnemonics (12-words、24-words)"
@@ -1062,7 +1062,7 @@
     "message": "Phrase (Optional)"
   },
   "secret_recovery_phrase": {
-    "message": "Secret Recovery Phrase"
+    "message": "Recovery phrase"
   },
   "unable_to_find_any_addresses_with_assets": {
     "message": "Unable to find any addresses with assets"
@@ -1071,10 +1071,10 @@
     "message": "Import an existing wallet with your secret recovery phrase"
   },
   "import_method_seed_phrase": {
-    "message": "Seed Phrase"
+    "message": "Recovery phrase"
   },
   "import_method_private_key": {
-    "message": "Private Key"
+    "message": "Private key"
   },
   "paste_full_phrase": {
     "message": "Paste full recovery phrase here"
@@ -1095,7 +1095,7 @@
     "message": "Click on the words to put them in the correct order to verify if the recovery phrase you backed up is correct"
   },
   "choose_a_wallet_you_want_to_restore_from": {
-    "message": "Choose a wallet you want to restore from"
+    "message": "Where is your wallet from?"
   },
   "skip": {
     "message": "Skip"
@@ -1140,7 +1140,7 @@
     "message": "signData requests"
   },
   "enable_sign_data_warning": {
-    "message": "If you enable this setting, you might get signature requests that aren't readable. By signing a message you don't understand, you could be agreeing to give away your funds and NFTs.You're at risk for phishing attacks. Protect yourself by turning off signData."
+    "message": "Some sites ask you to sign data you can't read. Signing it can give away your funds and NFTs. Keep this off unless you trust the site."
   },
   "enable_sign_data_popover_warning": {
     "message": "Allowing signData requests can make you vulnerable to phishing attacks. Always review the URL and be careful when signing messages that contain code."
@@ -2547,7 +2547,7 @@
     "message": "No recent transactions yet"
   },
   "history_load_error": {
-    "message": "Could not load transaction history"
+    "message": "Couldn't load history"
   },
   "retry": {
     "message": "Retry"
@@ -3033,7 +3033,7 @@
     "message": "No sites connected yet"
   },
   "no_connected_sites_desc": {
-    "message": "When you connect to a dapp, it will appear here."
+    "message": "Sites you connect to will show up here."
   },
   "sat_per_vb": {
     "message": "sat/vB"
@@ -3048,7 +3048,7 @@
     "message": "Failed to load contacts"
   },
   "site_verify_failed": {
-    "message": "Unable to verify this site. Proceed with caution."
+    "message": "We couldn't check this site. Continue only if you trust it."
   },
   "order_missing_payment": {
     "message": "Missing payment details from backend order"
@@ -3229,5 +3229,11 @@
   },
   "assets_no_protocol_action": {
     "message": "Protected outputs"
+  },
+  "backup_recovery": {
+    "message": "Backup & Recovery"
+  },
+  "protect_wallet_access": {
+    "message": "Protect access to your wallet and assets"
   }
 }

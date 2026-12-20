@@ -1,0 +1,24 @@
+.universe-pqsb-lab__gate {
+  min-height: 360px;
+  padding: 24px 16px;
+}
+.universe-pqsb-lab__stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.universe-pqsb-lab__mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 12px;
+  word-break: break-all;
+}
+.universe-pqsb-lab__textarea {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+  color: inherit;
+  padding: 8px 10px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 12px;
+}
