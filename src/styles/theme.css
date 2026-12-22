@@ -464,22 +464,22 @@
 
 .u-btn:hover {
   background: var(--u-surface-sunken);
-  border-color: var(--u-focus, #ff007a);
+  border-color: var(--u-focus);
   color: var(--sl-color-text-accent);
 }
 
 .u-btn--primary {
-  background: #c20058;
+  background: #c2410c;
   color: #ffffff;
-  border-color: #c20058;
-  box-shadow: 0 2px 10px rgba(194, 0, 88, 0.25);
+  border-color: #c2410c;
+  box-shadow: 0 2px 10px rgba(194, 65, 12, 0.25);
 }
 
 .u-btn--primary:hover {
-  background: #a3004a;
-  border-color: #a3004a;
+  background: #9a3412;
+  border-color: #9a3412;
   color: #ffffff;
-  box-shadow: 0 4px 14px rgba(194, 0, 88, 0.35);
+  box-shadow: 0 4px 14px rgba(194, 65, 12, 0.35);
   transform: translateY(-1px);
 }
 
@@ -1660,8 +1660,8 @@ select:focus-visible {
 }
 .u-atlas-card:hover,
 .u-atlas-card:focus-visible {
-  border-color: var(--u-focus, #ff007a);
-  outline: 2px solid var(--u-focus, #ff007a);
+  border-color: var(--u-focus);
+  outline: 2px solid var(--u-focus);
   outline-offset: 1px;
   transform: translateY(-2px);
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
@@ -1901,7 +1901,7 @@ select:focus-visible {
 }
 .u-btn--store:hover {
   transform: translateY(-1px);
-  box-shadow: 0 8px 22px rgba(194, 0, 88, 0.35);
+  box-shadow: 0 8px 22px rgba(194, 65, 12, 0.35);
 }
 .u-chainlogos {
   list-style: none;
@@ -1928,6 +1928,14 @@ select:focus-visible {
   margin: 1.25rem 0 0;
   font-size: 0.85rem;
   color: var(--u-dim);
+}
+.u-hero--land .u-hero__fine a {
+  color: var(--sl-color-text-accent);
+}
+/* The mark is dark, so it needs an edge on a dark header. */
+.site-title img {
+  border-radius: 22%;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16);
 }
 .u-benefits {
   list-style: none;

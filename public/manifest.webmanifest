@@ -1,7 +1,7 @@
 {
   "name": "Universe Wallet Documentation",
   "short_name": "Universe Docs",
-  "description": "Self-custody wallet documentation you can trust offline: verified screens, guided journeys, and emergency handbooks.",
+  "description": "Self-custody wallet guides with real screens and emergency help that works offline.",
   "start_url": "./",
   "scope": "./",
   "display": "browser",
@@ -9,9 +9,9 @@
   "theme_color": "#0f1113",
   "icons": [
     {
-      "src": "mark.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "logo.png",
+      "sizes": "400x400",
+      "type": "image/png",
       "purpose": "any"
     }
   ]

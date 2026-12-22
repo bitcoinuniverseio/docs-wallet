@@ -98,7 +98,7 @@
     {
       "id": "unavailable-operation",
       "title": "Unavailable operation",
-      "description": "The fail-closed send screen in a build that cannot send.",
+      "description": "What Send shows while sending is switched off.",
       "route": "wallet/tx/create",
       "workflow": "send",
       "consumers": [
