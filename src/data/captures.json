@@ -20,7 +20,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Address type selection",
-      "caption": "Picking the address model for the wallet. The Continue control stays disabled until the scan of each path finishes.",
+      "caption": "Choose the kind of address your wallet uses. Continue wakes up once the check is done.",
       "description": "A list of address type cards, each naming a derivation model and showing any balance found on it. Continue at the bottom is disabled while the wallet scans derivation paths for existing balances.",
       "consumers": [
         "atlas",
@@ -84,7 +84,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Address type selection",
-      "caption": "Picking the address model for the wallet. The Continue control stays disabled until the scan of each path finishes.",
+      "caption": "Choose the kind of address your wallet uses. Continue wakes up once the check is done.",
       "description": "A list of address type cards, each naming a derivation model and showing any balance found on it. Continue at the bottom is disabled while the wallet scans derivation paths for existing balances.",
       "consumers": [
         "atlas",
@@ -148,7 +148,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Connection request",
-      "caption": "What a site sees requested and what the user is asked to approve: the origin, the requested access, and nothing else.",
+      "caption": "A site asks to connect. You see which site it is and what it can see.",
       "description": "The approval window for a connection request. The requesting origin is shown as example-site.test, a clearly synthetic address. The request names the account access it wants. Approve and reject controls sit at the bottom, with reject as the safe default.",
       "consumers": [
         "atlas",
@@ -215,7 +215,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Connection request",
-      "caption": "What a site sees requested and what the user is asked to approve: the origin, the requested access, and nothing else.",
+      "caption": "A site asks to connect. You see which site it is and what it can see.",
       "description": "The approval window for a connection request. The requesting origin is shown as example-site.test, a clearly synthetic address. The request names the account access it wants. Approve and reject controls sit at the bottom, with reject as the safe default.",
       "consumers": [
         "atlas",
@@ -282,7 +282,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Chain switch request",
-      "caption": "A site asking to move the active chain. The request names both the current and the requested chain.",
+      "caption": "A site asks to switch networks. You see the network you are on and the one it wants.",
       "description": "The approval window for a chain switch. The request states that the site example-site.test wants to switch the chain from the current value to Bitcoin Testnet. Approve and cancel controls sit at the bottom.",
       "consumers": [
         "atlas",
@@ -347,7 +347,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Chain switch request",
-      "caption": "A site asking to move the active chain. The request names both the current and the requested chain.",
+      "caption": "A site asks to switch networks. You see the network you are on and the one it wants.",
       "description": "The approval window for a chain switch. The request states that the site example-site.test wants to switch the chain from the current value to Bitcoin Testnet. Approve and cancel controls sit at the bottom.",
       "consumers": [
         "atlas",
@@ -412,7 +412,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Unverified origin gate",
-      "caption": "The gate shown instead of an approval when the wallet cannot verify the requesting site.",
+      "caption": "The wallet stops the request when it cannot confirm which site is asking.",
       "description": "A full-window gate titled unable to verify this site. Body text explains that the wallet could not complete its site check and that the request is blocked until verification succeeds. No approve control is offered.",
       "consumers": [
         "atlas",
@@ -479,7 +479,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Unverified origin gate",
-      "caption": "The gate shown instead of an approval when the wallet cannot verify the requesting site.",
+      "caption": "The wallet stops the request when it cannot confirm which site is asking.",
       "description": "A full-window gate titled unable to verify this site. Body text explains that the wallet could not complete its site check and that the request is blocked until verification succeeds. No approve control is offered.",
       "consumers": [
         "atlas",
@@ -546,7 +546,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Create a password",
-      "caption": "Password creation during setup. The password unlocks this device only; it never replaces the recovery phrase.",
+      "caption": "Choose a password. It unlocks this device only and does not replace your recovery phrase.",
       "description": "A two-field form titled Create a password. Both fields are masked. Helper text explains that the password is used to unlock the wallet on this device. A Continue button sits at the bottom and stays disabled until both fields are filled.",
       "consumers": [
         "atlas",
@@ -609,7 +609,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Create a password",
-      "caption": "Password creation during setup. The password unlocks this device only; it never replaces the recovery phrase.",
+      "caption": "Choose a password. It unlocks this device only and does not replace your recovery phrase.",
       "description": "A two-field form titled Create a password. Both fields are masked. Helper text explains that the password is used to unlock the wallet on this device. A Continue button sits at the bottom and stays disabled until both fields are filled.",
       "consumers": [
         "atlas",
@@ -672,7 +672,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Discover",
-      "caption": "Discover: popular Bitcoin collections, quick tools, and Universe apps in one place.",
+      "caption": "Popular Bitcoin collections, quick tools and Universe apps in one place.",
       "description": "The Discover screen with Tools and Protocols tabs and a tool search field. A Collections row shows collection artwork with names and item counts, such as NodeMonkes, Bitcoin Frogs and KNOT HEADS, with See all. Four tool tiles follow: Portfolio, NFTs, Pay and Request, each with an icon and a short label. An Apps grid lists Universe apps with their logos. A bottom bar switches between Home, Discover and Settings.",
       "consumers": [
         "atlas",
@@ -734,7 +734,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Discover",
-      "caption": "Discover: popular Bitcoin collections, quick tools, and Universe apps in one place.",
+      "caption": "Popular Bitcoin collections, quick tools and Universe apps in one place.",
       "description": "The Discover screen with Tools and Protocols tabs and a tool search field. A Collections row shows collection artwork with names and item counts, such as NodeMonkes, Bitcoin Frogs and KNOT HEADS, with See all. Four tool tiles follow: Portfolio, NFTs, Pay and Request, each with an icon and a short label. An Apps grid lists Universe apps with their logos. A bottom bar switches between Home, Discover and Settings.",
       "consumers": [
         "atlas",
@@ -796,7 +796,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Discover",
-      "caption": "Discover: popular Bitcoin collections, quick tools, and Universe apps in one place.",
+      "caption": "Popular Bitcoin collections, quick tools and Universe apps in one place.",
       "description": "The Discover screen with Tools and Protocols tabs and a tool search field. A Collections row shows collection artwork with names and item counts, such as NodeMonkes, Bitcoin Frogs and KNOT HEADS, with See all. Four tool tiles follow: Portfolio, NFTs, Pay and Request, each with an icon and a short label. An Apps grid lists Universe apps with their logos. A bottom bar switches between Home, Discover and Settings.",
       "consumers": [
         "atlas",
@@ -858,7 +858,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Discover",
-      "caption": "Discover: popular Bitcoin collections, quick tools, and Universe apps in one place.",
+      "caption": "Popular Bitcoin collections, quick tools and Universe apps in one place.",
       "description": "The Discover screen with Tools and Protocols tabs and a tool search field. A Collections row shows collection artwork with names and item counts, such as NodeMonkes, Bitcoin Frogs and KNOT HEADS, with See all. Four tool tiles follow: Portfolio, NFTs, Pay and Request, each with an icon and a short label. An Apps grid lists Universe apps with their logos. A bottom bar switches between Home, Discover and Settings.",
       "consumers": [
         "atlas",
@@ -920,7 +920,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Transaction history, offline",
-      "caption": "History while the wallet cannot reach its indexers: an explicit failure state, not a silent empty list.",
+      "caption": "History when the server does not answer. The wallet says so and offers Retry.",
       "description": "The activity screen showing a load failure. Text explains that transaction history could not be loaded and offers a retry control. No transactions are listed.",
       "consumers": [
         "atlas",
@@ -983,7 +983,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Transaction history, offline",
-      "caption": "History while the wallet cannot reach its indexers: an explicit failure state, not a silent empty list.",
+      "caption": "History when the server does not answer. The wallet says so and offers Retry.",
       "description": "The activity screen showing a load failure. Text explains that transaction history could not be loaded and offers a retry control. No transactions are listed.",
       "consumers": [
         "atlas",
@@ -1046,7 +1046,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Transaction history, offline",
-      "caption": "History while the wallet cannot reach its indexers: an explicit failure state, not a silent empty list.",
+      "caption": "History when the server does not answer. The wallet says so and offers Retry.",
       "description": "The activity screen showing a load failure. Text explains that transaction history could not be loaded and offers a retry control. No transactions are listed.",
       "consumers": [
         "atlas",
@@ -1109,7 +1109,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Home, balance unavailable",
-      "caption": "Home when no balance has been read: the amount stays a dash, never a believable zero.",
+      "caption": "Home when the balance cannot be loaded. You see a dash, not a zero.",
       "description": "The home screen of Universe Wallet captured offline. A header shows the account avatar and name with a shortened address, a network selector, notifications and the side panel toggle. The balance card shows a dash and the words Balance unavailable instead of an amount. Receive, Send (marked with a lock because this release cannot send), History and Explore follow as round actions. A compact Finish setting up pill shows a progress ring and the next step, Back up your wallet, and expands to list every step. Communities follows with a featured collection card that rotates through popular collections, starting with NodeMonkes. A bottom bar switches between Home, Discover and Settings.",
       "consumers": [
         "atlas",
@@ -1173,7 +1173,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Home, balance unavailable",
-      "caption": "Home when no balance has been read: the amount stays a dash, never a believable zero.",
+      "caption": "Home when the balance cannot be loaded. You see a dash, not a zero.",
       "description": "The home screen of Universe Wallet captured offline. A header shows the account avatar and name with a shortened address, a network selector, notifications and the side panel toggle. The balance card shows a dash and the words Balance unavailable instead of an amount. Receive, Send (marked with a lock because this release cannot send), History and Explore follow as round actions. A compact Finish setting up pill shows a progress ring and the next step, Back up your wallet, and expands to list every step. Communities follows with a featured collection card that rotates through popular collections, starting with NodeMonkes. A bottom bar switches between Home, Discover and Settings.",
       "consumers": [
         "atlas",
@@ -1237,7 +1237,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Home, balance unavailable",
-      "caption": "Home when no balance has been read: the amount stays a dash, never a believable zero.",
+      "caption": "Home when the balance cannot be loaded. You see a dash, not a zero.",
       "description": "The home screen of Universe Wallet captured offline. A header shows the account avatar and name with a shortened address, a network selector, notifications and the side panel toggle. The balance card shows a dash and the words Balance unavailable instead of an amount. Receive, Send (marked with a lock because this release cannot send), History and Explore follow as round actions. A compact Finish setting up pill shows a progress ring and the next step, Back up your wallet, and expands to list every step. Communities follows with a featured collection card that rotates through popular collections, starting with NodeMonkes. A bottom bar switches between Home, Discover and Settings.",
       "consumers": [
         "atlas",
@@ -1301,7 +1301,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Home, balance unavailable",
-      "caption": "Home when no balance has been read: the amount stays a dash, never a believable zero.",
+      "caption": "Home when the balance cannot be loaded. You see a dash, not a zero.",
       "description": "The home screen of Universe Wallet captured offline. A header shows the account avatar and name with a shortened address, a network selector, notifications and the side panel toggle. The balance card shows a dash and the words Balance unavailable instead of an amount. Receive, Send (marked with a lock because this release cannot send), History and Explore follow as round actions. A compact Finish setting up pill shows a progress ring and the next step, Back up your wallet, and expands to list every step. Communities follows with a featured collection card that rotates through popular collections, starting with NodeMonkes. A bottom bar switches between Home, Discover and Settings.",
       "consumers": [
         "atlas",
@@ -1365,7 +1365,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Home, balance unavailable",
-      "caption": "Home when no balance has been read: the amount stays a dash, never a believable zero.",
+      "caption": "Home when the balance cannot be loaded. You see a dash, not a zero.",
       "description": "The home screen of Universe Wallet captured offline. A header shows the account avatar and name with a shortened address, a network selector, notifications and the side panel toggle. The balance card shows a dash and the words Balance unavailable instead of an amount. Receive, Send (marked with a lock because this release cannot send), History and Explore follow as round actions. A compact Finish setting up pill shows a progress ring and the next step, Back up your wallet, and expands to list every step. Communities follows with a featured collection card that rotates through popular collections, starting with NodeMonkes. A bottom bar switches between Home, Discover and Settings.",
       "consumers": [
         "atlas",
@@ -1429,7 +1429,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Home, balance unavailable",
-      "caption": "Home when no balance has been read: the amount stays a dash, never a believable zero.",
+      "caption": "Home when the balance cannot be loaded. You see a dash, not a zero.",
       "description": "The home screen of Universe Wallet captured offline. A header shows the account avatar and name with a shortened address, a network selector, notifications and the side panel toggle. The balance card shows a dash and the words Balance unavailable instead of an amount. Receive, Send (marked with a lock because this release cannot send), History and Explore follow as round actions. A compact Finish setting up pill shows a progress ring and the next step, Back up your wallet, and expands to list every step. Communities follows with a featured collection card that rotates through popular collections, starting with NodeMonkes. A bottom bar switches between Home, Discover and Settings.",
       "consumers": [
         "atlas",
@@ -1493,7 +1493,7 @@
       "locale": "en-US",
       "fixtureId": "assets-100",
       "publicTitle": "Home with a populated portfolio",
-      "caption": "Home answered from the synthetic portfolio fixture: balance, available and protected amounts, then your collectibles as real inscription art.",
+      "caption": "Your balance, what you can spend, what is protected, and your collectibles.",
       "description": "The home screen populated from the performance lab synthetic fixture. A balance block shows a total, the available portion and the protected portion. Receive, Send (locked in this build), History and Explore follow, then a compact setup progress pill. Your collectibles shows inscription artwork tiles with their numbers and a See all link, and Communities begins below with a featured collection card. The network header and account switcher sit above.",
       "consumers": [
         "atlas",
@@ -1560,7 +1560,7 @@
       "locale": "en-US",
       "fixtureId": "assets-100",
       "publicTitle": "Home with a populated portfolio",
-      "caption": "Home answered from the synthetic portfolio fixture: balance, available and protected amounts, then your collectibles as real inscription art.",
+      "caption": "Your balance, what you can spend, what is protected, and your collectibles.",
       "description": "The home screen populated from the performance lab synthetic fixture. A balance block shows a total, the available portion and the protected portion. Receive, Send (locked in this build), History and Explore follow, then a compact setup progress pill. Your collectibles shows inscription artwork tiles with their numbers and a See all link, and Communities begins below with a featured collection card. The network header and account switcher sit above.",
       "consumers": [
         "atlas",
@@ -1627,7 +1627,7 @@
       "locale": "en-US",
       "fixtureId": "assets-100",
       "publicTitle": "Home with a populated portfolio",
-      "caption": "Home answered from the synthetic portfolio fixture: balance, available and protected amounts, then your collectibles as real inscription art.",
+      "caption": "Your balance, what you can spend, what is protected, and your collectibles.",
       "description": "The home screen populated from the performance lab synthetic fixture. A balance block shows a total, the available portion and the protected portion. Receive, Send (locked in this build), History and Explore follow, then a compact setup progress pill. Your collectibles shows inscription artwork tiles with their numbers and a See all link, and Communities begins below with a featured collection card. The network header and account switcher sit above.",
       "consumers": [
         "atlas",
@@ -1694,7 +1694,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Protected outputs, empty",
-      "caption": "The protected outputs screen with nothing held back yet.",
+      "caption": "Protected coins, with nothing held back yet.",
       "description": "The protected outputs screen in its empty state. A header reads Protected outputs. Body text explains that outputs held back by the wallet appear here and that none are currently held.",
       "consumers": [
         "atlas",
@@ -1757,7 +1757,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Protected outputs, empty",
-      "caption": "The protected outputs screen with nothing held back yet.",
+      "caption": "Protected coins, with nothing held back yet.",
       "description": "The protected outputs screen in its empty state. A header reads Protected outputs. Body text explains that outputs held back by the wallet appear here and that none are currently held.",
       "consumers": [
         "atlas",
@@ -1820,7 +1820,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Merchant Studio",
-      "caption": "Preparing a merchant payment page from a wallet-owned request.",
+      "caption": "Prepare a payment page for a customer.",
       "description": "The Merchant Studio screen. A merchant can prepare a payment page with a name, amount, and request details. The page is prepared for review and does not claim that a customer payment has settled.",
       "consumers": [
         "atlas"
@@ -1881,7 +1881,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Merchant Studio",
-      "caption": "Preparing a merchant payment page from a wallet-owned request.",
+      "caption": "Prepare a payment page for a customer.",
       "description": "The Merchant Studio screen. A merchant can prepare a payment page with a name, amount, and request details. The page is prepared for review and does not claim that a customer payment has settled.",
       "consumers": [
         "atlas"
@@ -1942,7 +1942,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Merchant Studio",
-      "caption": "Preparing a merchant payment page from a wallet-owned request.",
+      "caption": "Prepare a payment page for a customer.",
       "description": "The Merchant Studio screen. A merchant can prepare a payment page with a name, amount, and request details. The page is prepared for review and does not claim that a customer payment has settled.",
       "consumers": [
         "atlas"
@@ -2003,7 +2003,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Mobile Companion",
-      "caption": "Managing a desktop-to-mobile companion connection.",
+      "caption": "Share your labels with another of your wallets.",
       "description": "The Mobile Companion screen. The wallet explains how labels and operation references can be delivered across platforms, with actions to review pairing or encrypted metadata sync. A compatible peer and explicit confirmation are required before a connection is established.",
       "consumers": [
         "atlas"
@@ -2064,7 +2064,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Mobile Companion",
-      "caption": "Managing a desktop-to-mobile companion connection.",
+      "caption": "Share your labels with another of your wallets.",
       "description": "The Mobile Companion screen. The wallet explains how labels and operation references can be delivered across platforms, with actions to review pairing or encrypted metadata sync. A compatible peer and explicit confirmation are required before a connection is established.",
       "consumers": [
         "atlas"
@@ -2125,7 +2125,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Mobile Companion",
-      "caption": "Managing a desktop-to-mobile companion connection.",
+      "caption": "Share your labels with another of your wallets.",
       "description": "The Mobile Companion screen. The wallet explains how labels and operation references can be delivered across platforms, with actions to review pairing or encrypted metadata sync. A compatible peer and explicit confirmation are required before a connection is established.",
       "consumers": [
         "atlas"
@@ -2186,7 +2186,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "NFTs, offline",
-      "caption": "The NFT screen while its index is unreachable: an explicit error with Retry, not an empty grid.",
+      "caption": "Collectibles when the server does not answer, with a Retry button.",
       "description": "The NFTs screen in its offline state. A card with a crossed-out cloud icon reads Couldn't load NFTs and Check your connection and try again., with a Retry button. No collectibles are shown.",
       "consumers": [
         "atlas",
@@ -2248,7 +2248,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "NFTs, offline",
-      "caption": "The NFT screen while its index is unreachable: an explicit error with Retry, not an empty grid.",
+      "caption": "Collectibles when the server does not answer, with a Retry button.",
       "description": "The NFTs screen in its offline state. A card with a crossed-out cloud icon reads Couldn't load NFTs and Check your connection and try again., with a Retry button. No collectibles are shown.",
       "consumers": [
         "atlas",
@@ -2310,7 +2310,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Portfolio analytics, offline",
-      "caption": "Portfolio analytics settling into its offline state when no index answers.",
+      "caption": "Portfolio when prices and holdings cannot be loaded.",
       "description": "The portfolio analytics screen in its offline state. The header reads Portfolio. The chart area shows an explicit unavailable state rather than an empty chart.",
       "consumers": [
         "atlas",
@@ -2372,7 +2372,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Portfolio analytics, offline",
-      "caption": "Portfolio analytics settling into its offline state when no index answers.",
+      "caption": "Portfolio when prices and holdings cannot be loaded.",
       "description": "The portfolio analytics screen in its offline state. The header reads Portfolio. The chart area shows an explicit unavailable state rather than an empty chart.",
       "consumers": [
         "atlas",
@@ -2434,7 +2434,7 @@
       "locale": "en-US",
       "fixtureId": "assets-100",
       "publicTitle": "Protected outputs, populated",
-      "caption": "Held-back outputs listed with the reasons the wallet is holding them.",
+      "caption": "Coins the wallet is keeping safe, and why.",
       "description": "The protected outputs screen populated from the synthetic fixture. Each row lists an output, the amount held back, and the reason it is held. A summary line totals the held amount.",
       "consumers": [
         "atlas",
@@ -2498,7 +2498,7 @@
       "locale": "en-US",
       "fixtureId": "assets-100",
       "publicTitle": "Protected outputs, populated",
-      "caption": "Held-back outputs listed with the reasons the wallet is holding them.",
+      "caption": "Coins the wallet is keeping safe, and why.",
       "description": "The protected outputs screen populated from the synthetic fixture. Each row lists an output, the amount held back, and the reason it is held. A summary line totals the held amount.",
       "consumers": [
         "atlas",
@@ -2562,7 +2562,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Receive",
-      "caption": "The receiving screen: address type and network, a QR code, the full address and Copy address in one card.",
+      "caption": "Receive: a QR code, your full address and a copy button.",
       "description": "The receive screen. One card names the address type and account, with the network shown as a chip. Below are a QR code for the address, a line saying the QR accepts any amount, the full address split into groups of four characters, and a Copy address button. A note warns when the address is not a Taproot address. A second card lets the user request a fixed amount or add a note before copying a payment link.",
       "consumers": [
         "atlas",
@@ -2628,7 +2628,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Receive",
-      "caption": "The receiving screen: address type and network, a QR code, the full address and Copy address in one card.",
+      "caption": "Receive: a QR code, your full address and a copy button.",
       "description": "The receive screen. One card names the address type and account, with the network shown as a chip. Below are a QR code for the address, a line saying the QR accepts any amount, the full address split into groups of four characters, and a Copy address button. A note warns when the address is not a Taproot address. A second card lets the user request a fixed amount or add a note before copying a payment link.",
       "consumers": [
         "atlas",
@@ -2694,7 +2694,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Receive",
-      "caption": "The receiving screen: address type and network, a QR code, the full address and Copy address in one card.",
+      "caption": "Receive: a QR code, your full address and a copy button.",
       "description": "The receive screen. One card names the address type and account, with the network shown as a chip. Below are a QR code for the address, a line saying the QR accepts any amount, the full address split into groups of four characters, and a Copy address button. A note warns when the address is not a Taproot address. A second card lets the user request a fixed amount or add a note before copying a payment link.",
       "consumers": [
         "atlas",
@@ -2760,7 +2760,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Import source selection",
-      "caption": "Choosing where an imported wallet comes from. The wallet only accepts the sources it can verify.",
+      "caption": "Choose which wallet you are moving from.",
       "description": "A selection screen listing import sources as radio cards. The UniSat tile is highlighted because the walk selected it. Each tile shows a wallet logo and name, with a private key option below.",
       "consumers": [
         "atlas",
@@ -2823,7 +2823,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Import source selection",
-      "caption": "Choosing where an imported wallet comes from. The wallet only accepts the sources it can verify.",
+      "caption": "Choose which wallet you are moving from.",
       "description": "A selection screen listing import sources as radio cards. The UniSat tile is highlighted because the walk selected it. Each tile shows a wallet logo and name, with a private key option below.",
       "consumers": [
         "atlas",
@@ -2886,7 +2886,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Recovery phrase entry",
-      "caption": "The twelve-word entry grid with secure input on. Words are masked while typing; nothing here is ever photographed or pasted for real recovery material.",
+      "caption": "Type your recovery words. They stay hidden while you type.",
       "description": "A grid of twelve input boxes, one per recovery word, shown with masked characters because secure input is enabled. A toggle labelled secure input controls masking. A Continue button sits at the bottom.",
       "consumers": [
         "atlas",
@@ -2951,7 +2951,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Recovery phrase entry",
-      "caption": "The twelve-word entry grid with secure input on. Words are masked while typing; nothing here is ever photographed or pasted for real recovery material.",
+      "caption": "Type your recovery words. They stay hidden while you type.",
       "description": "A grid of twelve input boxes, one per recovery word, shown with masked characters because secure input is enabled. A toggle labelled secure input controls masking. A Continue button sits at the bottom.",
       "consumers": [
         "atlas",
@@ -3016,7 +3016,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Send, fail-closed state",
-      "caption": "What Send shows in a build whose release authorizes no sending: a plain statement that this build cannot send.",
+      "caption": "Send in a preview version, which says plainly that it cannot send.",
       "description": "The send screen in its fail-closed state. Instead of a transfer form, a panel explains that this build cannot send because its release authorizes no sending operation. No address field, amount field, or approve control is shown.",
       "consumers": [
         "atlas",
@@ -3086,7 +3086,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Send, fail-closed state",
-      "caption": "What Send shows in a build whose release authorizes no sending: a plain statement that this build cannot send.",
+      "caption": "Send in a preview version, which says plainly that it cannot send.",
       "description": "The send screen in its fail-closed state. Instead of a transfer form, a panel explains that this build cannot send because its release authorizes no sending operation. No address field, amount field, or approve control is shown.",
       "consumers": [
         "atlas",
@@ -3156,7 +3156,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Send, fail-closed state",
-      "caption": "What Send shows in a build whose release authorizes no sending: a plain statement that this build cannot send.",
+      "caption": "Send in a preview version, which says plainly that it cannot send.",
       "description": "The send screen in its fail-closed state. Instead of a transfer form, a panel explains that this build cannot send because its release authorizes no sending operation. No address field, amount field, or approve control is shown.",
       "consumers": [
         "atlas",
@@ -3226,7 +3226,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Settings",
-      "caption": "The settings root, including backup status and the appearance entry.",
+      "caption": "Settings, including your backup status.",
       "description": "The settings screen. Sections list backup status with a call to back up the wallet, security entries, appearance, network, and about information with the wallet version.",
       "consumers": [
         "atlas",
@@ -3290,7 +3290,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Settings",
-      "caption": "The settings root, including backup status and the appearance entry.",
+      "caption": "Settings, including your backup status.",
       "description": "The settings screen. Sections list backup status with a call to back up the wallet, security entries, appearance, network, and about information with the wallet version.",
       "consumers": [
         "atlas",
@@ -3354,7 +3354,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Settings",
-      "caption": "The settings root, including backup status and the appearance entry.",
+      "caption": "Settings, including your backup status.",
       "description": "The settings screen. Sections list backup status with a call to back up the wallet, security entries, appearance, network, and about information with the wallet version.",
       "consumers": [
         "atlas",
@@ -3418,7 +3418,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Settings",
-      "caption": "The settings root, including backup status and the appearance entry.",
+      "caption": "Settings, including your backup status.",
       "description": "The settings screen. Sections list backup status with a call to back up the wallet, security entries, appearance, network, and about information with the wallet version.",
       "consumers": [
         "atlas",
@@ -3482,7 +3482,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Settings",
-      "caption": "The settings root, including backup status and the appearance entry.",
+      "caption": "Settings, including your backup status.",
       "description": "The settings screen. Sections list backup status with a call to back up the wallet, security entries, appearance, network, and about information with the wallet version.",
       "consumers": [
         "atlas",
@@ -3546,7 +3546,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Account switcher",
-      "caption": "Switching between accounts. Balances for each account are listed beside its name.",
+      "caption": "Switch between accounts and see the balance of each.",
       "description": "The account switcher screen. A list shows Account 1 with its balance and address fragment, and a control to add another account. The active account is marked.",
       "consumers": [
         "atlas",
@@ -3610,7 +3610,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Account switcher",
-      "caption": "Switching between accounts. Balances for each account are listed beside its name.",
+      "caption": "Switch between accounts and see the balance of each.",
       "description": "The account switcher screen. A list shows Account 1 with its balance and address fragment, and a control to add another account. The active account is marked.",
       "consumers": [
         "atlas",
@@ -3674,7 +3674,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Appearance settings",
-      "caption": "Choosing between light, dark, and OLED appearance profiles.",
+      "caption": "Choose light, dark or OLED black.",
       "description": "The appearance screen. Three appearance profiles are offered as selectable cards: light, dark, and OLED black. The currently selected profile is marked.",
       "consumers": [
         "atlas",
@@ -3736,7 +3736,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Appearance settings",
-      "caption": "Choosing between light, dark, and OLED appearance profiles.",
+      "caption": "Choose light, dark or OLED black.",
       "description": "The appearance screen. Three appearance profiles are offered as selectable cards: light, dark, and OLED black. The currently selected profile is marked.",
       "consumers": [
         "atlas",
@@ -3798,7 +3798,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Appearance settings",
-      "caption": "Choosing between light, dark, and OLED appearance profiles.",
+      "caption": "Choose light, dark or OLED black.",
       "description": "The appearance screen. Three appearance profiles are offered as selectable cards: light, dark, and OLED black. The currently selected profile is marked.",
       "consumers": [
         "atlas",
@@ -3860,7 +3860,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Transaction submitted",
-      "caption": "The result screen after a send is handed to the network: submitted, not yet verified, with the transaction ID and an explorer link.",
+      "caption": "Payment sent and waiting to be confirmed, with a link to follow it.",
       "description": "The transaction result screen with a sample transaction ID (the Bitcoin genesis coinbase, not a real payment). An orange arrow badge sits above the title Transaction submitted and a Not verified yet status chip. A line says to check the explorer before sending again. A card shows the shortened transaction ID with a copy control. Explorer and History buttons follow, and Done closes the screen.",
       "consumers": [
         "atlas"
@@ -3921,7 +3921,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Transaction submitted",
-      "caption": "The result screen after a send is handed to the network: submitted, not yet verified, with the transaction ID and an explorer link.",
+      "caption": "Payment sent and waiting to be confirmed, with a link to follow it.",
       "description": "The transaction result screen with a sample transaction ID (the Bitcoin genesis coinbase, not a real payment). An orange arrow badge sits above the title Transaction submitted and a Not verified yet status chip. A line says to check the explorer before sending again. A card shows the shortened transaction ID with a copy control. Explorer and History buttons follow, and Done closes the screen.",
       "consumers": [
         "atlas"
@@ -3982,7 +3982,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Universal Pay",
-      "caption": "Reviewing a payment instruction before choosing a compatible payment method.",
+      "caption": "Check a payment request before you choose how to pay.",
       "description": "The Universal Pay screen. A payment instruction can be entered and reviewed before the wallet offers compatible payment methods. The review shows the destination, amount, and selected method before any payment action is taken.",
       "consumers": [
         "atlas"
@@ -4043,7 +4043,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Universal Pay",
-      "caption": "Reviewing a payment instruction before choosing a compatible payment method.",
+      "caption": "Check a payment request before you choose how to pay.",
       "description": "The Universal Pay screen. A payment instruction can be entered and reviewed before the wallet offers compatible payment methods. The review shows the destination, amount, and selected method before any payment action is taken.",
       "consumers": [
         "atlas"
@@ -4104,7 +4104,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Universal Pay",
-      "caption": "Reviewing a payment instruction before choosing a compatible payment method.",
+      "caption": "Check a payment request before you choose how to pay.",
       "description": "The Universal Pay screen. A payment instruction can be entered and reviewed before the wallet offers compatible payment methods. The review shows the destination, amount, and selected method before any payment action is taken.",
       "consumers": [
         "atlas"
@@ -4165,7 +4165,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Payment request",
-      "caption": "Creating a request with an amount and memo, then showing a scannable QR code.",
+      "caption": "Ask for an amount and show a QR code to scan.",
       "description": "The payment request screen. An amount and optional memo can be entered, then the wallet creates an unpaid request with a copyable payment string and QR code. Creating the request does not send funds.",
       "consumers": [
         "atlas"
@@ -4226,7 +4226,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Payment request",
-      "caption": "Creating a request with an amount and memo, then showing a scannable QR code.",
+      "caption": "Ask for an amount and show a QR code to scan.",
       "description": "The payment request screen. An amount and optional memo can be entered, then the wallet creates an unpaid request with a copyable payment string and QR code. Creating the request does not send funds.",
       "consumers": [
         "atlas"
@@ -4287,7 +4287,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Payment request",
-      "caption": "Creating a request with an amount and memo, then showing a scannable QR code.",
+      "caption": "Ask for an amount and show a QR code to scan.",
       "description": "The payment request screen. An amount and optional memo can be entered, then the wallet creates an unpaid request with a copyable payment string and QR code. Creating the request does not send funds.",
       "consumers": [
         "atlas"
@@ -4348,7 +4348,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Welcome screen",
-      "caption": "The first screen a new installation shows: collection art, the supported protocols, and three ways to start.",
+      "caption": "The first screen after you install, with three ways to start.",
       "description": "Universe Wallet welcome screen on a dark background. Two slowly scrolling rows of Bitcoin collection artwork sit behind the Universe mark. Below are the title Welcome to Universe, the line Bitcoin, Ordinals and Runes. Your keys., and a row of six protocol logos. Three actions follow: Create new wallet, I already have a wallet, and Hardware wallet with the Ledger, Keystone and Trezor marks. A footer line reads Self-custody. Keys never leave your device.",
       "consumers": [
         "atlas",
@@ -4414,7 +4414,7 @@
       "locale": "en-US",
       "fixtureId": "offline",
       "publicTitle": "Welcome screen",
-      "caption": "The first screen a new installation shows: collection art, the supported protocols, and three ways to start.",
+      "caption": "The first screen after you install, with three ways to start.",
       "description": "Universe Wallet welcome screen on a dark background. Two slowly scrolling rows of Bitcoin collection artwork sit behind the Universe mark. Below are the title Welcome to Universe, the line Bitcoin, Ordinals and Runes. Your keys., and a row of six protocol logos. Three actions follow: Create new wallet, I already have a wallet, and Hardware wallet with the Ledger, Keystone and Trezor marks. A footer line reads Self-custody. Keys never leave your device.",
       "consumers": [
         "atlas",

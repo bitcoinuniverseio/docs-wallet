@@ -41,7 +41,8 @@ see the same addresses. The two stay separate: connecting one never connects the
   an extension export.
 - Receive, with a QR code for the Bitcoin address and for the ordinals address.
 - Send bitcoin. The review shows what leaves, the fee, and the change, before you approve.
-- Show the recovery phrase again, after entering your password. Change the password. Add accounts.
+- Add accounts, name them, and switch between them with one tap. Names stay in this browser.
+- Show the recovery phrase again, after entering your password. Change the password.
 - See which sites are connected, and disconnect them.
 
 ## Screens
