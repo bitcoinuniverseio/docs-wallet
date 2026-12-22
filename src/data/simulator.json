@@ -1,10 +1,10 @@
 {
   "schemaVersion": "universe-docs-simulator-imported-v1",
-  "importedAt": "2026-12-20T07:26:17.395Z",
-  "walletVersion": "2.0.23",
-  "walletSourceCommit": "8cb6232ce924fc414a06aae92d9987f753d5c80d",
+  "importedAt": "2026-12-22T21:56:48.717Z",
+  "walletVersion": "2.0.25",
+  "walletSourceCommit": "5e8bde54993380d8475bf9b16eb40d03780964f5",
   "artifactPath": "simulator/app/",
-  "entrySha256": "04e66412c214f1f55e4dbfa4ff54daae91ef033f7f04c1b051c8d850abb4a593",
+  "entrySha256": "7c4869f95b45c887979734b977767fa74be6b19867d627c7890d9b77d6383a73",
   "isolation": {
     "offlineByConstruction": true,
     "noExtensionApis": true,

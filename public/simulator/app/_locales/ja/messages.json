@@ -1,4 +1,7 @@
 {
+  "watch_only_address_xpub": {
+    "message": "閲覧専用（アドレスまたは xpub）"
+  },
   "appName": {
     "message": "Universe Bitcoin Wallet"
   },
@@ -1257,7 +1260,7 @@
     "message": "不明なエラー"
   },
   "version": {
-    "message": "バージョン:"
+    "message": "バージョン"
   },
   "latest_version": {
     "message": "最新バージョン"

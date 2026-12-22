@@ -1,0 +1,71 @@
+html body .mc-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 4px 0;
+  color: var(--u3-text);
+}
+html body .mc-visual__computer {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  background: var(--u3-card);
+  border: 1px solid var(--u3-line);
+  color: var(--u3-dim);
+}
+html body .mc-visual__link {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+html body .mc-visual__dots {
+  width: 18px;
+  border-top: 2px dotted var(--u3-line-strong);
+}
+html body .mc-visual__badge {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background: var(--u3-orange);
+  color: var(--u3-ink-on-orange, var(--u3-bg));
+}
+html body .mc-visual__phone {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 70px;
+  height: 118px;
+  padding: 8px 6px 10px;
+  border: 2px solid var(--u3-line-strong);
+  border-radius: 20px;
+  background: var(--u3-card);
+  box-shadow: var(--u3-shadow, none);
+}
+html body .mc-visual__notch {
+  flex: none;
+  width: 22px;
+  height: 5px;
+  margin-bottom: 8px;
+  border-radius: 999px;
+  background: var(--u3-line-strong);
+}
+html body .mc-visual__screen {
+  display: grid;
+  flex: 1 1;
+  place-items: center;
+  width: 100%;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--u3-orange) 12%, transparent);
+  color: var(--u3-orange);
+}
+html body .mc-visual--muted .mc-visual__badge,
+html body .mc-visual--muted .mc-visual__screen {
+  background: var(--u5-out-bg);
+  color: var(--u3-dim);
+}

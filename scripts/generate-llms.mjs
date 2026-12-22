@@ -58,8 +58,8 @@ lines.push('> and puts a readable account of every signature in front of the use
 lines.push('');
 lines.push('## Facts that govern every claim on this site');
 lines.push('');
-lines.push(`- Screen Atlas documented baseline: Universe Wallet ${snapshot.walletVersion}, from the historical screen snapshot.`);
-lines.push('- Published Chrome Web Store version: 2.0.14 (item fjalkkkbjffhgdoheannkodafhemfdba, live on Chrome Web Store; CRX SHA-256 bc3060d3be1f84d933d2c63f11ccac54eab9219036f2a7c52b3f991d400db309).');
+lines.push(`- Screen Atlas documented baseline: Universe Wallet ${snapshot.walletVersion}, from the screen snapshot.`);
+lines.push('- Published Chrome Web Store version: 2.0.25 (item fjalkkkbjffhgdoheannkodafhemfdba, live since 22 December 2026).');
 lines.push('- Live Web Wallet: https://wallet.bitcoinuniverse.io/ (self-custody browser wallet with 11 documented / 10 broker-callable skills at /.well-known/agent-card.json).');
 lines.push(
   `- Protocol authorization in the committed baseline: ${snapshot.supportedProtocolCount} of ${snapshot.protocolCount} protocols.`,

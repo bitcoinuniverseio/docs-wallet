@@ -49,23 +49,17 @@ export function applyTheme(theme: 'light' | 'dark' | 'oled'): void {
   } catch {
     // session only
   }
-  const root = document.documentElement;
-  if (theme === 'light') {
-    root.setAttribute('data-theme', 'light');
-  } else {
-    // 'dark' and 'oled' both live on the dark base; oled overrides tokens.
-    root.removeAttribute('data-theme');
-    if (theme === 'oled') root.setAttribute('data-theme', 'oled');
-  }
+  // 'oled' lives on the dark base and overrides its tokens.
+  document.documentElement.setAttribute('data-theme', theme);
 }
 
 export function readTheme(): 'light' | 'dark' | 'oled' {
   try {
     const stored = window.localStorage.getItem('starlight-theme');
     if (stored === 'light' || stored === 'dark' || stored === 'oled') return stored;
-    const root = document.documentElement;
-    if (root.getAttribute('data-theme') === 'oled') return 'oled';
-    if (root.hasAttribute('data-theme')) return 'light';
+    // Starlight writes the theme it chose to the page before anything renders.
+    const shown = document.documentElement.getAttribute('data-theme');
+    if (shown === 'light' || shown === 'dark' || shown === 'oled') return shown;
   } catch {
     // fall through
   }

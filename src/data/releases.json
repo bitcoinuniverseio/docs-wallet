@@ -1,75 +1,16 @@
 {
   "schemaVersion": "universe-doc-releases-v1",
-  "generatedAt": "2026-12-20T12:26:33.191Z",
-  "defaultReleaseId": "wallet-2.0.23",
+  "generatedAt": "2026-12-22T22:15:23.346Z",
+  "defaultReleaseId": "wallet-2.0.25",
   "releases": [
     {
-      "id": "wallet-2.0.23-store",
-      "version": "2.0.23",
+      "id": "wallet-2.0.25",
+      "version": "2.0.25",
       "channel": "store",
       "publicationStatus": "published",
-      "publishedAt": "2026-12-20",
+      "publishedAt": "2026-12-22",
       "sourceCommit": null,
-      "capabilitySnapshotSha256": null,
-      "chains": [
-        {
-          "chain": "bitcoin",
-          "networks": [
-            "mainnet",
-            "signet",
-            "testnet",
-            "testnet4"
-          ]
-        },
-        {
-          "chain": "eip155",
-          "networks": [
-            "mainnet"
-          ]
-        },
-        {
-          "chain": "cosmos",
-          "networks": [
-            "bbn-1"
-          ]
-        },
-        {
-          "chain": "dogecoin",
-          "networks": [
-            "mainnet",
-            "testnet"
-          ]
-        },
-        {
-          "chain": "fractal",
-          "networks": [
-            "mainnet",
-            "testnet"
-          ]
-        },
-        {
-          "chain": "zcash",
-          "networks": [
-            "mainnet",
-            "testnet"
-          ]
-        }
-      ],
-      "documentationStatus": "reference-only",
-      "knownLimitations": [
-        "This source tree authorizes 0 of 43 protocols; every write operation fails closed.",
-        "Built before the art-first screens shown in the atlas and simulator."
-      ],
-      "notes": "The build on the Chrome Web Store. Where this documentation and that build disagree, the installed build is correct for you."
-    },
-    {
-      "id": "wallet-2.0.23",
-      "version": "2.0.23",
-      "channel": "source-development",
-      "publicationStatus": "unpublished",
-      "publishedAt": null,
-      "sourceCommit": null,
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "chains": [
         {
           "chain": "bitcoin",
@@ -116,10 +57,10 @@
       ],
       "documentationStatus": "described",
       "knownLimitations": [
-        "This source tree authorizes 0 of 43 protocols; every write operation fails closed.",
-        "Screens in the atlas and simulator come from this source tree, which can be ahead of the store build."
+        "0 of 43 protocols are authorized; every other protocol write fails closed.",
+        "Screens in the atlas and simulator come from the same version, built from source."
       ],
-      "notes": "The source tree every page on this site was verified against. Its capture set, simulator, and provider contract all pin this version."
+      "notes": "The build on the Chrome Web Store, and the version every page here was checked against."
     },
     {
       "id": "wallet-1.0.13-store",

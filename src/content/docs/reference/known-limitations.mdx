@@ -4,7 +4,7 @@ description: Every limit of Universe Wallet that could be established from sourc
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: docs/ROUTE-INVENTORY.json, docs/PUBLIC-CAPABILITY-SUMMARY.json, docs/STORE-LISTING.md
 lifecycle: experimental
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 ---
 
 import snapshot from '../../../../capability-snapshot.json';
@@ -14,8 +14,8 @@ it through [support](/docs-wallet/help/support).
 
 ## Release position
 
-- **The Chrome Web Store build is 2.0.23, published 20 December 2026.** This documentation describes the
-  {snapshot.walletVersion} source tree, which can be ahead of the store build. See
+- **The Chrome Web Store build is 2.0.25, published 22 December 2026.** This documentation describes
+  {snapshot.walletVersion}. See
   [Which version you are running](/docs-wallet/start/versions).
 - **No protocol operation is authorized in the committed baseline.**
   {snapshot.supportedProtocolCount} of {snapshot.protocolCount}. Authorization is attached at release
@@ -30,7 +30,7 @@ it through [support](/docs-wallet/help/support).
   too low a rate can only be waited out or replaced using separate software.
 - **There is no standalone coin control screen.** Manual coin selection exists inside the PSBT
   approval flow, where the request allows it. It is not offered on the ordinary send screen.
-- **The transaction inspector does not decode PSBTs.** It looks up an existing transaction by id. A
+- **Inspect transaction does not decode PSBTs.** It looks up an existing transaction by id. A
   PSBT is reviewed on its approval screen.
 
 ## Signing
@@ -86,7 +86,7 @@ liability.
   sample accounts, so every capture and the simulator carry a Sample data label. No balance, address
   or activity shown is real.
 - **The store build's behaviour is described, not separately tested.** This documentation was
-  written against the {snapshot.walletVersion} source tree. Where this site and your wallet disagree,
+  written against the {snapshot.walletVersion} source code. Where this site and your wallet disagree,
   your wallet is correct.
 
 ## Related

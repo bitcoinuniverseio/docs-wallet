@@ -1185,3 +1185,156 @@
 .universe-products__feed-media-img {
   min-height: 244px;
 }
+/* ---- Feed, calm version: one badge, title, one stat row, one main action. ---- */
+html body .universe-products__apps-btn {
+  width: 44px;
+  height: 44px;
+}
+html body .universe-products__feed-search-row {
+  grid-template-columns: minmax(0, 1fr);
+}
+html body .universe-products__feed-search {
+  min-height: 48px;
+  border: 1px solid var(--u3-line);
+  border-radius: 14px;
+  background: var(--u3-card);
+  box-shadow: none;
+  color: var(--u3-dim);
+}
+html body .universe-products__feed-search:focus-within {
+  outline: 2px solid var(--u3-orange);
+  outline-offset: 1px;
+}
+html body .universe-products__feed-search-input {
+  color: var(--u3-text);
+  font: 500 15px/1.2 var(--u3-font);
+}
+html body .universe-products__feed-search-input:focus {
+  outline: none;
+}
+html body .universe-products__feed-search-input::placeholder {
+  color: var(--u3-dim);
+}
+html body .universe-products__clear {
+  min-height: 44px;
+  margin-top: 10px;
+}
+html body .universe-products__feed-card {
+  border: 1px solid var(--u3-line);
+  background: var(--u3-card);
+  box-shadow: none;
+}
+html body .universe-products__feed-media,
+html body .universe-products__feed-media-img {
+  min-height: 210px;
+}
+html body .universe-products__feed-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  padding: 3px 10px 3px 4px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--u3-bg) 78%, transparent);
+  color: var(--u3-text);
+  font: 650 12px/1 var(--u3-font);
+  -webkit-backdrop-filter: blur(6px);
+          backdrop-filter: blur(6px);
+}
+html body .universe-products__feed-badge img {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  object-fit: contain;
+  background: var(--u3-card);
+}
+html body .universe-products__feed-title {
+  margin: 0;
+  font: 750 20px/1.2 var(--u3-font);
+}
+html body .universe-products__feed-line {
+  display: -webkit-box;
+  margin: 0;
+  overflow: hidden;
+  font: 500 13px/1.4 var(--u3-font);
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+html body .universe-products__feed-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  background: var(--u3-card);
+}
+html body .universe-products__feed-stats {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+  color: var(--u3-dim);
+  font: 500 12.5px/1.3 var(--u3-font);
+}
+html body .universe-products__feed-stat {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+html body .universe-products__feed-stat strong {
+  color: var(--u3-text);
+  font-weight: 700;
+}
+html body .universe-products__feed-stat--end {
+  flex: none;
+}
+html body .universe-products__feed-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+html body .universe-products__feed-actions .universe-products__feed-main {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+html body .universe-products__feed-icon {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--u3-line);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--u3-dim);
+  cursor: pointer;
+}
+html body .universe-products__feed-icon:hover {
+  color: var(--u3-text);
+}
+html body .universe-products__feed-icon--on {
+  border-color: var(--u3-orange);
+  color: var(--u3-orange);
+}
+html body .universe-products__feed-icon:focus-visible {
+  outline: 2px solid var(--u3-orange);
+  outline-offset: 2px;
+}
+/* Compact tab pills on phones: several fit, the rest scroll. */
+@media (max-width: 560px) {
+  html body .universe-products-tabs .universe-products-tab {
+    width: auto;
+    flex: 0 0 auto;
+    min-height: 44px;
+    padding: 0 14px;
+  }
+}

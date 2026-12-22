@@ -182,8 +182,9 @@ function Palette({ commands, base }: { commands: CommandItem[]; base: string }) 
 
   return (
     <>
-      <button type="button" class="u-palette-trigger" onClick={() => setOpen(true)} aria-haspopup="dialog">
-        <span aria-hidden="true">⌘</span> Search and commands <kbd>/</kbd>
+      <button type="button" class="u-palette-trigger" onClick={() => setOpen(true)} aria-haspopup="dialog" aria-label="Search">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></svg>
+        <span class="u-palette-trigger__label">Search</span> <kbd aria-hidden="true">/</kbd>
       </button>
       <dialog class="u-palette-dialog" open={open} aria-label="Command palette" onKeyDown={onKeyDown}>
         {open && (

@@ -353,3 +353,11 @@
     height: 44px;
   }
 }
+html body .u5-page.universe-feature-preview-page {
+  width: 100%;
+  margin: 0 auto;
+}
+html body .u5-page.universe-feature-preview-page--center {
+  justify-content: center;
+  padding-bottom: 48px;
+}

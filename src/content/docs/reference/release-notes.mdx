@@ -4,33 +4,35 @@ description: What changed between the wallet builds this documentation can verif
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: docs/PRODUCTION-RELEASE-1.7.5.4.md, docs/PRODUCTION-RELEASE-1.7.5.5.md, docs/PRODUCTION-READINESS-1.7.5.6.md
 lifecycle: experimental
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 ---
 
 import { Aside } from '@astrojs/starlight/components';
 import snapshot from '../../../../capability-snapshot.json';
 
-<Aside type="note" title="Chrome Web Store 2.0.23 live; Web Wallet live at 682872d64caf">
-Chrome Web Store item `fjalkkkbjffhgdoheannkodafhemfdba` serves **2.0.23** (published 20 December 2026).
+<Aside type="note" title="Chrome Web Store 2.0.25 live; Web Wallet live at 3d78ba4f82ca">
+Chrome Web Store item `fjalkkkbjffhgdoheannkodafhemfdba` serves **2.0.25** (published 22 December 2026).
 **Universe Web Wallet** is live at [wallet.bitcoinuniverse.io](https://wallet.bitcoinuniverse.io/)
-(commit `682872d64caf`, 19 December 2026) with the art-first gallery, Explore and collection catalog.
+(commit `3d78ba4f82ca`, 22 December 2026). Its start page now opens at once.
 See [Which version you are running](/docs-wallet/start/versions) and the
 [Universe Wallet hub](https://docs.bitcoinuniverse.io/products/wallet/).
 </Aside>
 
-## What is live today (2026-12-20)
+## What is live today (2026-12-22)
 
 | Surface | Version / Release | Date | Where |
 | --- | --- | --- | --- |
-| Universe Web Wallet | Commit `682872d64caf` | 19 December 2026 | [wallet.bitcoinuniverse.io](https://wallet.bitcoinuniverse.io/) |
-| Universe Bitcoin Wallet (Chrome extension) | 2.0.23 | 20 December 2026 | Chrome Web Store item `fjalkkkbjffhgdoheannkodafhemfdba` |
+| Universe Web Wallet | Commit `3d78ba4f82ca` | 22 December 2026 | [wallet.bitcoinuniverse.io](https://wallet.bitcoinuniverse.io/) |
+| Universe Bitcoin Wallet (Chrome extension) | 2.0.25 | 22 December 2026 | Chrome Web Store item `fjalkkkbjffhgdoheannkodafhemfdba` |
 
 ## What exists as historical snapshots and baselines
 
 | Version | State |
 | --- | --- |
 | {snapshot.walletVersion} | Source build behind this site's Screen Atlas and simulator: art-first Welcome, Home, Discover and gallery (`{snapshot.supportedProtocolCount}` of `{snapshot.protocolCount}` protocols authorized in baseline). |
-| 2.0.23 | Live on the Chrome Web Store since 20 December 2026. |
+| 2.0.25 | Live on the Chrome Web Store since 22 December 2026. |
+| 2.0.24 | Earlier December 2026 store release, superseded by 2.0.25. |
+| 2.0.23 | Store release of 20 December 2026, superseded. |
 | 2.0.22 | Earlier Chrome Web Store release (9 December 2026), superseded by 2.0.23. |
 | 2.0.0 - 2.0.21 | Earlier 2.0 store submissions, superseded. |
 | 1.7.5.6 | Historical readiness record (`BLOCKED`). |
@@ -48,15 +50,14 @@ single candidate commit (`d81346dd`). That historical qualification was supersed
 release track and does not authorize 2.0. Chrome Web Store publishing automation has been
 established via keyless API v2, and **2.0.3** is now publicly live on the Chrome Web Store.
 
-## What changed in {snapshot.walletVersion} that is visible to a user
+## What changed in 2.0.25
 
-Verifiable from the source tree and its own records:
-
-- Risk rows in the approval popover now open with a chip reading **Warning** or **Critical**. Before
-  {snapshot.walletVersion} the severity was carried only by colour, which failed the rule that colour
-  must never be the only signal.
-- The route inventory records 113 routes across 47 areas, with 15 approval variants, laying out at
-  popup, side panel, and tab widths.
+- **Backup is one simple test.** Settings, Backup checks your words or your backup file against the open wallet.
+- **Requests show who is asking.** Every approval carries the app's logo and address.
+- **Connected apps are clear rows**, each with its own limits.
+- **Hardware wallets and signers show their real logos.**
+- **One address book.** People, trusted addresses and labels live together.
+- **A failed read says so once**, with a Retry button, and never shows a made-up zero.
 
 ## How to read a release claim
 

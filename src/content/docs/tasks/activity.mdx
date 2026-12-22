@@ -4,7 +4,7 @@ description: What pending really means, how many confirmations to wait for, and 
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: frontend/ui/pages/Wallet/HistoryScreen/index.tsx
 lifecycle: experimental
-lastVerified: 2026-09-17
+lastVerified: 2026-12-21
 ---
 
 import { Aside } from '@astrojs/starlight/components';
@@ -26,6 +26,17 @@ was paid. For a marketplace purchase, keep the existing execution or request ref
 that purchase to check its recorded status. Do not start a replacement purchase or clear wallet
 storage to resolve an uncertain outcome. See
 [Zcash market listings](/docs-wallet/assets/zcash-market-listings).
+
+## Find a transaction
+
+Open **History** from Home. Transactions are grouped by day, newest first.
+
+- **Search** by address or transaction ID.
+- **Filter** with the chips: All, Received, Sent, Pending or Tokens.
+- **Tap a row** to see its details, fee and confirmations.
+- **Export records** with the download button in the header. **Copy list** copies what is on screen.
+
+Home shows your three latest transactions under **Recent activity**. **See all** opens History.
 
 ## How many confirmations
 
@@ -56,7 +67,9 @@ matters more here than in wallets that offer a bump.
 
 ## Reading an entry
 
-Each entry shows the amount, the direction, the fee, the counterparty address, and the transaction id.
+Each entry shows the direction and status, the amount, the address it went to or came from, the date and the
+transaction id. The network fee and fee rate appear when the wallet knows them; a pending entry shows
+"Not known yet" until the fee is reported. **Copy summary** copies all of it as plain text.
 The transaction id is the thing you can hand to anyone: it is public, it is verifiable independently,
 and it does not reveal anything about your wallet beyond what the chain already shows.
 

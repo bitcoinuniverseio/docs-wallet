@@ -1,5 +1,5 @@
 .universe-settings-content {
-  scrollbar-gutter: stable;
+  scrollbar-width: none;
 }
 .universe-settings-content__inner {
   width: 100%;

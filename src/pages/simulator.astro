@@ -14,27 +14,7 @@ const scenarioParam = Astro.url.searchParams.get('scenario') ?? 'first-launch';
   title="Safe wallet simulator"
   description="The real Universe Wallet interface on fixture data: no keys, no network, nothing that can sign or send."
 >
-  <p>
-    This is the wallet's real interface, built from the same source and driven by fixture data. It
-    exists so you can learn the screens without owning anything yet - and so every claim on this
-    site can be seen in motion, not just read.
-  </p>
-
-  <div class="u-status not-content">
-    <h2>What this simulator cannot do</h2>
-    <ul>
-      <li>It has <strong>no key material</strong>: no mnemonic, no private key, nothing to steal.</li>
-      <li>It makes <strong>no network request</strong>: fetch, XHR, and WebSocket fail by construction.</li>
-      <li>It cannot reach a <strong>real wallet or extension</strong>: no injected provider, no privileged APIs.</li>
-      <li>Every approval answers with a <strong>simulated result</strong>. Nothing can be signed, sent, or broadcast.</li>
-      <li>It stores nothing beyond this page load.</li>
-    </ul>
-    <p>
-      Provenance: built from wallet {simulator.walletVersion}
-      {simulator.walletSourceCommit && <> at commit <code>{simulator.walletSourceCommit.slice(0, 12)}</code></>},
-      verified by automated isolation tests in the wallet repository.
-    </p>
-  </div>
+  <p>Try the real wallet screens with sample data. Nothing here can sign, send or cost you anything.</p>
 
   <div
     data-simulator-host
@@ -47,13 +27,13 @@ const scenarioParam = Astro.url.searchParams.get('scenario') ?? 'first-launch';
     <noscript>
       <p>
         The simulator needs JavaScript because it runs the wallet interface in a sandboxed frame.
-        Without JavaScript, every screen it shows is available as a verified still in the
+        Without JavaScript, every screen it shows is available as a picture in the
         Screen Atlas.
       </p>
     </noscript>
   </div>
 
-  <h2>Scenarios</h2>
+  <h2>Jump to a screen</h2>
   <ul class="u-sim-scenarios">
     {
       simulator.scenarios.map((scenario) => (
@@ -65,6 +45,18 @@ const scenarioParam = Astro.url.searchParams.get('scenario') ?? 'first-launch';
       ))
     }
   </ul>
+
+  <details>
+    <summary>Why it is safe</summary>
+    <ul>
+      <li><strong>No keys.</strong> There is no recovery phrase or private key inside.</li>
+      <li><strong>No network.</strong> It cannot contact a server or your own wallet.</li>
+      <li><strong>No memory.</strong> Closing the page clears everything.</li>
+    </ul>
+    <p>
+      Built from wallet {simulator.walletVersion}{simulator.walletSourceCommit && <> (commit <code>{simulator.walletSourceCommit.slice(0, 12)}</code>)</>}.
+    </p>
+  </details>
 
   <Feedback pagePath="/simulator/" />
 </BaseHead>

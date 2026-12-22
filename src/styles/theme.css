@@ -166,6 +166,18 @@
   border-top: 1px solid var(--sl-color-hairline);
   letter-spacing: -0.011em;
 }
+/* Starlight sets a linked heading inline, so a border on it cuts through a
+   heading that wraps. The rule belongs to the block around it. */
+.sl-markdown-content .sl-heading-wrapper.level-h2 {
+  margin-top: 2.75rem;
+  padding-top: 0.35rem;
+  border-top: 1px solid var(--sl-color-hairline);
+}
+.sl-markdown-content .sl-heading-wrapper.level-h2 > h2 {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
 
 .sl-markdown-content h1 {
   letter-spacing: -0.018em;
@@ -1431,10 +1443,11 @@
   white-space: normal;
   max-inline-size: 16rem;
 }
-@media (max-width: 72rem) {
-  .u-release-lens__status:not([role='status']) {
-    display: none;
-  }
+.u-release-lens__version {
+  font-size: 0.8rem;
+  color: var(--u-dim);
+  white-space: nowrap;
+  padding-inline-end: 0.4rem;
 }
 
 /* Screen-reader-only labels (release and appearance selects). */
@@ -1834,6 +1847,35 @@ select:focus-visible {
 .u-palette-trigger {
   white-space: nowrap;
 }
+.u-palette-trigger svg {
+  flex: none;
+}
+@media (min-width: 50rem) {
+  .u-palette-trigger {
+    min-inline-size: 13rem;
+  }
+  .u-palette-trigger kbd {
+    margin-inline-start: auto;
+  }
+}
+/* On a phone the name of the site matters more than the word Search. */
+@media (max-width: 49.99rem) {
+  .u-palette-trigger {
+    inline-size: 2.75rem;
+    block-size: 2.75rem;
+    padding: 0;
+    justify-content: center;
+  }
+  .u-palette-trigger__label,
+  .u-palette-trigger kbd {
+    display: none;
+  }
+}
+
+/* A page that draws its own heading leaves the title panel empty: drop it. */
+.content-panel:not(:has(.sl-container > *)) {
+  display: none;
+}
 
 /* --------------------------------------------------------- landing hero ---- */
 
@@ -1846,7 +1888,7 @@ select:focus-visible {
 .u-hero--land .u-hero__lead {
   font-size: 1.15rem;
   color: var(--u-dim);
-  margin: 0.75rem 0 0;
+  margin: 0.75rem 0 1.5rem;
 }
 .u-btn--store {
   display: inline-flex;
@@ -1882,8 +1924,8 @@ select:focus-visible {
   block-size: 28px;
   border-radius: 50%;
 }
-.u-hero__fine {
-  margin: 0.9rem 0 0;
+.u-hero--land .u-hero__fine {
+  margin: 1.25rem 0 0;
   font-size: 0.85rem;
   color: var(--u-dim);
 }
@@ -1901,6 +1943,7 @@ select:focus-visible {
 }
 .u-benefits li {
   display: grid;
+  align-content: start;
   gap: 0.25rem;
   margin: 0;
   padding: 1rem;
@@ -1976,4 +2019,67 @@ select:focus-visible {
   .u-hero__device {
     animation: none;
   }
+}
+
+/* A control marked hidden stays hidden, whatever its display style says. */
+[hidden] {
+  display: none !important;
+}
+
+/* A whole card that links is not a sentence: no underline on every line, and
+   every card in a row starts at the same height. */
+.sl-markdown-content a.u-atlas-card,
+.sl-markdown-content a.u-journey-card,
+.sl-markdown-content .u-audience-filter a {
+  text-decoration: none;
+  color: inherit;
+}
+.sl-markdown-content .u-atlas-grid > li,
+.sl-markdown-content .u-journey-directory > li,
+.sl-markdown-content .u-atlas-card *,
+.sl-markdown-content .u-journey-card *,
+.sl-markdown-content .u-explorer__toolbar > * {
+  margin-block: 0;
+}
+.sl-markdown-content .u-journey-card {
+  align-content: start;
+}
+.sl-markdown-content .u-atlas-card__thumb {
+  margin-block-end: 0.65rem;
+}
+.sl-markdown-content .u-explorer__toolbar > select {
+  min-block-size: 2.75rem;
+}
+.sl-markdown-content .u-explorer__toolbar > input[type='search'] {
+  min-block-size: 2.75rem;
+}
+.u-atlas-card__thumb {
+  height: 260px;
+}
+
+/* One picture opened from the atlas: large enough to read. */
+.u-atlas-grid--one {
+  grid-template-columns: minmax(0, 30rem);
+}
+.u-atlas-grid--one .u-atlas-card__thumb {
+  height: auto;
+}
+.u-atlas-grid--one .u-atlas-card__thumb img {
+  height: auto;
+  max-height: 80vh;
+}
+
+/* Buttons next to each other in running text need air between them. */
+.sl-markdown-content .u-button + .u-button {
+  margin-inline-start: 0.5rem;
+}
+.sl-markdown-content .u-emergency-checklist > h3:first-child {
+  margin-block-start: 0;
+}
+/* The frame shows its own focus on each control, not a ring round everything. */
+.u-explorer:focus-within {
+  outline: none;
+}
+.sl-markdown-content .u-atlas-grid {
+  margin-block-start: 0.75rem;
 }

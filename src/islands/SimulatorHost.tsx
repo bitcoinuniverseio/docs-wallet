@@ -26,7 +26,7 @@ function Host({
   walletVersion: string;
 }) {
   const [scenario, setScenario] = useState(initialScenario);
-  const [status, setStatus] = useState('The simulator has not announced itself yet.');
+  const [status, setStatus] = useState('Loading the wallet…');
   const frameRef = useRef<HTMLIFrameElement>(null);
 
   const frameSrc = `${artifactPath}index.html#/scenario=${scenario}`;
@@ -39,10 +39,10 @@ function Host({
       if (typeof data.type !== 'string' || !data.type.startsWith('simulator-')) return;
       switch (data.type) {
         case 'simulator-ready':
-          setStatus(`Simulator ready: ${data.scenarioId ?? scenario}. Deterministic, offline, no keys.`);
+          setStatus('Ready. Tap anything.');
           break;
         case 'simulator-route':
-          setStatus(`Simulator showing route: ${data.route ?? ''}`);
+          setStatus('Ready. Tap anything.');
           break;
         case 'simulator-ack':
           break;
@@ -67,7 +67,7 @@ function Host({
       </p>
       <div class="u-explorer__toolbar">
         <label for="u-sim-scenario" style={{ alignSelf: 'center', fontSize: '0.88rem' }}>
-          Scenario
+          Screen
         </label>
         <select
           id="u-sim-scenario"
@@ -116,12 +116,6 @@ function Host({
           class="u-simhost__frame"
         />
       </div>
-      <p class="u-simhost__notes">
-        Inside the frame: the real wallet interface, driven by fixture data. It has no key, no
-        network, no extension access, and no storage beyond this page. Every approval button answers
-        with a simulated result; nothing can be signed, sent, or broadcast. Built from wallet{' '}
-        {walletVersion}.
-      </p>
     </div>
   );
 }

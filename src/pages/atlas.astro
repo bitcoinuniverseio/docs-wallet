@@ -13,13 +13,9 @@ const captures = captureCatalog.captures;
 
 <BaseHead
   title="Screen Atlas"
-  description="Every verified screenshot of Universe Wallet, with its release, theme, viewport, fixture, and provenance."
+  description="Every Universe Wallet screen, in light and dark, with sample data."
 >
-  <p>
-    {captures.length} captures, all produced by the wallet's own deterministic visual harness and
-    exported only after their pixel state was proven. Every image names the wallet version and
-    commit it was captured from, and a capture of one release never represents another.
-  </p>
+  <p>Every wallet screen, taken from wallet {captures[0]?.walletVersion} with sample data.</p>
 
   <div
     data-atlas-mount
@@ -44,11 +40,8 @@ const captures = captureCatalog.captures;
   >
   </div>
 
-  <h2 id="all-captures">All captures (no JavaScript required)</h2>
-  <p>
-    The complete listing, usable without JavaScript or search. Each entry links its deep link and
-    its image.
-  </p>
+  <details class="u-atlas-all" id="all-captures">
+    <summary>All screens as a plain list</summary>
   <ol class="u-atlas-static">
     {
       captures.map((capture) => (
@@ -58,14 +51,14 @@ const captures = captureCatalog.captures;
           </h3>
           <p>{capture.description}</p>
           <p class="u-atlas-static__meta">
-            workflow {capture.workflow} · state {capture.state} · {capture.theme} ·{' '}
-            {capture.viewport.width}px · wallet {capture.walletVersion}
+            {capture.theme} · {capture.viewport.width}px wide · wallet {capture.walletVersion}
           </p>
           <ProductShot captureId={capture.captureId} compact />
         </li>
       ))
     }
   </ol>
+  </details>
 </BaseHead>
 
 <script>

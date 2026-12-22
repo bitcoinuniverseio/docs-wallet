@@ -1,9 +1,9 @@
 {
   "schemaVersion": "universe-docs-captures-imported-v1",
-  "importedAt": "2026-12-20T11:09:48.605Z",
-  "releaseId": "wallet-2.0.23",
-  "walletVersion": "2.0.23",
-  "exportManifestSha256": "1e26ce6bb57490946626724650e1ba03615e94de84bd05ab2a37375eca43cea5",
+  "importedAt": "2026-12-22T21:55:37.459Z",
+  "releaseId": "wallet-2.0.25",
+  "walletVersion": "2.0.25",
+  "exportManifestSha256": "feee4f9113f8248903a5f0806f9a83c51c4d1fe242cef1ff285519e66cef8c67",
   "captures": [
     {
       "captureId": "address-type--dark--360",
@@ -34,40 +34,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
-      "masterSha256": "ce9c36fc1f3cd9332a54afdaad083eb9eb834311f763b7a41c41326b2390e2ba",
+      "masterSha256": "03ef2523f22b9cd3ff6c75d572640987dedbe159550a66af58d158eaa8acd1fb",
       "derivatives": [
         {
           "format": "png",
           "width": 360,
           "height": 720,
           "path": "captures/address-type--dark--360.png",
-          "sha256": "ce9c36fc1f3cd9332a54afdaad083eb9eb834311f763b7a41c41326b2390e2ba",
-          "byteSize": 71361
+          "sha256": "03ef2523f22b9cd3ff6c75d572640987dedbe159550a66af58d158eaa8acd1fb",
+          "byteSize": 67549
         },
         {
           "format": "webp",
           "width": 360,
           "height": 720,
           "path": "captures/address-type--dark--360.webp",
-          "sha256": "8f474338a62dc89f83076e334cebe03157888e8b1142a5b7ff0edadd78830894",
-          "byteSize": 14780
+          "sha256": "dea33ea9d2f3540e9affb7871a49bd99c30f262f9d3207ad3053525f68cb2e54",
+          "byteSize": 14662
         },
         {
           "format": "avif",
           "width": 360,
           "height": 720,
           "path": "captures/address-type--dark--360.avif",
-          "sha256": "a6879eab96428f75f67b05980432ba9bf40ddae4e7a4b4578a6b89da1b860aba",
-          "byteSize": 8905
+          "sha256": "87dff288fb39a9d3774829be499fee2a8e943a41add08e8662a69769e86c4b23",
+          "byteSize": 9032
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAwCdASoQACAAPxF0sFCsJqSisAgBgCIJQApggf8F4Jsqjdyhcl6gAP767RvGqvOM3oMfDEYg1azln6gMhDIbtymwhSqCgAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAwCdASoQACAAPxFysFAsJqSisAgBgCIJYwAu/8F4IednJtKVcfSAAP7664pQhwbLQZC1ekuw3Y+MW6id5G5O8g90TojV5hgAAA=="
     },
     {
       "captureId": "address-type--dark--400",
@@ -98,40 +98,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "f6330ab42cfd4de62f9b6a40d8675053fb26a3afb3f51aa2a1d9d76a2e05a918",
+      "masterSha256": "e3a2dac7fd0744c426d2ba84b4cb4e02577f372b19dcb55aec83570d2494a8ff",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/address-type--dark--400.png",
-          "sha256": "f6330ab42cfd4de62f9b6a40d8675053fb26a3afb3f51aa2a1d9d76a2e05a918",
-          "byteSize": 73670
+          "sha256": "e3a2dac7fd0744c426d2ba84b4cb4e02577f372b19dcb55aec83570d2494a8ff",
+          "byteSize": 70228
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/address-type--dark--400.webp",
-          "sha256": "650feadc692fe59663f93551cc3b1748d91e0b3de9b15fcc69848ced5837a143",
-          "byteSize": 14760
+          "sha256": "660bd1cc432b751f31c8900d116a9e5ef247d7ae8b28daebdf906340919ab3f5",
+          "byteSize": 14652
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/address-type--dark--400.avif",
-          "sha256": "62df5fca6da79926cc56c315547265139da9e2f2e808293e48207c14075e1c85",
-          "byteSize": 8907
+          "sha256": "3be4470831ca4eef1e86e9a649fb81bf3f6762a30c9c1738da77292ba4238399",
+          "byteSize": 8751
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAwCdASoQAB0APxFysVAsJqSisAgBgCIJYwBTABfCHlpauWYuNAD++uuKUIcGy2o0Z0APPoCS2CLDBjIWlT8HwdgsUUlPgAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABQAwCdASoQAB0APxF0slCsJqSisAgBgCIJY1nyAIq5KtMR7AD+92DmAKptowCB/750iHk+7aM2frJikF1kFeh1njUAAA=="
     },
     {
       "captureId": "approval-connect--dark--400",
@@ -165,40 +165,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 600,
-      "masterSha256": "13799c44910250850f64b480e461d26f86e7b5ceb5b48f68b2ae379ae1faf73d",
+      "masterSha256": "72453f97de30385f623e24eb94553ba65d2b0c0e9c3f8aa4d68b9253c0d1bb3b",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 600,
           "path": "captures/approval-connect--dark--400.png",
-          "sha256": "13799c44910250850f64b480e461d26f86e7b5ceb5b48f68b2ae379ae1faf73d",
-          "byteSize": 57783
+          "sha256": "72453f97de30385f623e24eb94553ba65d2b0c0e9c3f8aa4d68b9253c0d1bb3b",
+          "byteSize": 55397
         },
         {
           "format": "webp",
           "width": 400,
           "height": 600,
           "path": "captures/approval-connect--dark--400.webp",
-          "sha256": "e2e25b97f66623df409976961f92f2d9c61b7f66e4dd6e96712043ad19247a31",
-          "byteSize": 13322
+          "sha256": "19b823040c6a615b64da1b20bb568199934afe70b41cef2b21d15a267c3f2895",
+          "byteSize": 13176
         },
         {
           "format": "avif",
           "width": 400,
           "height": 600,
           "path": "captures/approval-connect--dark--400.avif",
-          "sha256": "aa16c3c441dd5888b2dceba2e6802093ef9e676ca71f70fbf1e7a020fccb17d5",
-          "byteSize": 8540
+          "sha256": "37560659b0d9ca61d53c7a7c3672f263842edab922ad4b25e7f5bed76f51618d",
+          "byteSize": 8414
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAwCdASoQABgAPxFysFCsJqSisAgBgCIJYgABH6PaIvpP3vakSAAA/vvm2LfssR2F+hslpUsrK+iyaq4syplgu5GZsAAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAwCdASoQABgAPxFysFAsJqSisAgBgCIJQAAj3iBGqaqA6wlktIAA/vxQhqbw3ZSsNfdnrvneEhPczNzvx7DVM3NrYAAA"
     },
     {
       "captureId": "approval-connect--light--400",
@@ -232,40 +232,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 600,
-      "masterSha256": "309190dade3675c4c1ab9f02d1544e04e06c3ea9edde5b7ff7b4143e9b44a911",
+      "masterSha256": "157c2c0b665314fc3d9603c005f8c1a862c257d0c0c2bea090907e6d845e6fc4",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 600,
           "path": "captures/approval-connect--light--400.png",
-          "sha256": "309190dade3675c4c1ab9f02d1544e04e06c3ea9edde5b7ff7b4143e9b44a911",
-          "byteSize": 49027
+          "sha256": "157c2c0b665314fc3d9603c005f8c1a862c257d0c0c2bea090907e6d845e6fc4",
+          "byteSize": 49073
         },
         {
           "format": "webp",
           "width": 400,
           "height": 600,
           "path": "captures/approval-connect--light--400.webp",
-          "sha256": "8fd17c9da9e3b2470585370976bd947dd19431464ab96e1fe2f437f3a8c6282a",
-          "byteSize": 13300
+          "sha256": "8590889481e627a36f99a0616da8ff84fa754d580259bac380bd7f21805de2e8",
+          "byteSize": 13192
         },
         {
           "format": "avif",
           "width": 400,
           "height": 600,
           "path": "captures/approval-connect--light--400.avif",
-          "sha256": "949cf395f207394753ea9d720423a2ef21424cf0102c44dd3c752999215afa68",
-          "byteSize": 8673
+          "sha256": "c4d23a4e0bc1a11adc68c83a779a31e0d29ac7555092104e74af78175b22fc9b",
+          "byteSize": 8701
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoQABgAPxF0sFCsJqSisAgBgCIJYgABHXlHMkzDFbtIAAD+/H3/vLJhUL2yh28Ao8+yHmwxyKPAbwTHq5Q+++GdL27ZgAAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACQAwCdASoQABgAPxF0sVCsJqSisAgBgCIJQAAj0fvHjoausBNoAP78ff+3K24Jwmf+qPb5VmNRtyJe5XyhRRGGant74Z0vbtmAAA=="
     },
     {
       "captureId": "approval-switch-chain--dark--400",
@@ -297,40 +297,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 600,
-      "masterSha256": "53ea294e3a208ffd36c11c8118d38f20e3e6af2ced40b128821de5d1237a76a7",
+      "masterSha256": "fcd6510e7d5f5d75c79f903cf1036c933993fb7c5efa654614e09a398ab3353e",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 600,
           "path": "captures/approval-switch-chain--dark--400.png",
-          "sha256": "53ea294e3a208ffd36c11c8118d38f20e3e6af2ced40b128821de5d1237a76a7",
-          "byteSize": 38065
+          "sha256": "fcd6510e7d5f5d75c79f903cf1036c933993fb7c5efa654614e09a398ab3353e",
+          "byteSize": 36387
         },
         {
           "format": "webp",
           "width": 400,
           "height": 600,
           "path": "captures/approval-switch-chain--dark--400.webp",
-          "sha256": "60816646852762c0a3770393b084ad11cb55def44cf722d5706cc0710fadf8ef",
-          "byteSize": 10250
+          "sha256": "24f385d7700ce8e81a8a144e0a8942b1e0124df0322f95ba7830b5e4c42940d4",
+          "byteSize": 10174
         },
         {
           "format": "avif",
           "width": 400,
           "height": 600,
           "path": "captures/approval-switch-chain--dark--400.avif",
-          "sha256": "881de1aa0ba89cc1cb0ccc30cbadb13e8db366571ee871ea2deb35ae4fc0dbe3",
-          "byteSize": 5759
+          "sha256": "b208d2963c2b03c3663c068aba2e891a05393cab37dfdb87ec75f5ba8f633a3d",
+          "byteSize": 5920
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoQABgAPxFysVAsJqSisAgBgCIJYgABHvCBHPPGX+9wAAD++97FifL7jmnw0eeEInA5c0fs2lU+hA8fJgKImuHazu5fijpy5tbAAA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAwCdASoQABgAPxFysVAsJqSisAgBgCIJQAAj3Zve8AGKDyHVCwAA/vvexYny+2+d8GErq3x+3TYEwRWrOcvzKAYDTrSwIoQH/Tupm5tbAAAA"
     },
     {
       "captureId": "approval-switch-chain--light--400",
@@ -362,40 +362,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 600,
-      "masterSha256": "2dcd031f6a944db10eb2f9d8c3464520a7ccbeccc8c15d5c407346c345807697",
+      "masterSha256": "ed1057f3be6709102fcca5bd709bf0c0f86683cf72dcfc39473195953992114a",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 600,
           "path": "captures/approval-switch-chain--light--400.png",
-          "sha256": "2dcd031f6a944db10eb2f9d8c3464520a7ccbeccc8c15d5c407346c345807697",
-          "byteSize": 30772
+          "sha256": "ed1057f3be6709102fcca5bd709bf0c0f86683cf72dcfc39473195953992114a",
+          "byteSize": 31468
         },
         {
           "format": "webp",
           "width": 400,
           "height": 600,
           "path": "captures/approval-switch-chain--light--400.webp",
-          "sha256": "c11eff8fd03d7703ee218d5b88134aecb3933dfbc2c78757b81021cb87e5eb44",
-          "byteSize": 10220
+          "sha256": "077d2e5e1ef60de05dfa8709908f0101fe50d44f381152219f2e442818682675",
+          "byteSize": 10250
         },
         {
           "format": "avif",
           "width": 400,
           "height": 600,
           "path": "captures/approval-switch-chain--light--400.avif",
-          "sha256": "037ec776487f0525efdf538aaa3f1c5d0ee8fb1b43ffd70526b25beebe4afd02",
-          "byteSize": 5796
+          "sha256": "5885b7e5da29113c358789dd04f4109426735cab30778f34d5972734b45b4dc0",
+          "byteSize": 5951
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAABwAwCdASoQABgAPxFysFAsJqSisAgBgCIJYmDrWUEw+xsImAAA/vjG49YovYYMRhkdCP7no8Xi6OTz6zWxa9PlN1AWAAAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABQAwCdASoQABgAPxFyslCsJqSisAgBgCIJYgDImHExNBlmgAD++FcJ/dXHZrb0KUOQYCqXikbzEGqMH3vTJ3WdQVAAAA=="
     },
     {
       "captureId": "approval-unverified-origin--dark--400",
@@ -429,40 +429,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 600,
-      "masterSha256": "7f64b2bd5fc2d6af5c160a484d06d675df1132af79dae9b965eb481617749592",
+      "masterSha256": "965f77d7d8a6c35a752aee92cb0f605b33f185d9629b6cbdca17ee95c37b6bbc",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 600,
           "path": "captures/approval-unverified-origin--dark--400.png",
-          "sha256": "7f64b2bd5fc2d6af5c160a484d06d675df1132af79dae9b965eb481617749592",
-          "byteSize": 39309
+          "sha256": "965f77d7d8a6c35a752aee92cb0f605b33f185d9629b6cbdca17ee95c37b6bbc",
+          "byteSize": 37062
         },
         {
           "format": "webp",
           "width": 400,
           "height": 600,
           "path": "captures/approval-unverified-origin--dark--400.webp",
-          "sha256": "1bfd1c42002d6d717fcf481c28abad1e41968552626ac89087e47aa4c2e0d0f5",
-          "byteSize": 8890
+          "sha256": "57caef358bcaa2455f1b36f357cf60c7c6939b5b963adba36a2198e4d57867c9",
+          "byteSize": 8678
         },
         {
           "format": "avif",
           "width": 400,
           "height": 600,
           "path": "captures/approval-unverified-origin--dark--400.avif",
-          "sha256": "62f95c58a421ce519af9a080e703154c0df09a905420900f24b0995b56dd7ebe",
-          "byteSize": 5164
+          "sha256": "10c66eb8c3aec59144b6cb4fdafe25422551b418bc1b65bc4c8f3eba9b97863b",
+          "byteSize": 5054
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAwCdASoQABgAPxFysFAsJqSisAgBgCIJQAAj426KebeCFa+4AAD+/FCFstQY2A2fbAIaUXlFl5+mHfI5PwAAAAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAwAwCdASoQABgAPxFwsFAsJiSisAgBgCIJS7AAEVJSXEIAAP74nfd1no55Zr7oaV9XDZWYzEBuapsJIg+mHfI5QMQAAA=="
     },
     {
       "captureId": "approval-unverified-origin--light--400",
@@ -496,40 +496,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 600,
-      "masterSha256": "7ac11f8ed2dfaaa035879b71bd350464023da57a73c9965e575de16293795cbd",
+      "masterSha256": "9d1fd0c1e9d07749f6bb048f3d5caeffc75548775a2989233fc82276a06058a7",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 600,
           "path": "captures/approval-unverified-origin--light--400.png",
-          "sha256": "7ac11f8ed2dfaaa035879b71bd350464023da57a73c9965e575de16293795cbd",
-          "byteSize": 33822
+          "sha256": "9d1fd0c1e9d07749f6bb048f3d5caeffc75548775a2989233fc82276a06058a7",
+          "byteSize": 34083
         },
         {
           "format": "webp",
           "width": 400,
           "height": 600,
           "path": "captures/approval-unverified-origin--light--400.webp",
-          "sha256": "b37f10ad1a9ae4c7558f40cc3301e4056336046ef01639cfd072a58483b50f21",
-          "byteSize": 8578
+          "sha256": "0565dd805be4e462fa5b8dea06d7cb2f9216c62ff5d83021ae3cc11817e2343c",
+          "byteSize": 8604
         },
         {
           "format": "avif",
           "width": 400,
           "height": 600,
           "path": "captures/approval-unverified-origin--light--400.avif",
-          "sha256": "eed24fc456ced2405e3edc75b508b366a6d567a213d146832cbe0dd1e48af75e",
-          "byteSize": 5114
+          "sha256": "c3ab3f5387f8d9436c7db367bc533a13b89cc49360542d694f44978f9a517520",
+          "byteSize": 5077
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAwCdASoQABgAPxFysFAsJqSisAgBgCIJQBhQDS4Zt6XiB+KgAAD+/No1ffAk3i40vJOIq8O84QLefC8q+xgAAAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACQAwCdASoQABgAPxFwsFAsJiSisAgBgCIJYgDCgGlwzaA1vE7gAP782jV98CSqIDhJTTFywXwQyOlcHocKhbJAAAA="
     },
     {
       "captureId": "create-password--dark--360",
@@ -559,40 +559,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
-      "masterSha256": "a1175e5e7b0679e169e38bb175791d7b1827694f2230ef21e0da4859b42900ae",
+      "masterSha256": "7c9bec24e8724377a1cff385801a4620859578b2fd423572208dce6e9ddfbdfb",
       "derivatives": [
         {
           "format": "png",
           "width": 360,
           "height": 720,
           "path": "captures/create-password--dark--360.png",
-          "sha256": "a1175e5e7b0679e169e38bb175791d7b1827694f2230ef21e0da4859b42900ae",
-          "byteSize": 104325
+          "sha256": "7c9bec24e8724377a1cff385801a4620859578b2fd423572208dce6e9ddfbdfb",
+          "byteSize": 103738
         },
         {
           "format": "webp",
           "width": 360,
           "height": 720,
           "path": "captures/create-password--dark--360.webp",
-          "sha256": "648cdaef3e8750e27fff2be8ed1949e3e14efadadcd52177f0d78dbcf5838747",
-          "byteSize": 11158
+          "sha256": "0b46a3ffa59d52f10b10bc105c43da67f274b997c49afe2eeb3a71db56abe659",
+          "byteSize": 11156
         },
         {
           "format": "avif",
           "width": 360,
           "height": 720,
           "path": "captures/create-password--dark--360.avif",
-          "sha256": "e297df4acd168fc54c22c5d4790dc7620de77129afe236e20e0ff7ee66961721",
-          "byteSize": 6694
+          "sha256": "42efbad95a5c95f052ab2c6e8529127f60e157230f9c34f57a9da8beb2337375",
+          "byteSize": 6630
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAwCdASoQACAAPxF2sVCsJySisAgBgCIJZQBTAAegC5mhLx9HSwAA/ujiIlmxrJ9jsB+aGBTuLXCy5gGqUL1jNLU2AAAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAABwAwCdASoQACAAPxF0slCsJqSisAgBgCIJZQBTAAof5c+AyAAA/u6BuVhMEKo9PIOEK598xJV5op0MUoXrGaWpsAA="
     },
     {
       "captureId": "create-password--dark--400",
@@ -622,40 +622,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "73ee8271565fd6e5cc04c7b7c80c5586aae01163b945620da55709b22ead3629",
+      "masterSha256": "62c2e0e41acfca76e685a03a08e211acd1846d81c98de3e608dbebac40c48995",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/create-password--dark--400.png",
-          "sha256": "73ee8271565fd6e5cc04c7b7c80c5586aae01163b945620da55709b22ead3629",
-          "byteSize": 113180
+          "sha256": "62c2e0e41acfca76e685a03a08e211acd1846d81c98de3e608dbebac40c48995",
+          "byteSize": 112821
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/create-password--dark--400.webp",
-          "sha256": "1fb6aae97c989814290aea05fd088782f86ce7fd28d28200d703ee3bfcc8126d",
-          "byteSize": 11258
+          "sha256": "1321b6ba25eae0786257a7a3dd593c00d5c6729db47c365ac2b8f7c5841f9b8a",
+          "byteSize": 11410
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/create-password--dark--400.avif",
-          "sha256": "2c2f197454fe9aff962f2a6eda20391b7ea1c6bd52fe7209848e65c0b5348fcf",
-          "byteSize": 7027
+          "sha256": "e0459104140b9aa3046e45cfbe7918c1de1492dc0b61796c1fd30728db553f7b",
+          "byteSize": 7091
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAwAwCdASoQAB0APxF4tFGsJyUisAgBgCIJZQAAerap2zDgAP7usGLi4ccaILCSm86AKjPL4Jd+wKL7PqMTuUSEzY7wAAAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAABwAwCdASoQAB0APxF2sVAsJ6SisAgBgCIJZQBTAAoeazGN8oAA/u6AxuLhpEPwuDUklBF9PaKKrYGW3RnmSMY2AAA="
     },
     {
       "captureId": "discover--dark--1100",
@@ -684,40 +684,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 1100,
       "intrinsicHeight": 800,
-      "masterSha256": "253f83b922c96cf8614c47b0cc94da281bf6fc1e5e31b378d9aa433fb765ef64",
+      "masterSha256": "663cfa0095bccdeaeb58c309baa5d6d14cf23e4dc680fd02ed05a13d33b023af",
       "derivatives": [
         {
           "format": "png",
           "width": 1100,
           "height": 800,
           "path": "captures/discover--dark--1100.png",
-          "sha256": "253f83b922c96cf8614c47b0cc94da281bf6fc1e5e31b378d9aa433fb765ef64",
-          "byteSize": 251254
+          "sha256": "663cfa0095bccdeaeb58c309baa5d6d14cf23e4dc680fd02ed05a13d33b023af",
+          "byteSize": 309513
         },
         {
           "format": "webp",
           "width": 1100,
           "height": 800,
           "path": "captures/discover--dark--1100.webp",
-          "sha256": "560affab3840fd754ca41e1445e3a8a7d0600cb329ab34e4839925e2de1adf84",
-          "byteSize": 47670
+          "sha256": "c2953ed004201d6b6ad4cc9ba7ded74b66f9de6c9e218841633ac56345d68e11",
+          "byteSize": 42660
         },
         {
           "format": "avif",
           "width": 1100,
           "height": 800,
           "path": "captures/discover--dark--1100.avif",
-          "sha256": "8cc0ea3a95bf1cbd0673c90c24d2a5ed3993d3b95abbd6bdd545edbe63db4d74",
-          "byteSize": 23641
+          "sha256": "ac748d24ecfe85fa3103396c1dbcead85649f083a06d2d2191055f822fc1f42b",
+          "byteSize": 22301
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAQCdASoQAAwABABoJZQAAudc/Y/EAP7xIKNRfI5UFUVS/wJOKcql9CbAAA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAAAQAgCdASoQAAwABABoJZACdH8AGA8C8NgAAP7xGPyS1Xj5GCxkkpHj8SBRp9GQaiHoVPkZV8j8AA=="
     },
     {
       "captureId": "discover--dark--360",
@@ -746,40 +746,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
-      "masterSha256": "72e125db3e0cb7d0e72f3d2d472a9ddb706b8dc6378b1b8e28a58ef30624a562",
+      "masterSha256": "971c2da6d8803f8a48f8dc78c78544cd6a2003408ef33b4e51d59c4ee6b81c73",
       "derivatives": [
         {
           "format": "png",
           "width": 360,
           "height": 720,
           "path": "captures/discover--dark--360.png",
-          "sha256": "72e125db3e0cb7d0e72f3d2d472a9ddb706b8dc6378b1b8e28a58ef30624a562",
-          "byteSize": 102621
+          "sha256": "971c2da6d8803f8a48f8dc78c78544cd6a2003408ef33b4e51d59c4ee6b81c73",
+          "byteSize": 137110
         },
         {
           "format": "webp",
           "width": 360,
           "height": 720,
           "path": "captures/discover--dark--360.webp",
-          "sha256": "150a560824b39af861a214da7632bcf3cb23841516162ae2ba1a050a221c1a43",
-          "byteSize": 25234
+          "sha256": "61a69b8f6b1c2b7304f06cb4272b32d179da562f8e22399bfc3d5188b99d080b",
+          "byteSize": 25826
         },
         {
           "format": "avif",
           "width": 360,
           "height": 720,
           "path": "captures/discover--dark--360.avif",
-          "sha256": "58e9736ff58d247ee620c6c54684f021717aefc437f9bf0f19520be9beaab245",
-          "byteSize": 13796
+          "sha256": "fc697d583e299935fd8689d8f857cce38260a8a6bc3c9051c72339988ba7a44c",
+          "byteSize": 14373
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABQAwCdASoQACAAPxFwsFAsJiSisAgBgCIJbAABFaXFjIVRSAD++mkDb/gx0RjwYybWsn3XW/0mjYKe6oLfQwcXgpyoAHZ4/N4y2J85bqZ//H5QO7PW6y5u78dwL/gHita7GCYAAAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwAwCdASoQACAAPxFwsFAsJiSisAgBgCIJbAC7AGMZkHz7VAhDLA4AAP76aQNv+fqQN2jdTwTFBUjXRvEU7JFkt+4ZIJNH6F8wNc5TvX5DK8Df8ZsN//AbApYl0vDskBu67MtefH1C4gipd0hXQvePQAA="
     },
     {
       "captureId": "discover--dark--400",
@@ -808,40 +808,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "23791b21d86b2e95894aacaaffd887a5e8d7e4fe93bdc6c81737c62b719dfa64",
+      "masterSha256": "c9cef50463d73f4d99106c637e1d74634bb09642a904c0fcf6d49f441983cd33",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/discover--dark--400.png",
-          "sha256": "23791b21d86b2e95894aacaaffd887a5e8d7e4fe93bdc6c81737c62b719dfa64",
-          "byteSize": 106268
+          "sha256": "c9cef50463d73f4d99106c637e1d74634bb09642a904c0fcf6d49f441983cd33",
+          "byteSize": 147105
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/discover--dark--400.webp",
-          "sha256": "1e3d83114894a721a281ebfc892f0e099a11c5c2ac6df0954ae054cd6121c0e6",
-          "byteSize": 25868
+          "sha256": "40f2217aebbf6b0323aeb103c37aeca2a4065e24fd6c6e96908540533e7ecb1d",
+          "byteSize": 26630
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/discover--dark--400.avif",
-          "sha256": "8f767fc3c7c15a85f83a53e14d676728b7ded094bb359b3ff0ee6af64705019b",
-          "byteSize": 14078
+          "sha256": "081f150b927c61eb4544767ca1cd97c0d21dde9e0479b2aeb4bf405b0fc42d0c",
+          "byteSize": 14621
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwAwCdASoQAB0APxFysFAsJqSisAgBgCIJQAALfWDX+Y7NvuYeeAD+6LcPiblRbCGzsqe0n/8H8JUOLCe3ZsrJQ5ayu3jTPXM2STJPmBQ5+pPt16R889hqhXi4AA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwAwCdASoQAB0APxFysFAsJqSisAgBgCIJbAC7AGYWcLAT6FLn9aVaAP76aQNv8d9oZTiL6cw+t1sYW6QTYRfK4gGCcwuKpW+kDHGlgY3f5bfuIPghTt9m5friOZxfi8SnwuwPqWbK233UMarmwAAA"
     },
     {
       "captureId": "discover--light--400",
@@ -870,40 +870,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "ba93366ca5ef8341cf19c7bdf9a5d384ad7289647f6eb24c3e41e2362a805a4f",
+      "masterSha256": "ea88f65af0ab39dfe0ee938645e670f6fbfcb948fed40c9a33e6e312b6eb2d05",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/discover--light--400.png",
-          "sha256": "ba93366ca5ef8341cf19c7bdf9a5d384ad7289647f6eb24c3e41e2362a805a4f",
-          "byteSize": 99885
+          "sha256": "ea88f65af0ab39dfe0ee938645e670f6fbfcb948fed40c9a33e6e312b6eb2d05",
+          "byteSize": 144249
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/discover--light--400.webp",
-          "sha256": "ca5a7b0a9f94ad97d8dd4f4fecf1fac75af9d2693e6f070f1e006596468f141e",
-          "byteSize": 25948
+          "sha256": "db21df1b2a9325fb7a9a47c0077332d46140776dbf741c96f522cb7f29a24524",
+          "byteSize": 26836
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/discover--light--400.avif",
-          "sha256": "c15bae0171cdb0a99b12ffb9b22e7177025eb9d403a552c02b29652864983837",
-          "byteSize": 14162
+          "sha256": "a6273e164bf0359c8132d12a127c5643c15905af24bce45efa065e2bad0c66dd",
+          "byteSize": 14919
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADQAwCdASoQAB0APxFysFAsJqSisAgBgCIJYgAAW+sOgOOTxq4MT4AA/uqADxIV/rjiekkYGkfeUmfrRvjAP58JOcYlVPkhUBcsg2B5RmpLH1IzdovKi+CIoYbeOsTscAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwAwCdASoQAB0APxF2sVCsJySisAgBgCIJbAABJP/ckWsceFrxGiZgAP77rK5WLyOO/QiQtSdiAtGIjxm2BPesrRE2//mVLu2+Fb3ev/xlnokSl8wJZ4pQQWJ49PSgRWXpJMafe0pEb4AA"
     },
     {
       "captureId": "history--dark--360",
@@ -933,40 +933,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
-      "masterSha256": "1773e380e0511635d75a84467ca4acd6b271d9c71c5b5a643f910df985dcc23d",
+      "masterSha256": "fca9bfe75aae9d56779cf1589d5ccee3a9fece7a28f9828e7eebafc4337ea661",
       "derivatives": [
         {
           "format": "png",
           "width": 360,
           "height": 720,
           "path": "captures/history--dark--360.png",
-          "sha256": "1773e380e0511635d75a84467ca4acd6b271d9c71c5b5a643f910df985dcc23d",
-          "byteSize": 31548
+          "sha256": "fca9bfe75aae9d56779cf1589d5ccee3a9fece7a28f9828e7eebafc4337ea661",
+          "byteSize": 28408
         },
         {
           "format": "webp",
           "width": 360,
           "height": 720,
           "path": "captures/history--dark--360.webp",
-          "sha256": "682bfeb9a74718ffdfe6c98b3e41d9eb6792e87c6ce5f41e67ca8e861f87ac44",
-          "byteSize": 6074
+          "sha256": "1bb1dcae5be4b373809313be7449241e4c0a5e8eb5751b9a11e7c2cbf3e1050e",
+          "byteSize": 5850
         },
         {
           "format": "avif",
           "width": 360,
           "height": 720,
           "path": "captures/history--dark--360.avif",
-          "sha256": "ac84b246e746bcb2f86d90fdcf93e81e3702734b7c501cbcee3bdf67c1850e6f",
-          "byteSize": 3568
+          "sha256": "9c255457631e442d517e674d07126b23d47719bb29d9d5135b8882d5a07378c3",
+          "byteSize": 3443
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQBACdASoQACAAPxFysFAsJqSisAgBgCIJYwAu/8F//2FFrqbkqELMAAD++3NmsFGQ088Wmkb00sh8/99GWordg2/lCPt5RviAAA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACQAwCdASoQACAAPxFwsFAsJiSisAgBgCIJYwAu/8GUQU+glHgAAP747dH6E4qCh3aPopr6x72koV2dw++jLUVuwbfyhH8BdgvAAA=="
     },
     {
       "captureId": "history--dark--400",
@@ -996,40 +996,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "d74492c50fd0746d7f8d2423ddbcae9aea5a15a13226a9023e88b48fadb0b9e5",
+      "masterSha256": "3f5509588f1b98db97330e752ab320ef9311c0ecf54fdc91da58d76412cba61c",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/history--dark--400.png",
-          "sha256": "d74492c50fd0746d7f8d2423ddbcae9aea5a15a13226a9023e88b48fadb0b9e5",
-          "byteSize": 32503
+          "sha256": "3f5509588f1b98db97330e752ab320ef9311c0ecf54fdc91da58d76412cba61c",
+          "byteSize": 28736
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/history--dark--400.webp",
-          "sha256": "33360d44e9dc92a0f6b7d031a6b85917ed88b40555aeaa049599a01364d97a7c",
-          "byteSize": 6132
+          "sha256": "015e39e908e54b067def12f717d9361bf38c974b9242d86ceb0c9fa16d29b042",
+          "byteSize": 5986
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/history--dark--400.avif",
-          "sha256": "8e8682b6afc845de57aee43db9d38f80c8eaa3d694f2a703078e380f93c945e2",
-          "byteSize": 3511
+          "sha256": "57cf1bf4fe33ca6d1bb12968f8d3278df75832a8c26ed7c275d474410cc01260",
+          "byteSize": 3534
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQBACdASoQAB0APxF0sVCsJqSisAgBgCIJYwBTBA/4LwQC0xtkAm9T+AD++3HBWG3qcVAegOdRfTsKS0VPfWjjmUf0hKbFpKpHAAAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAwCdASoQAB0APxFyslCsJqSisAgBgCIJYwBTBA/4LwQCrauPDuaAAP77ccFYWNEmgklgpXD6+ttdkmoBrRGA00ymxbNNI4AAAA=="
     },
     {
       "captureId": "history--light--400",
@@ -1059,104 +1059,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "75f7622e2a026666c4172ee3dfffb388dbe55e0efebdb7f27ec1e062865724b3",
+      "masterSha256": "ec76217f234ba90c66cfbdbf76a0dad9912e516c9fdbf7d82e56b19222faf2e5",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/history--light--400.png",
-          "sha256": "75f7622e2a026666c4172ee3dfffb388dbe55e0efebdb7f27ec1e062865724b3",
-          "byteSize": 29088
+          "sha256": "ec76217f234ba90c66cfbdbf76a0dad9912e516c9fdbf7d82e56b19222faf2e5",
+          "byteSize": 29117
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/history--light--400.webp",
-          "sha256": "ec55a8f4217c7e18cd86569a6c0d690c35166322e50c2cd7b3f8a0c0dd54b8f1",
-          "byteSize": 5926
+          "sha256": "5defad7abcd1f7a1368ba1d4e9def1b39a16fb8269cbb766063cf24f1a89838b",
+          "byteSize": 5836
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/history--light--400.avif",
-          "sha256": "9f1967a9770ea3ec2de30bec345ffe0004743b73a54eae5c6d80dbc6fdf6faa9",
-          "byteSize": 3727
+          "sha256": "db8b7ca7fc61766ac3a3047ec8796e0a1793ce6abbc456526661d5248fc3ef16",
+          "byteSize": 3751
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAwCdASoQAB0APxF2sVCsJySisAgBgCIJYwDCkf/gvA6PsvLFwxQAAP78fKtv4bSVfln4O4rqgqPDINZWZgbBXYpQypHAAAA="
-    },
-    {
-      "captureId": "home--dark--1100",
-      "visualCaseId": "home--dark--1100",
-      "kind": "route",
-      "workflow": "home",
-      "state": "empty",
-      "riskLevel": "info",
-      "theme": "dark",
-      "viewport": {
-        "width": 1100,
-        "height": 800
-      },
-      "locale": "en-US",
-      "fixtureId": "offline",
-      "publicTitle": "Home, balance unavailable",
-      "caption": "Home when no balance has been read: the amount stays a dash, never a believable zero.",
-      "description": "The home screen of Universe Wallet captured offline. A header shows the account avatar and name with a shortened address, a network selector, notifications and the side panel toggle. The balance card shows a dash and the words Balance unavailable instead of an amount. Receive, Send (marked with a lock because this release cannot send), History and Explore follow as round actions. A Finish setting up card lists Back up your wallet and Pin Universe with a progress count. The Assets list starts with Bitcoin. A bottom bar switches between Home, Discover and Settings.",
-      "consumers": [
-        "atlas",
-        "pages:start/what-this-is",
-        "journeys:identify-version",
-        "command:home"
-      ],
-      "requiresUnauthorized": [],
-      "privacyReview": {
-        "reviewedAt": "2026-12-20",
-        "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
-        "result": "approved"
-      },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
-      "intrinsicWidth": 1100,
-      "intrinsicHeight": 800,
-      "masterSha256": "5638b344d70e990e0068e81a80b0cdb02387ff3334d1998d94ddb2037cd1fd9a",
-      "derivatives": [
-        {
-          "format": "png",
-          "width": 1100,
-          "height": 800,
-          "path": "captures/home--dark--1100.png",
-          "sha256": "5638b344d70e990e0068e81a80b0cdb02387ff3334d1998d94ddb2037cd1fd9a",
-          "byteSize": 199738
-        },
-        {
-          "format": "webp",
-          "width": 1100,
-          "height": 800,
-          "path": "captures/home--dark--1100.webp",
-          "sha256": "6cfb2072a268390560e8efcce2fd53e22325749af17f2bd6f324ea5dc9d75708",
-          "byteSize": 21740
-        },
-        {
-          "format": "avif",
-          "width": 1100,
-          "height": 800,
-          "path": "captures/home--dark--1100.avif",
-          "sha256": "7edb7251716901a25e971a21c7c923464d654102d10722fc393d5949953e7d6f",
-          "byteSize": 12816
-        }
-      ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoQAAwABABoJbAAAuda7qYbYgD+8qDX/zVYeBHKDI/wGIG24A/9k7UGpX1HAAAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAABwAwCdASoQAB0APxFysVAsJqSisAgBgCIJYwDCkf/gyZXXloAA/vkVNmqJZC9Ezk+rGC9Hxm1Cb623KqVROlLNMR1QdP/Y6fgAAA=="
     },
     {
       "captureId": "home--dark--360",
@@ -1174,7 +1110,7 @@
       "fixtureId": "offline",
       "publicTitle": "Home, balance unavailable",
       "caption": "Home when no balance has been read: the amount stays a dash, never a believable zero.",
-      "description": "The home screen of Universe Wallet captured offline. A header shows the account avatar and name with a shortened address, a network selector, notifications and the side panel toggle. The balance card shows a dash and the words Balance unavailable instead of an amount. Receive, Send (marked with a lock because this release cannot send), History and Explore follow as round actions. A Finish setting up card lists Back up your wallet and Pin Universe with a progress count. The Assets list starts with Bitcoin. A bottom bar switches between Home, Discover and Settings.",
+      "description": "The home screen of Universe Wallet captured offline. A header shows the account avatar and name with a shortened address, a network selector, notifications and the side panel toggle. The balance card shows a dash and the words Balance unavailable instead of an amount. Receive, Send (marked with a lock because this release cannot send), History and Explore follow as round actions. A compact Finish setting up pill shows a progress ring and the next step, Back up your wallet, and expands to list every step. Communities follows with a featured collection card that rotates through popular collections, starting with NodeMonkes. A bottom bar switches between Home, Discover and Settings.",
       "consumers": [
         "atlas",
         "pages:start/what-this-is",
@@ -1187,40 +1123,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
-      "masterSha256": "090698f9d4bf4da2362c6d41413897a6ea9499ea744903c9300c070be05fc27a",
+      "masterSha256": "64ceeff042187e58e8b51bf54d8cea89c291e461cfdbe0b410db1e5056256347",
       "derivatives": [
         {
           "format": "png",
           "width": 360,
           "height": 720,
           "path": "captures/home--dark--360.png",
-          "sha256": "090698f9d4bf4da2362c6d41413897a6ea9499ea744903c9300c070be05fc27a",
-          "byteSize": 99149
+          "sha256": "64ceeff042187e58e8b51bf54d8cea89c291e461cfdbe0b410db1e5056256347",
+          "byteSize": 125891
         },
         {
           "format": "webp",
           "width": 360,
           "height": 720,
           "path": "captures/home--dark--360.webp",
-          "sha256": "85e75ed1cb378623a457d3cf2cce1cdb5d1c495bcec181589ce2eb64cf8a4f22",
-          "byteSize": 15610
+          "sha256": "b43d74abcf7d8921e08ae38ecd7fe986a69eb1f259927712f2f2a723f7648365",
+          "byteSize": 16088
         },
         {
           "format": "avif",
           "width": 360,
           "height": 720,
           "path": "captures/home--dark--360.avif",
-          "sha256": "17c646a5a58d8b409c3376c5bfeaa038bc40769a55083f1532e78b4d30ccd65a",
-          "byteSize": 9957
+          "sha256": "8021dd389be27626247eca6c573252e633295002886d68950a23625edfcbdda3",
+          "byteSize": 9951
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAwCdASoQACAAPxF0sFCsJqSisAgBgCIJZWM+ADr+ZDAA/u6AhJSeVBthSIgmgAbos38ybtz8Gt6UsOzXqEt8F7HCEAAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAwCdASoQACAAPxFysFAsJqSisAgBgCIJZgC7ICXJW0+NmPqw5ogA/vlPZCvRxL3S9YgOy8uOZA3BfQXlY/R19Fxr2yqwY6Oj5mB79f2eLZFD2oZRvVd1tGeZRCB9fiFwAA=="
     },
     {
       "captureId": "home--dark--400",
@@ -1238,7 +1174,7 @@
       "fixtureId": "offline",
       "publicTitle": "Home, balance unavailable",
       "caption": "Home when no balance has been read: the amount stays a dash, never a believable zero.",
-      "description": "The home screen of Universe Wallet captured offline. A header shows the account avatar and name with a shortened address, a network selector, notifications and the side panel toggle. The balance card shows a dash and the words Balance unavailable instead of an amount. Receive, Send (marked with a lock because this release cannot send), History and Explore follow as round actions. A Finish setting up card lists Back up your wallet and Pin Universe with a progress count. The Assets list starts with Bitcoin. A bottom bar switches between Home, Discover and Settings.",
+      "description": "The home screen of Universe Wallet captured offline. A header shows the account avatar and name with a shortened address, a network selector, notifications and the side panel toggle. The balance card shows a dash and the words Balance unavailable instead of an amount. Receive, Send (marked with a lock because this release cannot send), History and Explore follow as round actions. A compact Finish setting up pill shows a progress ring and the next step, Back up your wallet, and expands to list every step. Communities follows with a featured collection card that rotates through popular collections, starting with NodeMonkes. A bottom bar switches between Home, Discover and Settings.",
       "consumers": [
         "atlas",
         "pages:start/what-this-is",
@@ -1251,40 +1187,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "435634698b4be0a229f62003be4c8e70875a8c9eb8d0a84d20ec5d6ae30abe77",
+      "masterSha256": "39042bf6866f62cbd375019a8da85a9e0646ab745401b8de67fee09cfbd5b50c",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/home--dark--400.png",
-          "sha256": "435634698b4be0a229f62003be4c8e70875a8c9eb8d0a84d20ec5d6ae30abe77",
-          "byteSize": 103159
+          "sha256": "39042bf6866f62cbd375019a8da85a9e0646ab745401b8de67fee09cfbd5b50c",
+          "byteSize": 132681
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/home--dark--400.webp",
-          "sha256": "4296e7c69346431a1d3d9e77502a3aaa33323ae3a400351578c78c60586e247a",
-          "byteSize": 15534
+          "sha256": "65a467e44e43358d88fe08789af69c6cb750690b22cfdef5e942f7eb8abfaf85",
+          "byteSize": 15986
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/home--dark--400.avif",
-          "sha256": "c61b25c2b5bdae2dcc8a9b49c3062ac1953b2aed4c9d0c419eb025274dcb8281",
-          "byteSize": 10089
+          "sha256": "bb63a65d8ee69e368045e4d2c2f8bb803726700ca67f26dde5e1c75787efed67",
+          "byteSize": 9952
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAgCdASoQAB0APxFysFAsJqSisAgBgCIJZ2BfADdYAAD+7rDDozkqbxoW6bsNgxWRJNtqZml3DaxnTEKsPe4diAAAAA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQBACdASoQAB0APxFysFCsJqSisAgBgCIJZAC7IHAJi+S1eC1gFi/JgAD++U9wSZ4luxn2ofHd2BNX6WwaqSCfa3rYCknNGUcNwwARMfCEzDXnqRZloNYCarcIW84OAAA="
     },
     {
       "captureId": "home--dark--430",
@@ -1302,7 +1238,7 @@
       "fixtureId": "offline",
       "publicTitle": "Home, balance unavailable",
       "caption": "Home when no balance has been read: the amount stays a dash, never a believable zero.",
-      "description": "The home screen of Universe Wallet captured offline. A header shows the account avatar and name with a shortened address, a network selector, notifications and the side panel toggle. The balance card shows a dash and the words Balance unavailable instead of an amount. Receive, Send (marked with a lock because this release cannot send), History and Explore follow as round actions. A Finish setting up card lists Back up your wallet and Pin Universe with a progress count. The Assets list starts with Bitcoin. A bottom bar switches between Home, Discover and Settings.",
+      "description": "The home screen of Universe Wallet captured offline. A header shows the account avatar and name with a shortened address, a network selector, notifications and the side panel toggle. The balance card shows a dash and the words Balance unavailable instead of an amount. Receive, Send (marked with a lock because this release cannot send), History and Explore follow as round actions. A compact Finish setting up pill shows a progress ring and the next step, Back up your wallet, and expands to list every step. Communities follows with a featured collection card that rotates through popular collections, starting with NodeMonkes. A bottom bar switches between Home, Discover and Settings.",
       "consumers": [
         "atlas",
         "pages:start/what-this-is",
@@ -1315,40 +1251,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 430,
       "intrinsicHeight": 720,
-      "masterSha256": "06a9c78f973cb4aa993a2938f30e88d84054e4e65c3a56f710e558116077bb90",
+      "masterSha256": "cb7c65558736b63fb992a811943bab6cc6aa1a49b37e23229eae4de4e0a1778d",
       "derivatives": [
         {
           "format": "png",
           "width": 430,
           "height": 720,
           "path": "captures/home--dark--430.png",
-          "sha256": "06a9c78f973cb4aa993a2938f30e88d84054e4e65c3a56f710e558116077bb90",
-          "byteSize": 106661
+          "sha256": "cb7c65558736b63fb992a811943bab6cc6aa1a49b37e23229eae4de4e0a1778d",
+          "byteSize": 139377
         },
         {
           "format": "webp",
           "width": 430,
           "height": 720,
           "path": "captures/home--dark--430.webp",
-          "sha256": "43fe0336f4186dfad3327e08b4522e326bc21126dc3c4d3e080c7d6f75f2ecb3",
-          "byteSize": 15652
+          "sha256": "ec20d8e07d47e3bf0ff5e1c017650fd04948802a6afd2842b4b4dce3a67b65ba",
+          "byteSize": 16248
         },
         {
           "format": "avif",
           "width": 430,
           "height": 720,
           "path": "captures/home--dark--430.avif",
-          "sha256": "bc42897683adbb30275cf08d5cdd43696b4d9b471cbe0bac6b579305ee0bb867",
-          "byteSize": 10141
+          "sha256": "862cab141654b0ef405d655f18ed43de1b74d2974882afb767bb1162be591e34",
+          "byteSize": 10247
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAABQAwCdASoQABsAPxFysFCsJqSisAgBgCIJZwAAetbB/gppPAD+7rDZWHeZY31Q4sx07PHPxoXF/7M4AAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASoQABsAPxFysFAsJqSisAgBgCIJZAC7AGt7jn3K8AtYYftwAAD++foXFYbKK3p2atC0km7nYahbJPLzfTNl/bf6FHJlmxppm8CsW0H4WgmSJ2dxPwAAAA=="
     },
     {
       "captureId": "home--dark--536",
@@ -1366,7 +1302,7 @@
       "fixtureId": "offline",
       "publicTitle": "Home, balance unavailable",
       "caption": "Home when no balance has been read: the amount stays a dash, never a believable zero.",
-      "description": "The home screen of Universe Wallet captured offline. A header shows the account avatar and name with a shortened address, a network selector, notifications and the side panel toggle. The balance card shows a dash and the words Balance unavailable instead of an amount. Receive, Send (marked with a lock because this release cannot send), History and Explore follow as round actions. A Finish setting up card lists Back up your wallet and Pin Universe with a progress count. The Assets list starts with Bitcoin. A bottom bar switches between Home, Discover and Settings.",
+      "description": "The home screen of Universe Wallet captured offline. A header shows the account avatar and name with a shortened address, a network selector, notifications and the side panel toggle. The balance card shows a dash and the words Balance unavailable instead of an amount. Receive, Send (marked with a lock because this release cannot send), History and Explore follow as round actions. A compact Finish setting up pill shows a progress ring and the next step, Back up your wallet, and expands to list every step. Communities follows with a featured collection card that rotates through popular collections, starting with NodeMonkes. A bottom bar switches between Home, Discover and Settings.",
       "consumers": [
         "atlas",
         "pages:start/what-this-is",
@@ -1379,40 +1315,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 536,
       "intrinsicHeight": 720,
-      "masterSha256": "ef19b10f01aa7033fbec3a54c4a0d619b33c4c0bf4ce4405277fd3ecb2e489b1",
+      "masterSha256": "86edafdecb00b6cd496ef3179f4c1809b1fbbb76246549e21218935ae0b40824",
       "derivatives": [
         {
           "format": "png",
           "width": 536,
           "height": 720,
           "path": "captures/home--dark--536.png",
-          "sha256": "ef19b10f01aa7033fbec3a54c4a0d619b33c4c0bf4ce4405277fd3ecb2e489b1",
-          "byteSize": 117194
+          "sha256": "86edafdecb00b6cd496ef3179f4c1809b1fbbb76246549e21218935ae0b40824",
+          "byteSize": 157432
         },
         {
           "format": "webp",
           "width": 536,
           "height": 720,
           "path": "captures/home--dark--536.webp",
-          "sha256": "70e7ee7b54be9561cddaa1e8fef63836cad965992fd6c0cdc23d351dca186721",
-          "byteSize": 16110
+          "sha256": "a3af7bb94b19fb823e673acc9cc8db72917cb18d2ac4b9d4a3e209eea5470df2",
+          "byteSize": 17000
         },
         {
           "format": "avif",
           "width": 536,
           "height": 720,
           "path": "captures/home--dark--536.avif",
-          "sha256": "790d637f6dc4462b26078a28e21c610b340e4ae960c3a3e5eaf21e5d4b5dae80",
-          "byteSize": 10469
+          "sha256": "1a632c2cd6dcb68e87676a1471ad7e9da234b34cf343ff65f3f65b3c0d02d1f9",
+          "byteSize": 10630
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAgCdASoQABUAPxFysFAsJqSisAgBgCIJaQAAeyAA/u7dzJmXKhr7jEPliSwja4ZTBgKEzhcAAAAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACQAwCdASoQABUAPxFwsFAsJiSisAgBgCIJZgABH6+g68kLtLs4AP76jhWUhn5SAfoPkeziAo99xlRYSI4IV9T76nQX46cTP6QNxw1wjdcml8BQ4bHewZj8qgAAAA=="
     },
     {
       "captureId": "home--light--400",
@@ -1430,7 +1366,7 @@
       "fixtureId": "offline",
       "publicTitle": "Home, balance unavailable",
       "caption": "Home when no balance has been read: the amount stays a dash, never a believable zero.",
-      "description": "The home screen of Universe Wallet captured offline. A header shows the account avatar and name with a shortened address, a network selector, notifications and the side panel toggle. The balance card shows a dash and the words Balance unavailable instead of an amount. Receive, Send (marked with a lock because this release cannot send), History and Explore follow as round actions. A Finish setting up card lists Back up your wallet and Pin Universe with a progress count. The Assets list starts with Bitcoin. A bottom bar switches between Home, Discover and Settings.",
+      "description": "The home screen of Universe Wallet captured offline. A header shows the account avatar and name with a shortened address, a network selector, notifications and the side panel toggle. The balance card shows a dash and the words Balance unavailable instead of an amount. Receive, Send (marked with a lock because this release cannot send), History and Explore follow as round actions. A compact Finish setting up pill shows a progress ring and the next step, Back up your wallet, and expands to list every step. Communities follows with a featured collection card that rotates through popular collections, starting with NodeMonkes. A bottom bar switches between Home, Discover and Settings.",
       "consumers": [
         "atlas",
         "pages:start/what-this-is",
@@ -1443,40 +1379,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "92dbda3d18dca95b65553a01a37a59b7a3a7d5e4c632e66d122413639c3033de",
+      "masterSha256": "516f1dc2b01f70ef704255f317a36349f4c3d102fd71a7112f9f377e96f383d6",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/home--light--400.png",
-          "sha256": "92dbda3d18dca95b65553a01a37a59b7a3a7d5e4c632e66d122413639c3033de",
-          "byteSize": 92446
+          "sha256": "516f1dc2b01f70ef704255f317a36349f4c3d102fd71a7112f9f377e96f383d6",
+          "byteSize": 124958
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/home--light--400.webp",
-          "sha256": "86136b6f921ceed07034f09abe1685d458fb4f024bdc095f01f7dfce446064c5",
-          "byteSize": 15510
+          "sha256": "88ab952f767cdedee1ccc7fc7fca71b2615d1383f387baae5a4e4d0ca5027504",
+          "byteSize": 15862
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/home--light--400.avif",
-          "sha256": "970f74af62a2c36ee8eff4bb7300463d3c78a0b0c5b1cfca8fef141b688a9714",
-          "byteSize": 10005
+          "sha256": "5f565e25b7a8936a1b5ba102c6f45db96cd17342590ba3c3459cf5c0a9ba0acf",
+          "byteSize": 9824
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAABwAwCdASoQAB0APxFysFAsJqSisAgBgCIJZwDKADJzWYQDFgAA/u9vYvH8i9HHs6dM08DwvHaLfFHTEPYjOERAAAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAwCdASoQAB0APxFysFAsJqSisAgBgCIJZACsMoMzGQF186/DgwAA/vh4v8jZrNV4XNdcyYgtlF9MUt6VCcHjewhY4kI7sHO5aXVdPjbiC2io8+SGUHCCJXQAAA=="
     },
     {
       "captureId": "home--oled--400",
@@ -1494,7 +1430,7 @@
       "fixtureId": "offline",
       "publicTitle": "Home, balance unavailable",
       "caption": "Home when no balance has been read: the amount stays a dash, never a believable zero.",
-      "description": "The home screen of Universe Wallet captured offline. A header shows the account avatar and name with a shortened address, a network selector, notifications and the side panel toggle. The balance card shows a dash and the words Balance unavailable instead of an amount. Receive, Send (marked with a lock because this release cannot send), History and Explore follow as round actions. A Finish setting up card lists Back up your wallet and Pin Universe with a progress count. The Assets list starts with Bitcoin. A bottom bar switches between Home, Discover and Settings.",
+      "description": "The home screen of Universe Wallet captured offline. A header shows the account avatar and name with a shortened address, a network selector, notifications and the side panel toggle. The balance card shows a dash and the words Balance unavailable instead of an amount. Receive, Send (marked with a lock because this release cannot send), History and Explore follow as round actions. A compact Finish setting up pill shows a progress ring and the next step, Back up your wallet, and expands to list every step. Communities follows with a featured collection card that rotates through popular collections, starting with NodeMonkes. A bottom bar switches between Home, Discover and Settings.",
       "consumers": [
         "atlas",
         "pages:start/what-this-is",
@@ -1507,40 +1443,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "c799f191b19883810db0a25af9f8517aa1d03d42d474d980d4e84d3f11149871",
+      "masterSha256": "11d718a90ea11f3eb80e2b0af1060eea3e05e63c2bb09a3f077aa206b3750e06",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/home--oled--400.png",
-          "sha256": "c799f191b19883810db0a25af9f8517aa1d03d42d474d980d4e84d3f11149871",
-          "byteSize": 85973
+          "sha256": "11d718a90ea11f3eb80e2b0af1060eea3e05e63c2bb09a3f077aa206b3750e06",
+          "byteSize": 119238
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/home--oled--400.webp",
-          "sha256": "da1659e608b006fdbaff86f02a42261f3ec5a9ba0aaba9cbaa8ac1c138287aa5",
-          "byteSize": 15856
+          "sha256": "5ed49315f36a2a6b97bb7835b60a086a17d35359699707da157697ea347cd8f9",
+          "byteSize": 16120
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/home--oled--400.avif",
-          "sha256": "1690850132b6a82e589fc4c508d674ae556b04ce3a439507f9b5fdeb1059183e",
-          "byteSize": 9949
+          "sha256": "655bc4c37fbf0e2f406b900b161d0b281f153701da4fc372d865f7ad221c7c6a",
+          "byteSize": 9930
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACQAwCdASoQAB0APxFysFAsJqSisAgBgCIJZwAAUrfo2RJnJQIAAP7p6rkfEkQSFeWedqx0AXhgnOc/VTiec/KeHrAuLh0AAAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABwBACdASoQAB0APxFwsFAsJiSisAgBgCIJZAC7IDZJi/0LYovZ9CQqkRkIAAD++yBBVOARqOcYc7YUiSxr7lFKZIQ19iOwZdGk6F+ANEQ0QdKIjY651wF+ErcYVLmlw7CiAAAA"
     },
     {
       "captureId": "home-populated--dark--360",
@@ -1557,8 +1493,8 @@
       "locale": "en-US",
       "fixtureId": "assets-100",
       "publicTitle": "Home with a populated portfolio",
-      "caption": "Home answered from the synthetic portfolio fixture: real balance anatomy, ownership line, and protected-output summary with real numbers.",
-      "description": "The home screen populated from the performance lab synthetic fixture. A balance block shows a total, an available portion, and a held-back portion with an ownership line. The protected-output summary lists held outputs. The network header and account switcher sit above.",
+      "caption": "Home answered from the synthetic portfolio fixture: balance, available and protected amounts, then your collectibles as real inscription art.",
+      "description": "The home screen populated from the performance lab synthetic fixture. A balance block shows a total, the available portion and the protected portion. Receive, Send (locked in this build), History and Explore follow, then a compact setup progress pill. Your collectibles shows inscription artwork tiles with their numbers and a See all link, and Communities begins below with a featured collection card. The network header and account switcher sit above.",
       "consumers": [
         "atlas",
         "pages:start/what-this-is",
@@ -1574,40 +1510,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
-      "masterSha256": "81c72ed7b6b8ca9c70bdf47eda51af88ff7223e0df96f228cc906c04ae81bbc5",
+      "masterSha256": "8868b99e7f57048bd9594c635924f2a0501a1d8c94daaae6bae8c9f2d5c18896",
       "derivatives": [
         {
           "format": "png",
           "width": 360,
           "height": 720,
           "path": "captures/home-populated--dark--360.png",
-          "sha256": "81c72ed7b6b8ca9c70bdf47eda51af88ff7223e0df96f228cc906c04ae81bbc5",
-          "byteSize": 116858
+          "sha256": "8868b99e7f57048bd9594c635924f2a0501a1d8c94daaae6bae8c9f2d5c18896",
+          "byteSize": 155324
         },
         {
           "format": "webp",
           "width": 360,
           "height": 720,
           "path": "captures/home-populated--dark--360.webp",
-          "sha256": "6c328806973aab84baec707261c95ca3bbb762aea6e3daaa7b45dd15a94117f2",
-          "byteSize": 18516
+          "sha256": "2b09b5667deeac454f14ce0d36654a75b81132e1fc77b9c3a68310b521339c01",
+          "byteSize": 24940
         },
         {
           "format": "avif",
           "width": 360,
           "height": 720,
           "path": "captures/home-populated--dark--360.avif",
-          "sha256": "ed20e0c630cef93c6720a550bdb9146e421932fea1e8eff7c9210fdd882d2beb",
-          "byteSize": 11224
+          "sha256": "e8d5f5f6e33ca872d5a2d84822974c31067d7ad031f6d43955441da728f91466",
+          "byteSize": 14241
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACQAwCdASoQACAAPxF2sVAsJ6SisAgBgCIJYwDKAGYQDte+Jw7AAP75JY0nysw4EOWBHyNVDCvBC1L0Bfo1PMrQrbImTM5IkEKjkAAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASoQACAAPxFysFAsJqSisAgBgCIJQBdgDSw5MH2pplQz1kVe0AD++U9kK9HEymneFljXPj0PwIUKJYoZ6fY1xdbrnS5ZyKmKXjPKPcqZyZmA5DerogGyAA=="
     },
     {
       "captureId": "home-populated--dark--400",
@@ -1624,8 +1560,8 @@
       "locale": "en-US",
       "fixtureId": "assets-100",
       "publicTitle": "Home with a populated portfolio",
-      "caption": "Home answered from the synthetic portfolio fixture: real balance anatomy, ownership line, and protected-output summary with real numbers.",
-      "description": "The home screen populated from the performance lab synthetic fixture. A balance block shows a total, an available portion, and a held-back portion with an ownership line. The protected-output summary lists held outputs. The network header and account switcher sit above.",
+      "caption": "Home answered from the synthetic portfolio fixture: balance, available and protected amounts, then your collectibles as real inscription art.",
+      "description": "The home screen populated from the performance lab synthetic fixture. A balance block shows a total, the available portion and the protected portion. Receive, Send (locked in this build), History and Explore follow, then a compact setup progress pill. Your collectibles shows inscription artwork tiles with their numbers and a See all link, and Communities begins below with a featured collection card. The network header and account switcher sit above.",
       "consumers": [
         "atlas",
         "pages:start/what-this-is",
@@ -1641,40 +1577,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "281c1d92643078f49249b617cecdf25b2e656e153acc4c9d502ddbc724dbc3c7",
+      "masterSha256": "4f9a8e569a76f5b6ec969cb9f687d6381c280eb3c941d360a665246c3c2067ba",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/home-populated--dark--400.png",
-          "sha256": "281c1d92643078f49249b617cecdf25b2e656e153acc4c9d502ddbc724dbc3c7",
-          "byteSize": 122560
+          "sha256": "4f9a8e569a76f5b6ec969cb9f687d6381c280eb3c941d360a665246c3c2067ba",
+          "byteSize": 166251
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/home-populated--dark--400.webp",
-          "sha256": "614f9d9926e946f5a71be84f0946ed7eb3dfbffe445464a61f3ad6d9e9ce17f1",
-          "byteSize": 18810
+          "sha256": "2a4a059dcb0d259cb5cc0dc9bdad0cc89f77dff8e7e5002daa0847562a189ae1",
+          "byteSize": 26100
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/home-populated--dark--400.avif",
-          "sha256": "37515cc7d212187f6e963b1ea50b1eb0a91a555474ce122d7fe8adab09d3b93c",
-          "byteSize": 11217
+          "sha256": "b06140b86df60af97a25abe5ea11258c2b02fcaaa462a6f006ba34d16d551f0b",
+          "byteSize": 15002
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAABwAwCdASoQAB0APxF0tFEsJqUisAgBgCIJZQAAUqQQEDXUPAAA/uWgkUUXqakIA01/N6Yg8+p37YL35puS0AAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoQAB0APxF0sVCsJqSisAgBgCIJQBjejW3H3VXA1zV7kuAA/vlPcEmerKafo7RmGjs8P1qIcLTh6Hp0qPs9JmWQSlun5oevjITDJEBnLgAAAA=="
     },
     {
       "captureId": "home-populated--light--400",
@@ -1691,8 +1627,8 @@
       "locale": "en-US",
       "fixtureId": "assets-100",
       "publicTitle": "Home with a populated portfolio",
-      "caption": "Home answered from the synthetic portfolio fixture: real balance anatomy, ownership line, and protected-output summary with real numbers.",
-      "description": "The home screen populated from the performance lab synthetic fixture. A balance block shows a total, an available portion, and a held-back portion with an ownership line. The protected-output summary lists held outputs. The network header and account switcher sit above.",
+      "caption": "Home answered from the synthetic portfolio fixture: balance, available and protected amounts, then your collectibles as real inscription art.",
+      "description": "The home screen populated from the performance lab synthetic fixture. A balance block shows a total, the available portion and the protected portion. Receive, Send (locked in this build), History and Explore follow, then a compact setup progress pill. Your collectibles shows inscription artwork tiles with their numbers and a See all link, and Communities begins below with a featured collection card. The network header and account switcher sit above.",
       "consumers": [
         "atlas",
         "pages:start/what-this-is",
@@ -1708,40 +1644,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "a85bfd7b163dcebde10b522a8f22fa7e67ffcbc98f6427268fd7c30ff6b80339",
+      "masterSha256": "c45545011c7fec34a0fd0bee7e472b2b962f19ae1384bc276de930fe15a6188f",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/home-populated--light--400.png",
-          "sha256": "a85bfd7b163dcebde10b522a8f22fa7e67ffcbc98f6427268fd7c30ff6b80339",
-          "byteSize": 113387
+          "sha256": "c45545011c7fec34a0fd0bee7e472b2b962f19ae1384bc276de930fe15a6188f",
+          "byteSize": 160202
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/home-populated--light--400.webp",
-          "sha256": "35ce58d767f3c1c59d6918c080b466de4b311d987472e2b2331c75e98cf97981",
-          "byteSize": 19316
+          "sha256": "6a4e5e6c69d1775d98929dcf756d43faadff747c9517b9596b01b422b3988e41",
+          "byteSize": 26522
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/home-populated--light--400.avif",
-          "sha256": "e6c36997bfedde0d3e91a953b9a2016a74700da7a0b83e94f29b15bbdb6fb7fb",
-          "byteSize": 11411
+          "sha256": "357bc26c4f92c56a40d767df1a51fad9d5e40cc872d51787cab3c583f66f9c5f",
+          "byteSize": 14467
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAwCdASoQAB0APxFyslAsJqSisAgBgCIJZQAAW+o9e18rk8vMAAD+6naLY6PIbOfWem+l4I2qwvolkcicNBRAAAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoQAB0APxFysFAsJqSisAgBgCIJQBbZDW24oIocEiNk/cqgAP77vqrt6AqVQMXi0VL77QUd1mZ16WKy89uz4oid7LJ7+dyfjmShpd+5JuBQQAAA"
     },
     {
       "captureId": "locked-utxos--dark--400",
@@ -1771,40 +1707,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "260bb10d441cd9245c361aaf663337ead34055683a7b8be6f02c39b1511c0eb9",
+      "masterSha256": "9ff5c439319ff742a1e42eca7bb7183bdb511e1079efc053d7a6c2c09234279d",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/locked-utxos--dark--400.png",
-          "sha256": "260bb10d441cd9245c361aaf663337ead34055683a7b8be6f02c39b1511c0eb9",
-          "byteSize": 23214
+          "sha256": "9ff5c439319ff742a1e42eca7bb7183bdb511e1079efc053d7a6c2c09234279d",
+          "byteSize": 19529
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/locked-utxos--dark--400.webp",
-          "sha256": "948a137aa08337f94776ab49d8f499bfb71855c25303a48c1ffbb2d667f37463",
-          "byteSize": 7146
+          "sha256": "2311ee685b00f1102d39111385df1edb8999d809cd84f1ed12004b02f32ee85f",
+          "byteSize": 6954
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/locked-utxos--dark--400.avif",
-          "sha256": "8f026319c1d48c7bd1a9a013c828ddfae641ab26b96a6f87d6b9552226840569",
-          "byteSize": 4100
+          "sha256": "19dccc1232aec028ba2a095578952ee4f6cdfee6961ac6b963826b06c70a3a8f",
+          "byteSize": 3998
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAACwAgCdASoQAB0APxFysFA4pqSisAgDECIJaQAAeyAA/u9XuBKkDgAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAACwAgCdASoQAB0APxFysFA4pqSisAgDECIJaQAAeyAA/u9aoMs/DgAA"
     },
     {
       "captureId": "locked-utxos--light--400",
@@ -1834,40 +1770,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "6f2d5286e89144b6b74e6ed11bb8dd25b73b2c44c1eb57cbc1e572a0ec8dcd0a",
+      "masterSha256": "a59a63ca0e768cc5f52bb5eeb95c70e0117a203074ae409bb173e629944560ff",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/locked-utxos--light--400.png",
-          "sha256": "6f2d5286e89144b6b74e6ed11bb8dd25b73b2c44c1eb57cbc1e572a0ec8dcd0a",
-          "byteSize": 17399
+          "sha256": "a59a63ca0e768cc5f52bb5eeb95c70e0117a203074ae409bb173e629944560ff",
+          "byteSize": 17869
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/locked-utxos--light--400.webp",
-          "sha256": "6382e28d4ed2f94a1ff8353c2bdd25545c9057741b46c4040ab5a38427602a02",
-          "byteSize": 6900
+          "sha256": "61d4afd175bc4797a304b4bc49d5d5c980cd1972a700d61c3b59f3b9c2880531",
+          "byteSize": 6796
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/locked-utxos--light--400.avif",
-          "sha256": "c0a5217462e914290b83b45132cd986b660a7c80c1b9fa08fac6551a2a18845b",
-          "byteSize": 3949
+          "sha256": "862471528ea09a970655c43fdf2d5f5569e480d2c2439614dd767f28408dce39",
+          "byteSize": 3902
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAACwAgCdASoQAB0APxFwsFAsJiSisAgBgCIJaQAAeyAA/u+rjIrA4AAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAACwAgCdASoQAB0APxFwsFAsJiSisAgBgCIJaQAAeyAA/u+12oRFgcAA"
     },
     {
       "captureId": "merchant-studio--dark--360",
@@ -1895,40 +1831,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
-      "masterSha256": "ad424b5381e9a30e31f9f2e77d85f2bc54e5d61914303d51ee99aa047fa233e2",
+      "masterSha256": "dcc1230439159c5ea883c35a22ba0760518fee6970732e51ed44353ba3b494bc",
       "derivatives": [
         {
           "format": "png",
           "width": 360,
           "height": 720,
           "path": "captures/merchant-studio--dark--360.png",
-          "sha256": "ad424b5381e9a30e31f9f2e77d85f2bc54e5d61914303d51ee99aa047fa233e2",
-          "byteSize": 73548
+          "sha256": "dcc1230439159c5ea883c35a22ba0760518fee6970732e51ed44353ba3b494bc",
+          "byteSize": 37631
         },
         {
           "format": "webp",
           "width": 360,
           "height": 720,
           "path": "captures/merchant-studio--dark--360.webp",
-          "sha256": "9fe710527483b82ad2f0ca433fca3e31b6a6bdc52e0337de9cdbf20e752d4a65",
-          "byteSize": 11736
+          "sha256": "d59f35d8c9da3d51e79ba03fa6b2cd503f548785bec016d9ef35bddfffd76ec3",
+          "byteSize": 8260
         },
         {
           "format": "avif",
           "width": 360,
           "height": 720,
           "path": "captures/merchant-studio--dark--360.avif",
-          "sha256": "8404af33e7ef2a65ce1864b0fdb225061bb131cff069369ed507e3173a647aaf",
-          "byteSize": 6909
+          "sha256": "a085cf70134e6df4bbe24aafcca779227d61ed79ec3b61b326fcfc8316fb52c9",
+          "byteSize": 4957
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAwCdASoQACAAPxFysFAsJqSisAgBgCIJQBibBDwHmLtOB3iyAYAA/ujHneFtc4s0/5NnRbE9hfWAqvkHFUy0DZXcc3WgAAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAAAwAwCdASoQACAAPxF0slCsJqSisAgBgCIJaQAAexTRX9gAAP7vCEy2Jm7RTWUYEAA="
     },
     {
       "captureId": "merchant-studio--dark--400",
@@ -1956,40 +1892,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "350526f64c28b65c25da4136535e1bb6b99047f682dc0857f66e633a247f889e",
+      "masterSha256": "7021e9d538f26fef9f51167a31dceb9578cf913614ffd5f16be3ba78410cc19d",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/merchant-studio--dark--400.png",
-          "sha256": "350526f64c28b65c25da4136535e1bb6b99047f682dc0857f66e633a247f889e",
-          "byteSize": 76680
+          "sha256": "7021e9d538f26fef9f51167a31dceb9578cf913614ffd5f16be3ba78410cc19d",
+          "byteSize": 38483
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/merchant-studio--dark--400.webp",
-          "sha256": "6aaf228adc8c370f4f72e2826f49d66e9b8cf528c66398b49ba66872d519cb0a",
-          "byteSize": 11794
+          "sha256": "317f18b0338b41582f033f5af80127e2aaac1a7be219a881822f9a314762b0cf",
+          "byteSize": 8330
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/merchant-studio--dark--400.avif",
-          "sha256": "1c8394208d6ece9afa53fc0e6345ede92cc78738adf6cabbd88ee267321e9d5e",
-          "byteSize": 6983
+          "sha256": "e9a0113e729312c0bf43f984f0163249a38e432e968dffd86d78d5bca8e017c7",
+          "byteSize": 5022
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAwCdASoQAB0APxFwsFAsJiSisAgBgCIJYwAAW+GjKmtksixeQAD+6MfzRquVNLcBZVy+9Rd7d9zr2mx24WAfEBjLFKcBUAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAgCdASoQAB0APxFysVAsJqSjMAgBgCIJaQAAeyAA/u8ITL9HQNpwIAA="
     },
     {
       "captureId": "merchant-studio--light--400",
@@ -2017,40 +1953,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "5c057e28ffc81fba31229c16b8c54fae02d8c2bd823ef36438c8053c166a6a7c",
+      "masterSha256": "7781957a0d1da733518fb3d958f0db7370042ad48606f2763c1c6b1a24cba4cd",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/merchant-studio--light--400.png",
-          "sha256": "5c057e28ffc81fba31229c16b8c54fae02d8c2bd823ef36438c8053c166a6a7c",
-          "byteSize": 44458
+          "sha256": "7781957a0d1da733518fb3d958f0db7370042ad48606f2763c1c6b1a24cba4cd",
+          "byteSize": 21886
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/merchant-studio--light--400.webp",
-          "sha256": "571be7fc5c1920cb0bcdade4537164a892f95360a2033c1313af170e2c837bfa",
-          "byteSize": 11630
+          "sha256": "46680a74085ff082ede64d3097206ac14a628293d1330fbf7ecd318d3108586c",
+          "byteSize": 8238
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/merchant-studio--light--400.avif",
-          "sha256": "ba8c65a098996df3fcebd561a81c8d0288525dcdea09f668e50220ae691783c1",
-          "byteSize": 6732
+          "sha256": "d81ffaabc054be720531428b58dd467310359a2a944a9ec909cf7203c98abb7e",
+          "byteSize": 4837
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAABwAwCdASoQAB0APxFysFAsJqSisAgBgCIJYwC7IMgDAl4MxmAA/u0+9CwNu3QDfYDAnXiYTbbpSsdQ97ZJB1zI5vd4AAAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAACwAgCdASoQAB0APxFysFCsJqSisAgBgCIJaQAAeyAA/u+2M1ymAUAA"
     },
     {
       "captureId": "mobile-companion--dark--360",
@@ -2078,40 +2014,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
-      "masterSha256": "1ca02addaead669610c49b2680f78d8160b91dbe2e9c6a30225328e00743652a",
+      "masterSha256": "8d1c1b50413fbc5b14f8beff5001d15eba30449daeb11b1fa4cc91476ddc006d",
       "derivatives": [
         {
           "format": "png",
           "width": 360,
           "height": 720,
           "path": "captures/mobile-companion--dark--360.png",
-          "sha256": "1ca02addaead669610c49b2680f78d8160b91dbe2e9c6a30225328e00743652a",
-          "byteSize": 28626
+          "sha256": "8d1c1b50413fbc5b14f8beff5001d15eba30449daeb11b1fa4cc91476ddc006d",
+          "byteSize": 39052
         },
         {
           "format": "webp",
           "width": 360,
           "height": 720,
           "path": "captures/mobile-companion--dark--360.webp",
-          "sha256": "b72238053c1d96947ba88f5e04ae2b1922ca47816ae8017970d3417466b75a47",
-          "byteSize": 5006
+          "sha256": "3933c569fcdf0732a607109af187079c59d062749d769034db74661bfd576cbb",
+          "byteSize": 6244
         },
         {
           "format": "avif",
           "width": 360,
           "height": 720,
           "path": "captures/mobile-companion--dark--360.avif",
-          "sha256": "87639d166137aeaf389dc0514081eee7f677f3b4b7a727d8519a07f3d87d81e2",
-          "byteSize": 3017
+          "sha256": "f215c597ca97a07a9fc2c56bd3b6004ec5c73419eb73fb87aef4518310a03109",
+          "byteSize": 3854
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAgCdASoQACAAPxFysFAsJqSisAgBgCIJaQAAeyAA/u8D64fRlkSXRTgQAA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAgCdASoQACAAPxFysVAsJqSisAgBgCIJaQAAerHYAAD+7yvJpmtDURUh4SaU4EAAAA=="
     },
     {
       "captureId": "mobile-companion--dark--400",
@@ -2139,40 +2075,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "1616836740269ebc200a52fa8f681f772e2cea064ce4eff049ecd7b05f7bd461",
+      "masterSha256": "c07de20570a4b1b9c156681419219d58575fc343e3bafb233020fc026abd5def",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/mobile-companion--dark--400.png",
-          "sha256": "1616836740269ebc200a52fa8f681f772e2cea064ce4eff049ecd7b05f7bd461",
-          "byteSize": 29098
+          "sha256": "c07de20570a4b1b9c156681419219d58575fc343e3bafb233020fc026abd5def",
+          "byteSize": 39997
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/mobile-companion--dark--400.webp",
-          "sha256": "36a3c40d1171ed339902ac550e6b6a690dd63eb44dc529f10fa31ab2a465bc90",
-          "byteSize": 5156
+          "sha256": "b9a418261ad1b9ecc7896bb986fd10437b1a52ded60333e5efdfe0350560cdb9",
+          "byteSize": 6216
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/mobile-companion--dark--400.avif",
-          "sha256": "a532704eecf675ded4bad1aa829ec363618c4a2f3f7acffdc0ffb93172baed77",
-          "byteSize": 3049
+          "sha256": "931be4a2b4247291cb20d260df6013b6a162a05e2c40ddb234eb4740e77aa20d",
+          "byteSize": 3847
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACwAgCdASoQAB0APxFysFAsJqSisAgBgCIJaQAAeyAA/u8uityAuVPL6xLXzCAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAAAwAwCdASoQAB0APxFysVCsJqSisAgBgCIJaQAAetfOa8IAAP7vK8tJM45vV8wgAAA="
     },
     {
       "captureId": "mobile-companion--light--400",
@@ -2200,40 +2136,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "6846c7d4756c471147c121cc5ee7ded1a898999f6324a8e770a472e8d4da8976",
+      "masterSha256": "c057ec56d2cb83bf4497c0256ff4b63887feeb6b2c7b5be12653609dad78c60b",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/mobile-companion--light--400.png",
-          "sha256": "6846c7d4756c471147c121cc5ee7ded1a898999f6324a8e770a472e8d4da8976",
-          "byteSize": 13141
+          "sha256": "c057ec56d2cb83bf4497c0256ff4b63887feeb6b2c7b5be12653609dad78c60b",
+          "byteSize": 19122
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/mobile-companion--light--400.webp",
-          "sha256": "81c848a85d5a92918c6e49a5af7d241838840f6b88ea450bf249e4b27a666f29",
-          "byteSize": 4994
+          "sha256": "4838eca93ea46922db0680b861ec7008af0e22073cdaaa3aa24b172204f6060c",
+          "byteSize": 6068
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/mobile-companion--light--400.avif",
-          "sha256": "22dfc1c81fd2227f39b8148feb3c98015dc68896746c3b313241ed2aa2ee2af1",
-          "byteSize": 2863
+          "sha256": "3f731fa837d248398dfab92c4a50acdb897a1aa7848532d264d15f98824851c8",
+          "byteSize": 3716
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAgCdASoQAB0APxFysVAsJqSisAgBgCIJaQAAeyAA/u+vUBXE7IK8AoAAAA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAgCdASoQAB0APxFysFAsJqSisAgBgCIJaQAAeyAA/u+Na+xIT12AUAA="
     },
     {
       "captureId": "nft-gallery--dark--400",
@@ -2262,40 +2198,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "cf64e80eebbfb332a0ca92e7da2ebeb45f99c2f945891762e713a59e7cab6dca",
+      "masterSha256": "13171bde962647d6b4a5abe22e1f2bc23ceed0d54226cf3e4a6d8541a347ef57",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/nft-gallery--dark--400.png",
-          "sha256": "cf64e80eebbfb332a0ca92e7da2ebeb45f99c2f945891762e713a59e7cab6dca",
-          "byteSize": 19169
+          "sha256": "13171bde962647d6b4a5abe22e1f2bc23ceed0d54226cf3e4a6d8541a347ef57",
+          "byteSize": 17033
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/nft-gallery--dark--400.webp",
-          "sha256": "0a47b5fdccad3f1d1b4e5c92c84ff8a9ba8a731009bc862da72addac5041309b",
-          "byteSize": 4694
+          "sha256": "9c7347a1a4bd073acc67ae4eef61a859779b3b83ed7ff03a5032f84f5ffaa70a",
+          "byteSize": 5370
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/nft-gallery--dark--400.avif",
-          "sha256": "74d2c8a38737cf5d5b8cef82e1fc6ba2e352c25c7ad28d131d27b620ac6d84c7",
-          "byteSize": 2877
+          "sha256": "2732b76d6ff1259f70bda6290b70c6179d777317c8cbb3dcaecd4430a60110a8",
+          "byteSize": 3309
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAgCdASoQAB0APxFysFAsJqSisAgBgCIJaQAAeyAA/u8uitx/locAAAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAgCdASoQAB0APxFwsFAsJiSisAgBgCIJaQAAeyAA/u8uityAxXxkigAAAA=="
     },
     {
       "captureId": "nft-gallery--light--400",
@@ -2324,40 +2260,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "535dede9f08f133b783498c6861aa219d02146e91256cc9e7e94e155ba2d31fc",
+      "masterSha256": "cfd807d132724ad1cae80f9a8e8e108e0419ab154bd04048d1daec587b01be7a",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/nft-gallery--light--400.png",
-          "sha256": "535dede9f08f133b783498c6861aa219d02146e91256cc9e7e94e155ba2d31fc",
-          "byteSize": 13420
+          "sha256": "cfd807d132724ad1cae80f9a8e8e108e0419ab154bd04048d1daec587b01be7a",
+          "byteSize": 15233
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/nft-gallery--light--400.webp",
-          "sha256": "cc5b71f1fe621057de78cc5d80352bd9febfa7e00e9d23b43515faed59791375",
-          "byteSize": 4638
+          "sha256": "5fa47e4a729d4d117b8c6905d5fcc431a0d5734aad0ea9837b403e337a841905",
+          "byteSize": 5394
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/nft-gallery--light--400.avif",
-          "sha256": "f580469c4e5fc5650f213ce07984c9a6ddefb1485174815b8ce9c31bfffc709d",
-          "byteSize": 2762
+          "sha256": "ea4e5759a589f77400c64e1c76b47be76126a0f4d0356c1fd8338518932d728e",
+          "byteSize": 3266
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAgCdASoQAB0APxFwsFAsJiSisAgBgCIJaQAAeyAA/u/Q+ybR9YBQAAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAgCdASoQAB0APxFysFAsJqSisAgBgCIJaQAAeyAA/u/Q+yerhvRpgFAAAA=="
     },
     {
       "captureId": "portfolio--dark--400",
@@ -2386,40 +2322,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "ddb2caee116ad78e16dec3eb93c57ec279273e509484c263e2903e49167bce67",
+      "masterSha256": "779f214f3cf0beee6c4aca306c068f79fb9c554bc37164a1759d23321230e360",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/portfolio--dark--400.png",
-          "sha256": "ddb2caee116ad78e16dec3eb93c57ec279273e509484c263e2903e49167bce67",
-          "byteSize": 79004
+          "sha256": "779f214f3cf0beee6c4aca306c068f79fb9c554bc37164a1759d23321230e360",
+          "byteSize": 58436
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/portfolio--dark--400.webp",
-          "sha256": "945c0f6d1aa8f57d6183daff116019520b6be9226d8b80c54ea6a6f160d866a9",
-          "byteSize": 11928
+          "sha256": "222f01f529458be59d86dd9c11f27971e9a8dc77af3773f3f554b5a7e35865ce",
+          "byteSize": 10756
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/portfolio--dark--400.avif",
-          "sha256": "34da4472c82e2050cd7922f272221ac47b174af941cb54d1cc1a075e230bc93b",
-          "byteSize": 7248
+          "sha256": "795d96f9026e357d263431cdae127a387be48baaca5a55de41f6eb861b80817e",
+          "byteSize": 6439
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAABwAwCdASoQAB0APxFwsFAsJiSisAgBgCIJaQAAewWS/YjP1kAA/u7ZmRixnW0NUzsGrFuGrRwAAA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAAAwAwCdASoQAB0APxFysFCsJqSisAgBgCIJaQAAerhBV5wAAP7vBrNgfxORiMHiu7kcAA=="
     },
     {
       "captureId": "portfolio--light--400",
@@ -2448,40 +2384,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "8bb70832da929761451fcae51708233c8b3b39f1578f099ba32e9cc1232ce92f",
+      "masterSha256": "6950227f9464067f5632a5b941ec02b01cd7094d998332b09ad122cc17ee3693",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/portfolio--light--400.png",
-          "sha256": "8bb70832da929761451fcae51708233c8b3b39f1578f099ba32e9cc1232ce92f",
-          "byteSize": 78570
+          "sha256": "6950227f9464067f5632a5b941ec02b01cd7094d998332b09ad122cc17ee3693",
+          "byteSize": 60463
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/portfolio--light--400.webp",
-          "sha256": "ab41a7fa7a6c580a134a1595b024bd8462e5da788a613109f1b33e613a465107",
-          "byteSize": 12082
+          "sha256": "541917312146a313c0d67f525fdc9dafe334cd9974b6c720d4ceb873e0e784d0",
+          "byteSize": 10862
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/portfolio--light--400.avif",
-          "sha256": "0799b8c6e976a4f6c6c66eca9ad0d1c648be0c17e8a06c225846b2e05a9eda64",
-          "byteSize": 7392
+          "sha256": "b820ee4c21347d2b408707abc26160c495cfe184987c24d67e5a03ae30d6b747",
+          "byteSize": 6438
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAABwAwCdASoQAB0APxFysVCsJqSisAgBgCIJaQAAW+j47d8U4IAA/u068lzcWGYO/vlUmA4AAAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAgCdASoQAB0APxFysFAsJqSisAgBgCIJaQAAeyAA/u+MEcm9xGP4J//vrJFyqhCAAA=="
     },
     {
       "captureId": "protected-outputs-populated--dark--400",
@@ -2512,40 +2448,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "d85fc0ff8b3f4d4e1cfaf1290a05a106502691b8bcaddf1286cfceb094e428f8",
+      "masterSha256": "efa8a586aa388d4eadedc282e7eef03fe0b5f00147e205ba383218c7ee3b8245",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/protected-outputs-populated--dark--400.png",
-          "sha256": "d85fc0ff8b3f4d4e1cfaf1290a05a106502691b8bcaddf1286cfceb094e428f8",
-          "byteSize": 102995
+          "sha256": "efa8a586aa388d4eadedc282e7eef03fe0b5f00147e205ba383218c7ee3b8245",
+          "byteSize": 61927
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/protected-outputs-populated--dark--400.webp",
-          "sha256": "a71d0e2cb3c36fa4466d15d15082e8f85fd25a7d62c8493777a068d3e463dd65",
-          "byteSize": 17302
+          "sha256": "7dc651f4187c3abc4b55f44485d7f1166888664646b641462cc5ffcfd99199dd",
+          "byteSize": 19824
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/protected-outputs-populated--dark--400.avif",
-          "sha256": "0f95830128606fd494c495aa4c362fbd9bacbc02d5158701882fde1fd4bedbdd",
-          "byteSize": 10247
+          "sha256": "85f3516a0f3d7eec6533544d8bec0ef1aacba873af8f836e010135567307e461",
+          "byteSize": 11321
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAgCdASoQAB0APxFysFAsJqSisAgBgCIJZwAAeyAA/u7c4lKlzMt3D88AAA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAgCdASoQAB0APxFysFAsJqSisAgBgCIJZwAAerKIaAD+7wnvPeDOD//PS3MCHRATYl/2BusAAA=="
     },
     {
       "captureId": "protected-outputs-populated--light--400",
@@ -2576,40 +2512,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "4c5453838d61a1864030ed6b6f38b319434787410039cf42c94df5c4d93b207a",
+      "masterSha256": "af6d1f7a0498ace693239e8183ca55c2073d90241596c5966dd28afac0acb01d",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/protected-outputs-populated--light--400.png",
-          "sha256": "4c5453838d61a1864030ed6b6f38b319434787410039cf42c94df5c4d93b207a",
-          "byteSize": 107253
+          "sha256": "af6d1f7a0498ace693239e8183ca55c2073d90241596c5966dd28afac0acb01d",
+          "byteSize": 60567
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/protected-outputs-populated--light--400.webp",
-          "sha256": "bd140bd85c23dc2baf92077b1dd62b13394e6ba5a2c29503b273430101df103e",
-          "byteSize": 16928
+          "sha256": "36f71c42d23853c12e1717b662ad4e41a18a47f405a9d60057fbd5c8ee596226",
+          "byteSize": 20012
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/protected-outputs-populated--light--400.avif",
-          "sha256": "4cdb961598efd6ca7770c087a152c4a885ac788bcab8aa769b88188540b4b49b",
-          "byteSize": 10058
+          "sha256": "4e00cf43451fd50b82cdca00e8a8a57e19e6ae94ffe37f79776967dd16bbd55f",
+          "byteSize": 11223
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAgCdASoQAB0APxFysFCsJqSisAgBgCIJZ2i2ADt/4AD+729UElxfLfLxSfOhd26nQ+AA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAwAwCdASoQAB0APxF0slCsJqSisAgBgCIJaQAAetvi8dQAAP7vb0ejaQPKiHN7JegvpqBDs6dSVbDcqeRR/CpDAEvQAA=="
     },
     {
       "captureId": "receive--dark--360",
@@ -2642,40 +2578,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
-      "masterSha256": "e5453439b20a812b1e4024a412853b2815023d62d43adf3c758896ec36ab8f06",
+      "masterSha256": "f8014028f53bc16890ae6072bc0b3157d971047685ba13c0c5e1355d477dd3fb",
       "derivatives": [
         {
           "format": "png",
           "width": 360,
           "height": 720,
           "path": "captures/receive--dark--360.png",
-          "sha256": "e5453439b20a812b1e4024a412853b2815023d62d43adf3c758896ec36ab8f06",
-          "byteSize": 111589
+          "sha256": "f8014028f53bc16890ae6072bc0b3157d971047685ba13c0c5e1355d477dd3fb",
+          "byteSize": 110948
         },
         {
           "format": "webp",
           "width": 360,
           "height": 720,
           "path": "captures/receive--dark--360.webp",
-          "sha256": "ca8b629f3c3c352fd34c34936f508e1f283af27c8acb26943c474008a3ca9a24",
-          "byteSize": 18450
+          "sha256": "70e3ef75845bd03f55a02777d7c49c5b790fca33d7574dfd80bdf47121f3ca0b",
+          "byteSize": 19016
         },
         {
           "format": "avif",
           "width": 360,
           "height": 720,
           "path": "captures/receive--dark--360.avif",
-          "sha256": "43bac48fae6e8b7b015f226a7f02f27da474ed77c174ceb3cdaadffbd8bc14bc",
-          "byteSize": 8218
+          "sha256": "ebec12aee5149986653f238f1aff21555d24e9c2ec680dc93bdff4e25477ae44",
+          "byteSize": 8610
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwBACdASoQACAAPxF0tFAsJyUisAgBgCIJQBdgDSv/yZ0UOAmt/+PFeOAA/vr9Z2ZtQH3ToWebqv7xR/k+xjlLzKBW6C5SLgO4dxaC0rVgWmGGpTRaE/fT7a0b5UzXHIbLFrxwAAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAwBACdASoQACAAPxFysFAsJqSisAgBgCIJQBdkERkrVhxqG/4BwlJ8xwAA/vtn7j80zOchUZoO+s2wXY9rdt9XRcNoDKfh6ag8a/RmtkO7xTKAo1y3elsNoXfLRzaCs8ZgswAA"
     },
     {
       "captureId": "receive--dark--400",
@@ -2708,40 +2644,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "828c404a8202ad3883cfb79049467e8edd698ca796355ea87da7696952dc51c5",
+      "masterSha256": "ac3e221ee7be19b17202124f7752b28f788a41bb4e8799278854ed93c6453988",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/receive--dark--400.png",
-          "sha256": "828c404a8202ad3883cfb79049467e8edd698ca796355ea87da7696952dc51c5",
-          "byteSize": 122777
+          "sha256": "ac3e221ee7be19b17202124f7752b28f788a41bb4e8799278854ed93c6453988",
+          "byteSize": 118483
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/receive--dark--400.webp",
-          "sha256": "15e5863b7108d403fdede4b467b75c8beee41e6195dc7a646801d69323609188",
-          "byteSize": 18756
+          "sha256": "3bf1dd576e651aefa4ae9254c288dc5ee9cc77c1445897e85cabac2621d5f1ab",
+          "byteSize": 19294
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/receive--dark--400.avif",
-          "sha256": "7bbf0fd496506068f916486fe5740b85cca90d08568a94e84711f5b9f69b2a68",
-          "byteSize": 8149
+          "sha256": "b23982d09c00a11d8cb6b403db84bbfbe2b8f91da6cec0f047c9d970ac8a4344",
+          "byteSize": 8498
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoQAB0ALtGIxGIkLCwsDADQSgDE2EOpXZ1QnPi/uDUeRhAAAP7y1bvYX1RP+MEFNgef/XElTo1c6KHNxxR6W+qFt7sQs+ZxjoTpPCDdpA42eqIAzHCPPhdeiAAAAA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoQAB0APxF8tFGsKCUisAgBgCIJQBdgDW24o4VXCJZ4e7ogAP75ysF/ZvuScfbxGI7rYq7ywpuMayKkole6zJUovLGzNnCqC33x/d/QdRwu2QUJwOYsgKBJJAAAAA=="
     },
     {
       "captureId": "receive--light--400",
@@ -2774,40 +2710,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "7e2470523ea33b94e258ded9a60bb5cf75046a7b6ecc1ab2a2fa512ae73a598d",
+      "masterSha256": "516e1d37d6e41d383eda53f424f6f7d2eb15a01af4fbf71d1af40c71e2cfcd1b",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/receive--light--400.png",
-          "sha256": "7e2470523ea33b94e258ded9a60bb5cf75046a7b6ecc1ab2a2fa512ae73a598d",
-          "byteSize": 124061
+          "sha256": "516e1d37d6e41d383eda53f424f6f7d2eb15a01af4fbf71d1af40c71e2cfcd1b",
+          "byteSize": 123720
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/receive--light--400.webp",
-          "sha256": "1887e865b83385612653520d9963e8f29a57acdbe872555e30ea5e32403cca90",
-          "byteSize": 18146
+          "sha256": "de47f35320ae2897980726e48e109d53ea7afb680e4b9bc0cf4a85a8e38d38ac",
+          "byteSize": 18920
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/receive--light--400.avif",
-          "sha256": "0b12cd58c4e411ea92fbf2125bb3529eec2aef709900c5b897885f97e64961e0",
-          "byteSize": 8097
+          "sha256": "7ba96a40a13c59a082eb714e3751e6b5c9524d4e70e62dff686de474f05d9123",
+          "byteSize": 8269
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABQBACdASoQAB0APxF4slEsJ6SisAgBgCIJQBidyAAG0A4LnqecJGobNWwAAP7tPGJBDe29pIrDscveh9MRzFhgh60y/dXJGR3UrHd4Aq09vG8HRjieJx+hbq5ZdqOe3DYoAA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQBACdASoQAB0APxF0tFAsJyUisAgBgCIJQBidlAAHG2gl0uf2ZVDhAAD+7TxL8/+h23af3CzgeoiIDd51JmHA9xM49tv2RYzdETK/yXYl7e7SrqZYJ3qoekl7K4inAAA="
     },
     {
       "captureId": "restore-source--dark--360",
@@ -2837,40 +2773,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
-      "masterSha256": "681cd392854277695e98b6721d73e78085dd25c2b86d06b5ad9d68a70aa4b829",
+      "masterSha256": "6aea819675226171410565fd50502d7fedb873fa6962768a77593a2d6f01224c",
       "derivatives": [
         {
           "format": "png",
           "width": 360,
           "height": 720,
           "path": "captures/restore-source--dark--360.png",
-          "sha256": "681cd392854277695e98b6721d73e78085dd25c2b86d06b5ad9d68a70aa4b829",
-          "byteSize": 39172
+          "sha256": "6aea819675226171410565fd50502d7fedb873fa6962768a77593a2d6f01224c",
+          "byteSize": 38791
         },
         {
           "format": "webp",
           "width": 360,
           "height": 720,
           "path": "captures/restore-source--dark--360.webp",
-          "sha256": "580214916d2e3c05999de2d3f0ac0dc210e089aad425a3296ac0fe913eec0e68",
-          "byteSize": 11520
+          "sha256": "441ab2036f9fa7b88e1b987348c6213db8751c2e17b32ba1e90d1b154947557a",
+          "byteSize": 13124
         },
         {
           "format": "avif",
           "width": 360,
           "height": 720,
           "path": "captures/restore-source--dark--360.avif",
-          "sha256": "0df1cbbf1c40acecb999c139a43a1006f2fbb9d281ff36973ca49cd64afa77ec",
-          "byteSize": 6922
+          "sha256": "3beef7503cddc4e066a910d367ed60b956f7a11772803046fcbd01450ab89953",
+          "byteSize": 7655
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACwAgCdASoQACAAPxFwsFAsJiSisAgBgCIJaQAAeyAA/u6xTjRX0mlCmn3SJ3fNqtIlMhaggMbNJ8YctAIAAA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAABQAwCdASoQACAAPxF0tFAsJyUisAgBgCIJaQAAedtnCzGoAAD+7rEohVIEbE/KPXo3UGr3QZ9oRfTNJcUEwjgA"
     },
     {
       "captureId": "restore-source--dark--400",
@@ -2900,40 +2836,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "558871dd9b146a47d62f50bca2873161ab0e63af8ce1eff4ee1071078c974987",
+      "masterSha256": "0fb5c90119b571899270e7420ec269efbf0b96a27ec955fa74068c7ddf553ea2",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/restore-source--dark--400.png",
-          "sha256": "558871dd9b146a47d62f50bca2873161ab0e63af8ce1eff4ee1071078c974987",
-          "byteSize": 39524
+          "sha256": "0fb5c90119b571899270e7420ec269efbf0b96a27ec955fa74068c7ddf553ea2",
+          "byteSize": 39169
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/restore-source--dark--400.webp",
-          "sha256": "c79015b45bea1605c0c0e7aaf706bdf3173e2f21588cb1c72d637f2a79c3a8eb",
-          "byteSize": 11644
+          "sha256": "ea8b4cf06567a81048dbaf53f87606c8480082479ccf937e04afc22c3371ec36",
+          "byteSize": 13040
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/restore-source--dark--400.avif",
-          "sha256": "a7cc229720508b0af379d43c1e598e0bf399df7a5218fd73838574a54340e994",
-          "byteSize": 7068
+          "sha256": "b94b247b5a626493b723bbdfbf4d6e1ada4bd5a8fee4b250828a87478f1b79a2",
+          "byteSize": 7696
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACwAgCdASoQAB0APxFysFAsJqSisAgBgCIJaQAAeyAA/u7eTKgx6jWzv8zLTfEGQKF1UeL29cUAAA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAwCdASoQAB0APxFwsFAsJiSisAgBgCIJaQAAW+kQBQVcR6MCwAAA/ujHZcX19wVq/tO2yx+HBv28nXhCAAAA"
     },
     {
       "captureId": "seed-import--dark--360",
@@ -2965,40 +2901,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
-      "masterSha256": "b9ab4655f43b2f6a02c52532cffbf4cbd5a5854653c53f96d9521806dfc41c1d",
+      "masterSha256": "e820d56a5161df241b79ee7a498cb48ff0fffe9d89dc12fe8311a3a42179d485",
       "derivatives": [
         {
           "format": "png",
           "width": 360,
           "height": 720,
           "path": "captures/seed-import--dark--360.png",
-          "sha256": "b9ab4655f43b2f6a02c52532cffbf4cbd5a5854653c53f96d9521806dfc41c1d",
-          "byteSize": 73062
+          "sha256": "e820d56a5161df241b79ee7a498cb48ff0fffe9d89dc12fe8311a3a42179d485",
+          "byteSize": 47893
         },
         {
           "format": "webp",
           "width": 360,
           "height": 720,
           "path": "captures/seed-import--dark--360.webp",
-          "sha256": "bfedde8e313489fd2736284626d1dff7d03c03462fa4d9a86b7b312a2553ac1b",
-          "byteSize": 15406
+          "sha256": "a6c466da8337899df530b6c86cb638a995cabd182e81adef6cbbb5a3a0c270d3",
+          "byteSize": 11130
         },
         {
           "format": "avif",
           "width": 360,
           "height": 720,
           "path": "captures/seed-import--dark--360.avif",
-          "sha256": "31fb8345ec74cbb23398292b5a8b3f6b06019153f5c4fa2e14bb58d4135e2143",
-          "byteSize": 9253
+          "sha256": "d45fa96ae982d9067dfc9cfbc381578a8a2fafa5bc5d0d5a1e93f5e113b15c3e",
+          "byteSize": 7372
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAgCdASoQACAAPxFwsFAsJiSisAgBgCIJaQAAfKAAAP7vCfh5Rd1RXZxdKEPNJxp88IAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAAAQAwCdASoQACAAPxFysFCsJqSisAgBgCIJaQAAexIoZgAA/u9ZmKqj1+cCAAAA"
     },
     {
       "captureId": "seed-import--dark--400",
@@ -3030,40 +2966,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "7e0842bd5ead1192ebab77326721605d4bf2604f0299b57aab78a6d5c96f527b",
+      "masterSha256": "054cfa83bf10ff4d674d1c21596ca468a701d84191c8cb125cddf648ce8e2f1e",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/seed-import--dark--400.png",
-          "sha256": "7e0842bd5ead1192ebab77326721605d4bf2604f0299b57aab78a6d5c96f527b",
-          "byteSize": 75605
+          "sha256": "054cfa83bf10ff4d674d1c21596ca468a701d84191c8cb125cddf648ce8e2f1e",
+          "byteSize": 48951
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/seed-import--dark--400.webp",
-          "sha256": "55de2b1b7e1e41f56ab35ab2cc8b456d8520252f98234c479e9fd6b840ea33c5",
-          "byteSize": 15468
+          "sha256": "0e36c6731c3150602d22806a9d7b3abc00b0b8338a1c94c62d5b3d8e9b638f29",
+          "byteSize": 11152
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/seed-import--dark--400.avif",
-          "sha256": "fad2e0889f9c8225f66c9726394bf6aade8d06f81ca845ef56f4fc982efaa0fd",
-          "byteSize": 9334
+          "sha256": "9a3707b0c026018ae661b6912dd42004fad28442cf2f6216d9b2f08135f630b5",
+          "byteSize": 7039
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAAAwAwCdASoQAB0APxFysFAsJqSisAgBgCIJaQAAer8JdDMAAP7vCfh5Rd9asMC9rNeBAAAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADQAgCdASoQAB0APxFysFAsJqSisAgBgCIJaQAAfEEAAP7vMeevdgw6BAA="
     },
     {
       "captureId": "send--dark--360",
@@ -3100,40 +3036,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
-      "masterSha256": "ae0adc79cec0a5b4cb521a627bf0837f0dc19c89035a2b54d255661314fb3eb8",
+      "masterSha256": "67dedcdb1d460762b3e274566c005be245749d1a332a95184e417f559cb6d72a",
       "derivatives": [
         {
           "format": "png",
           "width": 360,
           "height": 720,
           "path": "captures/send--dark--360.png",
-          "sha256": "ae0adc79cec0a5b4cb521a627bf0837f0dc19c89035a2b54d255661314fb3eb8",
-          "byteSize": 36646
+          "sha256": "67dedcdb1d460762b3e274566c005be245749d1a332a95184e417f559cb6d72a",
+          "byteSize": 24436
         },
         {
           "format": "webp",
           "width": 360,
           "height": 720,
           "path": "captures/send--dark--360.webp",
-          "sha256": "5785dd8e382294807e8526e41c1b32042f18329338cd46700a6834c0e6900283",
-          "byteSize": 7842
+          "sha256": "cd40b3a7942d8b6e1b24c013240bfe8eb46b7cc68b51689b29b9a797bc5dd2fc",
+          "byteSize": 7080
         },
         {
           "format": "avif",
           "width": 360,
           "height": 720,
           "path": "captures/send--dark--360.avif",
-          "sha256": "d814956ab7d4ebf6adea160182713538b45e5b85f232d2d86132ca0331f4871c",
-          "byteSize": 4509
+          "sha256": "7b0127c4770d400c4f453a4d44439c5ba2549fcfa6ab7e89e37542662f0cbcbb",
+          "byteSize": 3833
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQBACdASoQACAAPxF0slCsJqSisAgBgCIJQApgmkALFbXW6MNiVfg1gAD++3IPJ7tn+LraVNOgm62l5CuapgTIYlR1eGLAiGfoWHLpFdvY6yRAAAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAwAwCdASoQACAAPxF2sVCsJySisAgBgCIJYwABNKuurAQAAP74f4v3na8pqD8P32+/ktpXPi3GzJnP07sLe010AAA="
     },
     {
       "captureId": "send--dark--400",
@@ -3170,40 +3106,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "b6499a2c6b737f707e3e57a021ad639eeab22a168fab66cc4ebfe911594f148c",
+      "masterSha256": "f0ca56a2901b65e3c94f03ec500f4a9c32f8a24000b2f122ae3bd519f9dbbe9c",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/send--dark--400.png",
-          "sha256": "b6499a2c6b737f707e3e57a021ad639eeab22a168fab66cc4ebfe911594f148c",
-          "byteSize": 37065
+          "sha256": "f0ca56a2901b65e3c94f03ec500f4a9c32f8a24000b2f122ae3bd519f9dbbe9c",
+          "byteSize": 26202
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/send--dark--400.webp",
-          "sha256": "b260177d09a7da0dd910a6570f0dd5d56f3dd87938432eb7b83ffeb524942694",
-          "byteSize": 7918
+          "sha256": "f3b10e43030cd9a85191a50dada0b273276a89f20e5991be75713083057fee29",
+          "byteSize": 7174
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/send--dark--400.avif",
-          "sha256": "7b280a5ca5bdde5a3960e7e1e979b1f63843a8d59323ddcebcf4de38243659fc",
-          "byteSize": 4413
+          "sha256": "c798950f8bb20dc51112133404394177ded7b7e02dc75f8390ea1009ea428a6b",
+          "byteSize": 3811
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAwCdASoQAB0APxF0slCsJqSisAgBgCIJaAABHuvk88p/XnthEgAA/vtz96biny0UtcUgjU6077Q9TKDmoQ/7Z98aPVTtXpGpwC19KHum/Q+AAAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACQAwCdASoQAB0APxFysFAsJqSisAgBgCIJQAAkmYI+QcsUu1awAP775HHRsLLXyf8Y/dPDG1Sz/1N3xSP6+Q2/tlFRAAAA"
     },
     {
       "captureId": "send--light--400",
@@ -3240,40 +3176,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "12a12e7fe31141b9eda9ec4b61fa182b12eba1c9fa1a4ca96058e0d5c69ed91b",
+      "masterSha256": "728acc55ddc7b0c7f46a8141b21af6bad7c85b6ec2a0b65ee92ce7e1f1e2a066",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/send--light--400.png",
-          "sha256": "12a12e7fe31141b9eda9ec4b61fa182b12eba1c9fa1a4ca96058e0d5c69ed91b",
-          "byteSize": 33735
+          "sha256": "728acc55ddc7b0c7f46a8141b21af6bad7c85b6ec2a0b65ee92ce7e1f1e2a066",
+          "byteSize": 25538
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/send--light--400.webp",
-          "sha256": "e708d12082690b7ced639ebf514da143ae5532bcfe99cb61ec074682726d0593",
-          "byteSize": 7788
+          "sha256": "ac2f365c8c4cbd6298bfd75b08668f973f53c283e8c6cbdc68042acdd6b8b4de",
+          "byteSize": 7140
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/send--light--400.avif",
-          "sha256": "16397360aa586d67bded44693a07bf5ec21572a6465dc92fc67995a25f4c7e9f",
-          "byteSize": 4488
+          "sha256": "cae9722be4c2f4a78a7042a218b9078f5ede774e2459e72c68cd3bf2da29f63d",
+          "byteSize": 4350
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoQAB0APxF2sVCsJySisAgBgCIJaAABHui+edkBgfbzAAD+/BSwqF0V4IsgJMOXsdE+ax/le1wsAVb/+4pvuKegwsiULbAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAwCdASoQAB0APxFysVAsJqSisAgBgCIJQBlljSv4ETwLNB88AAD+/Hs1/m9b88zg8lJi2NAxsBuNdER66wosc8cAQAAA"
     },
     {
       "captureId": "settings--dark--1100",
@@ -3304,40 +3240,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 1100,
       "intrinsicHeight": 800,
-      "masterSha256": "4a3b3a7624a03400ddaf925a21228663c84f7b08100967b10dfcda0d575ccf8b",
+      "masterSha256": "841d5a1a5ec7d4d99eb46980d19875bed2da510a6f8a4ef37bd42d254e54df7e",
       "derivatives": [
         {
           "format": "png",
           "width": 1100,
           "height": 800,
           "path": "captures/settings--dark--1100.png",
-          "sha256": "4a3b3a7624a03400ddaf925a21228663c84f7b08100967b10dfcda0d575ccf8b",
-          "byteSize": 109828
+          "sha256": "841d5a1a5ec7d4d99eb46980d19875bed2da510a6f8a4ef37bd42d254e54df7e",
+          "byteSize": 104963
         },
         {
           "format": "webp",
           "width": 1100,
           "height": 800,
           "path": "captures/settings--dark--1100.webp",
-          "sha256": "7118e24f6f89ad03d5c04a595a733b57fb22f3264f09540f3867ad003a0d549a",
-          "byteSize": 18380
+          "sha256": "aff778642ae5d7e0cf005110183537a49dd039429fa94fbf3e50cd12bf09d4c7",
+          "byteSize": 18608
         },
         {
           "format": "avif",
           "width": 1100,
           "height": 800,
           "path": "captures/settings--dark--1100.avif",
-          "sha256": "0361f3b29b6eab7d9153173b8e1eafb82d74e216709907ce050cd32525fd26b6",
-          "byteSize": 10641
+          "sha256": "4dc37416b39285b72f4a8c252fd6fae737d0d06ebd8c93bab6606c909d361d33",
+          "byteSize": 10771
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRiwAAABXRUJQVlA4ICAAAACwAQCdASoQAAwABABoJaQAAujfnNDgAP70KLAyQAAAAA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRiwAAABXRUJQVlA4ICAAAACwAQCdASoQAAwABABoJaQAAujfnNgEAP70KLAyQAAAAA=="
     },
     {
       "captureId": "settings--dark--360",
@@ -3368,40 +3304,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
-      "masterSha256": "bcdf41a1b26b77b817e79bd02ebdd00da9f712ce78b7299562d04e48e7e66fdc",
+      "masterSha256": "279086ede2297d9a0a859d91a2fd4df332292b1bd2ad6d15ec57c2ec5387bb65",
       "derivatives": [
         {
           "format": "png",
           "width": 360,
           "height": 720,
           "path": "captures/settings--dark--360.png",
-          "sha256": "bcdf41a1b26b77b817e79bd02ebdd00da9f712ce78b7299562d04e48e7e66fdc",
-          "byteSize": 56261
+          "sha256": "279086ede2297d9a0a859d91a2fd4df332292b1bd2ad6d15ec57c2ec5387bb65",
+          "byteSize": 51505
         },
         {
           "format": "webp",
           "width": 360,
           "height": 720,
           "path": "captures/settings--dark--360.webp",
-          "sha256": "662b05cf29f785281d0b092185cd7d096da87b4d7270a082f62690b830f0209e",
-          "byteSize": 15682
+          "sha256": "c9fb0341231db906a17da9c9fea7820e547916f3118b52f3c8c5b86a66a5e8d0",
+          "byteSize": 15846
         },
         {
           "format": "avif",
           "width": 360,
           "height": 720,
           "path": "captures/settings--dark--360.avif",
-          "sha256": "e35848c7291da9c7372d98feb155534838d8634b6b1a8d8915ff3b29de76cc52",
-          "byteSize": 9407
+          "sha256": "69f4a71760238c01ba96469ad2e03411d62af052a2e6dfdfe73783b57794dcd5",
+          "byteSize": 9345
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAwAwCdASoQACAAPxFysFAsJqSisAgBgCIJZwAAidDc7MtUAP7usV4aqcPoTeNVVzLQ6g+1fCPyEITezeZX4TwydfsvAAAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAwCdASoQACAAPxFysVCsJqSisAgBgCIJZwDLLCHftYlBumPT6AAA/uMoy3k7OYh2GXBbRa7fpCmjveZpObGeAAA="
     },
     {
       "captureId": "settings--dark--400",
@@ -3432,40 +3368,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "1b4edf350ec5fcb44124d790b1c8228880dfb1be226723b7c652e3e881168efc",
+      "masterSha256": "675e3e7ac0e97256d460133db9528f4e32235be340419c87b0bf03ae844ed20e",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/settings--dark--400.png",
-          "sha256": "1b4edf350ec5fcb44124d790b1c8228880dfb1be226723b7c652e3e881168efc",
-          "byteSize": 56545
+          "sha256": "675e3e7ac0e97256d460133db9528f4e32235be340419c87b0bf03ae844ed20e",
+          "byteSize": 51808
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/settings--dark--400.webp",
-          "sha256": "a6e1240a9fe1e7819197c7567d46bb8a9fcd87a2bbaba427548342c9e2ddfb5c",
-          "byteSize": 15462
+          "sha256": "0d4d30c3f776dcd32d99951c64458e79b94daa337c6e7e50d3ebcc0d9dcb5cb8",
+          "byteSize": 15480
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/settings--dark--400.avif",
-          "sha256": "ffb4a7f461eb3364ce69a420c814f74fdf9a47c5de8fc14038853d2e3b2fc902",
-          "byteSize": 9298
+          "sha256": "ddf774dc28e0255103b3394c475ccdac936de82574cfbde5af7b4e5147187a16",
+          "byteSize": 9182
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAABQAwCdASoQAB0APxFwsFAsJiSisAgBgCIJZwAAessFYWJJgAD+7rDPxLTZZW551jXprEqg4LNugvxpK4iuCP/y0pBQAA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAABQAwCdASoQAB0APxF0sVCsJqSisAgBgCIJZwAAW+snM+fDQAD+4zMmkM4O1EAhuNt/QunlZHOeNw4xe+MVDlhWAAA="
     },
     {
       "captureId": "settings--light--400",
@@ -3496,40 +3432,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "744ce9b369355a8926ef3186f7508fceeff9b1268aa4f8cc7a2dd1cc2cc860b1",
+      "masterSha256": "50d037e1a942862622d9e9c3058ac3c866cc2981335d962c1fa42a15967833c3",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/settings--light--400.png",
-          "sha256": "744ce9b369355a8926ef3186f7508fceeff9b1268aa4f8cc7a2dd1cc2cc860b1",
-          "byteSize": 50620
+          "sha256": "50d037e1a942862622d9e9c3058ac3c866cc2981335d962c1fa42a15967833c3",
+          "byteSize": 49911
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/settings--light--400.webp",
-          "sha256": "7dd40e77a2ba0f4381849f523b4c717f896083ec0d7614e43f99a4efdd1bde1d",
-          "byteSize": 15764
+          "sha256": "80bf518d0a20265112ec2387484f2ecd71250fda9072f5c4813c75c6219053d0",
+          "byteSize": 15750
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/settings--light--400.avif",
-          "sha256": "6f2e6eb100d1d086a5ffafeb0f3b91d614c1006ea1f45ce96b823c24950f150b",
-          "byteSize": 9597
+          "sha256": "e86293435b953ecf210acfa22f1cb6138f84ab34265b749141ed2e30ce91017f",
+          "byteSize": 9513
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAABQAwCdASoQAB0APxFwsFAsJiSisAgBgCIJZwDGfDKHKvwYAAD+72+6+naosJd6bDqTs+I6nTrLpq9QzBLKY4AA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAAAQAwCdASoQAB0APxFysFAsJqSisAgBgCIJZwAAerJEeAAA/u9vvPlUkzDPqUoxFwYSAI8BIb37brI5SAA="
     },
     {
       "captureId": "settings--oled--400",
@@ -3560,40 +3496,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "df7b4f5e98e767c0d5bda4a054ec745712882fab4bca028f18b5f7db4559ee8e",
+      "masterSha256": "6a9f5cee6bc7731e45061e40de2c5df17a0c0ceebd91a74360ced1dc60414af5",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/settings--oled--400.png",
-          "sha256": "df7b4f5e98e767c0d5bda4a054ec745712882fab4bca028f18b5f7db4559ee8e",
-          "byteSize": 50629
+          "sha256": "6a9f5cee6bc7731e45061e40de2c5df17a0c0ceebd91a74360ced1dc60414af5",
+          "byteSize": 50360
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/settings--oled--400.webp",
-          "sha256": "6149faa0324da5958d86535ac9d5c28fe35cf29bfe5ed02202a945e2dcb4ac59",
-          "byteSize": 15700
+          "sha256": "165cf57a1fa4577294e90949a57a13e427a0d76f04f8a543ab14d94cd9c9e537",
+          "byteSize": 15842
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/settings--oled--400.avif",
-          "sha256": "16d0962ea2ebba968d2907f1a74fbfbc416a25ee17d72314a16de2016634ab7a",
-          "byteSize": 9387
+          "sha256": "d6694765d7634d256036212ffe57b68b150b037ab99da025eaff09b2fe576813",
+          "byteSize": 9249
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAABwAwCdASoQAB0APxFysFAsJqSisAgBgCIJZ12AWmSU/ujSRCAA/u9aEbRt4XNtA401x4pJKTERx0ukHJnMA3x9KUSe4UgA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAwCdASoQAB0APxFysFAsJqSisAgBgCIJZwDLLCHfu0eSpMiAAP7o5yVIFz2LUnLK01Rx94Py4dZQFmbh35u0NMUAAA=="
     },
     {
       "captureId": "switch-account--dark--400",
@@ -3624,40 +3560,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "f80b3219633b8cc6371f94257137eeb10fe82ff6dfefe71233b099cb3582eea5",
+      "masterSha256": "4c7005a1dd3d40a7e3c7efc22b18486dc6582926c27910d0b2d6b4625ddfbf0b",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/switch-account--dark--400.png",
-          "sha256": "f80b3219633b8cc6371f94257137eeb10fe82ff6dfefe71233b099cb3582eea5",
-          "byteSize": 17577
+          "sha256": "4c7005a1dd3d40a7e3c7efc22b18486dc6582926c27910d0b2d6b4625ddfbf0b",
+          "byteSize": 13419
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/switch-account--dark--400.webp",
-          "sha256": "278621fb68217d2331da1630283a839b9610788ac68dc81f11d56abd5a99768b",
-          "byteSize": 4110
+          "sha256": "e321640d56fce862c536905e93aeb5cbc5f4f354566376ffe29364be2893447b",
+          "byteSize": 4068
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/switch-account--dark--400.avif",
-          "sha256": "4e768546f551f3b03a4727b1e2673d5a569c71aee060aa77f384bd61f460d9d7",
-          "byteSize": 2446
+          "sha256": "211a3bd9fbc26e507e19b4ca4238faaed28fd04ca8783d3ceb4dd83c4c4324d9",
+          "byteSize": 2382
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAgCdASoQAB0APxFysFAsJqSisAgBgCIJaQAAeyAA/u98xh6W/8YKAAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAgCdASoQAB0APxFysFAsJqSisAgBgCIJaQAAeyAA/u98xh6XB0hsOAA="
     },
     {
       "captureId": "switch-account--light--400",
@@ -3688,37 +3624,37 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "959c516a892c06be7bdd04ead60d2da37010ed4a36eec2e10995225566d9c282",
+      "masterSha256": "bbe11e175a8d26af95fd9a92342667a3800ca48ebf912fad19bb26f375d84c32",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/switch-account--light--400.png",
-          "sha256": "959c516a892c06be7bdd04ead60d2da37010ed4a36eec2e10995225566d9c282",
-          "byteSize": 12052
+          "sha256": "bbe11e175a8d26af95fd9a92342667a3800ca48ebf912fad19bb26f375d84c32",
+          "byteSize": 11928
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/switch-account--light--400.webp",
-          "sha256": "017035ac9deeef1f97134aa497c49dc784c734d2039356c4f1d217e912b6e4ab",
-          "byteSize": 4114
+          "sha256": "a7312dfd51db4c9227cf7617f928855859bce7adbf8aa5f45a084010c84ccfc2",
+          "byteSize": 4108
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/switch-account--light--400.avif",
-          "sha256": "97275e13ee225c7104630c38413d69dc32ede8f199f6578ff7b483a77644a2a8",
-          "byteSize": 2402
+          "sha256": "63dd3cc106b6c1d69bc5fc35aeb26798b53bcbc1f17c37dc90e42168b7da4e3d",
+          "byteSize": 2398
         }
       ],
       "blurPlaceholder": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAAAwAwCdASoQAB0APxFysFAsJqSisAgBgCIJaQAAYf+xtywAAP7tebrhm4vDgAAA"
@@ -3750,40 +3686,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
-      "masterSha256": "a7866417e0f9e82e6892c5de7f939c36c2ddd1c2ab3cdcd773ba8974c7a6a509",
+      "masterSha256": "a60e3b776a0b879e492f52eaa3d994442eac4089628f77c20da3956f25c3b21a",
       "derivatives": [
         {
           "format": "png",
           "width": 360,
           "height": 720,
           "path": "captures/theme-settings--dark--360.png",
-          "sha256": "a7866417e0f9e82e6892c5de7f939c36c2ddd1c2ab3cdcd773ba8974c7a6a509",
-          "byteSize": 58230
+          "sha256": "a60e3b776a0b879e492f52eaa3d994442eac4089628f77c20da3956f25c3b21a",
+          "byteSize": 54145
         },
         {
           "format": "webp",
           "width": 360,
           "height": 720,
           "path": "captures/theme-settings--dark--360.webp",
-          "sha256": "a8ccacacc7969b31e15c89041c93b7d3766da78c25fa7aa50a55cbe896362423",
-          "byteSize": 13418
+          "sha256": "d40df08eaf7c9bc8eab75c2e1c6625e6e739d99f3e6ef6df39edb572efadc7d6",
+          "byteSize": 13116
         },
         {
           "format": "avif",
           "width": 360,
           "height": 720,
           "path": "captures/theme-settings--dark--360.avif",
-          "sha256": "527a95bc62921f239ebac824f19eeaeec14710b541b36214c2f6dfa118d31a98",
-          "byteSize": 7546
+          "sha256": "ec47be793fc5060959ac395ad1261bde878c4dfd680da39177eb4072b3330d9e",
+          "byteSize": 7597
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAwCdASoQACAAPxFysVAsJqSisAgBgCIJYgABHuvklPruBZ3oGaoAAP77aT3kH8vuCXnKExxvtC9mMXR9smPNuPLBChLKeieOU6PfT6/ubPQ+lBk0OTIv1sAAAA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACwAwCdASoQACAAPxF0sVCsJqSisAgBgCIJYgABHuoJ2Vv1ozvK4AD++u1+l7lwtInstPZH+8dVgMI26u0o6lH24RmSrhU9a1Zd+6qo/UEI9zZ6LGwIqTQ52KRg8wAA"
     },
     {
       "captureId": "theme-settings--dark--400",
@@ -3812,40 +3748,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "f9efe71cc36211b43112addf7bb104e5dc92896fa9539172c2e988ddd63b9c74",
+      "masterSha256": "6f2430d1c3e109ee439a4c1a7a8db9dfcc73c7acdfc929a6d347240bfc751944",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/theme-settings--dark--400.png",
-          "sha256": "f9efe71cc36211b43112addf7bb104e5dc92896fa9539172c2e988ddd63b9c74",
-          "byteSize": 58594
+          "sha256": "6f2430d1c3e109ee439a4c1a7a8db9dfcc73c7acdfc929a6d347240bfc751944",
+          "byteSize": 54457
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/theme-settings--dark--400.webp",
-          "sha256": "21a419a397f32e9ba15881a0e6a974d2769e615964890c6edb312a6ebd288919",
-          "byteSize": 13424
+          "sha256": "dfa1696ddecc571b82ffe11a8ff8ad677026a28ffc4cb1705f16ae9e82e470c3",
+          "byteSize": 13126
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/theme-settings--dark--400.avif",
-          "sha256": "e2955314e5dea5710a6eaea14bc725fde9c488f081eb08b6a25720a3aa740761",
-          "byteSize": 7612
+          "sha256": "a28116c9d3d16870e861a413efe3480e8bfce5854394deecd6e97c181f64ce09",
+          "byteSize": 7495
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACQAwCdASoQAB0APxF8tFGsKCUisAgBgCIJQAAj3SQR37J168QwAP76XizmY9C05wgpRObUT92lVmuJ2aOxj1Ijvi+uY9UkJ9/AAX6c6bl1uspEFpPsAAAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACwAwCdASoQAB0APxF6tFAsKCUisAgBgCIJQAAj3SEdAkEhd+KLmAD++2hxBTXRTfMXT3Uf9zpq5qd0yIEH636b74ow51OYM7gdPwm7+7DLL9EbRTrA+gAA"
     },
     {
       "captureId": "theme-settings--light--400",
@@ -3874,40 +3810,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "9f25f48500dbfc413d6b71ffb5d63a3d436f0ee94a38a66d75c8e4eece702435",
+      "masterSha256": "e28b135e9f99694673f144507a2410b12b65d7182a4c761be327af9506de5e8d",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/theme-settings--light--400.png",
-          "sha256": "9f25f48500dbfc413d6b71ffb5d63a3d436f0ee94a38a66d75c8e4eece702435",
-          "byteSize": 54246
+          "sha256": "e28b135e9f99694673f144507a2410b12b65d7182a4c761be327af9506de5e8d",
+          "byteSize": 54211
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/theme-settings--light--400.webp",
-          "sha256": "2aaa2cfe4f86f174e057d8743a7fda5836d6d61031fbf7b2db746b8331bac378",
-          "byteSize": 13590
+          "sha256": "52526d63152b5bdba4351d306e94c18d7afcab7c46ffa703dea03fb07e1f6c6b",
+          "byteSize": 13382
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/theme-settings--light--400.avif",
-          "sha256": "1597a7179bc5201ec80c7aa51ec7e42cc20c9e9840ec969d3d5c798d445283e1",
-          "byteSize": 7920
+          "sha256": "e5e1724b657863f61fbc207a8b5a05028dd8829f897a1591ff0f95a24ff2243e",
+          "byteSize": 7821
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAwCdASoQAB0APxF0tFAsJyUisAgBgCIJQBlABDjkvTFAm2HY4qZEAP7tPvB1ofIYjfLXDnGG92evnixlTH1/i7YEGTuLlCRmOrzbow3H21HAAAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAwCdASoQAB0APxF8tFGsKCUisAgBgCIJQBlABDlunCsgpyeBkoAA/u0+8HWh8hkveoEW81ot3hzovxL8k74URp1Ef88xbilpLyqmuckwtypgAAA="
     },
     {
       "captureId": "tx-submitted--dark--400",
@@ -3935,40 +3871,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "27a77d6030cbd059ce4eeb97ad5f4304d7a9aae7115316ab7cf61c812247d01e",
+      "masterSha256": "5daacc2d714af99f50e319fdf4a3b4048c3bd73bb4010f91e649d0fabc828494",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/tx-submitted--dark--400.png",
-          "sha256": "27a77d6030cbd059ce4eeb97ad5f4304d7a9aae7115316ab7cf61c812247d01e",
-          "byteSize": 43388
+          "sha256": "5daacc2d714af99f50e319fdf4a3b4048c3bd73bb4010f91e649d0fabc828494",
+          "byteSize": 40309
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/tx-submitted--dark--400.webp",
-          "sha256": "567b0ea759a4185c5c3506cad3eda20588465a7c69581de02a4c8e8b1204a2f1",
-          "byteSize": 11386
+          "sha256": "5baa44dad29284f85fd4d8404b4953c0d885f2057bd83065730a6f2363f17c12",
+          "byteSize": 11552
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/tx-submitted--dark--400.avif",
-          "sha256": "2ab906f232a0281b3a0f7bc7a5ffeb2a4918eedc3a0c72578fc8d1daf8f2d3cf",
-          "byteSize": 6462
+          "sha256": "1e05f3e56be26eab27dff9e3b5f40cae0b58545a127a446e18f31f5b762d4cf1",
+          "byteSize": 6489
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAwCdASoQAB0APxF2sVAsJ6SisAgBgCIJYwDA3CzVl4TOAP7u3b2tDx2Ev28/Ap8q/OhW6hIneB6vx/sfXUVM2rD/f70cT7GnZJ7UBuAAAA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAwAgCdASoQAB0ABABoJYwCw7EO+kuoTAXHgAD+9CbkM7IqNd2EDZHdOC/KIZ9JmFye6rqxyX1ix+npd8owm+E6S28FQCOIEAAAAA=="
     },
     {
       "captureId": "tx-submitted--light--400",
@@ -3996,40 +3932,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "7d8b18fd87e7ff9ebca41c84e1b948f45abe74e8c807377bdbd43d7bb362e444",
+      "masterSha256": "2d30b9c2600401a1dce18aff3808f9e81ae46ca381be88b94942fbc7c80f1a19",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/tx-submitted--light--400.png",
-          "sha256": "7d8b18fd87e7ff9ebca41c84e1b948f45abe74e8c807377bdbd43d7bb362e444",
-          "byteSize": 35880
+          "sha256": "2d30b9c2600401a1dce18aff3808f9e81ae46ca381be88b94942fbc7c80f1a19",
+          "byteSize": 35917
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/tx-submitted--light--400.webp",
-          "sha256": "42f76a2775806dd76d32b98f90232825c93cf7e573bae73ee190796cfceb50bc",
-          "byteSize": 11224
+          "sha256": "24413c7056b8d3ab2a0e0767afe2c1d9e43c97bd3d9eac5adedd30fbe43b3bee",
+          "byteSize": 11476
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/tx-submitted--light--400.avif",
-          "sha256": "ac722a0ddef83ce7641801e72493d1717a1cef703d6259c734a77e2c2a865774",
-          "byteSize": 6370
+          "sha256": "e0e14fee122dd361e8d5c91892251e228ea879bd8ca6407023bbacb4e94e51dc",
+          "byteSize": 6516
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAABwAwCdASoQAB0APxFyslAsJqSisAgBgCIJQBhQBk9c/TQZ+gAA/u9I3nKg/9Ahx9yOjwT8wzyaeEy64xl67mJ2c34S90ySAAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAgCdASoQAB0ALtGIxGIkLCwsDADQSxgFiF4APVqSgAD+8QSW/N7o0Q++3/zvCTvmsiNnob/XZFNrVMuJYgkD43JadRdAmlyKIEAA"
     },
     {
       "captureId": "universal-pay--dark--360",
@@ -4057,40 +3993,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
-      "masterSha256": "4444afd43f137ede537c3dd75d2895d33fdd7da9f3bd18fd262dc3d09d64ee3c",
+      "masterSha256": "72ca174b38d4492d8ae5540419588a03b236f14e33c2cd2fe6c6a0297c23f9cc",
       "derivatives": [
         {
           "format": "png",
           "width": 360,
           "height": 720,
           "path": "captures/universal-pay--dark--360.png",
-          "sha256": "4444afd43f137ede537c3dd75d2895d33fdd7da9f3bd18fd262dc3d09d64ee3c",
-          "byteSize": 45527
+          "sha256": "72ca174b38d4492d8ae5540419588a03b236f14e33c2cd2fe6c6a0297c23f9cc",
+          "byteSize": 49124
         },
         {
           "format": "webp",
           "width": 360,
           "height": 720,
           "path": "captures/universal-pay--dark--360.webp",
-          "sha256": "2330d3e84e0ce83f20d40215feb557ba25aa431576111626012f35f9f55c3f0c",
-          "byteSize": 5440
+          "sha256": "ce75784df045f1010cfb4bfe921534ffb47e0b3e39a4be19cfb50e678bee5b91",
+          "byteSize": 6452
         },
         {
           "format": "avif",
           "width": 360,
           "height": 720,
           "path": "captures/universal-pay--dark--360.avif",
-          "sha256": "0cbe9e8e049e0d3719e57e44fb445785ee16a93176279f0d4543090cd8475125",
-          "byteSize": 3530
+          "sha256": "0d9c7ef2a1453696e05565db44d44eb3dec360191c2eb3f7a550316f9277674b",
+          "byteSize": 4063
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAgCdASoQACAAPxFysFAsJqSisAgBgCIJaQAAeyAA/u8J+asyz6a/OEAAAA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAgCdASoQACAAPxFwsFAsJiSjMAgBgCIJaQAAeyAA/u8JdOdrwtvG884QAA=="
     },
     {
       "captureId": "universal-pay--dark--400",
@@ -4118,40 +4054,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "26fae6a623a706071b9b1045be67ccca1ae517efbdfbbbde3c285220e35022d8",
+      "masterSha256": "f0cea58a1a916c28fa529ae3e2db64d299980e9a7d2db8bc3b585d4870ee0f4c",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/universal-pay--dark--400.png",
-          "sha256": "26fae6a623a706071b9b1045be67ccca1ae517efbdfbbbde3c285220e35022d8",
-          "byteSize": 47805
+          "sha256": "f0cea58a1a916c28fa529ae3e2db64d299980e9a7d2db8bc3b585d4870ee0f4c",
+          "byteSize": 51412
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/universal-pay--dark--400.webp",
-          "sha256": "dba3f9033987f06f830300b412c18807ebdcc9cacc26e8676ebf5a5adf01dcc7",
-          "byteSize": 5504
+          "sha256": "5492501e4ae67d3fc57cef5a466a229fdbc8e3e36b0b08fd12a30419f6ac1061",
+          "byteSize": 6542
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/universal-pay--dark--400.avif",
-          "sha256": "e243996d57afa6c07fab1ba72ffcf93aebee39d943561be4510010bb69321160",
-          "byteSize": 3600
+          "sha256": "01c41b1d65182323801713f6762a7a726a82b5ae9c9547657df6ef6c57a31d55",
+          "byteSize": 4068
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACwAgCdASoQAB0APxFysFAsJqSisAgBgCIJaQAAeyAA/u8y4j5R2vCeGS0YEAAA"
+      "blurPlaceholder": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAACwAgCdASoQAB0APxFysFAsJqSisAgBgCIJaQAAeyAA/u8yaXPSPBCikCjAgAAA"
     },
     {
       "captureId": "universal-pay--light--400",
@@ -4179,40 +4115,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "1ec2989eeeb977b16b23e3e56024aa7cef2de259e37b51f957b448e45e0407e6",
+      "masterSha256": "efa64266b5e42c30d2627b7536fd4bd4113bfb01392157fde7841095a679662b",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/universal-pay--light--400.png",
-          "sha256": "1ec2989eeeb977b16b23e3e56024aa7cef2de259e37b51f957b448e45e0407e6",
-          "byteSize": 33558
+          "sha256": "efa64266b5e42c30d2627b7536fd4bd4113bfb01392157fde7841095a679662b",
+          "byteSize": 37597
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/universal-pay--light--400.webp",
-          "sha256": "2e0be505dd8ddd0db0c6a764f21f42b6cf7fd1fd0c99f336d196cd6cba78955d",
-          "byteSize": 5254
+          "sha256": "1c030c0de34daec4962aba6cd8d5c929dcb0ed5c66c00e8679c5e68c627015a5",
+          "byteSize": 6340
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/universal-pay--light--400.avif",
-          "sha256": "f6ba6dbe4f8c18da556c30190de1fda09c0511c9b9ede2e208329833f4167640",
-          "byteSize": 3311
+          "sha256": "15ecea8b8b42758efd8f204e1c87aba2e99fb7db61cd92202382cd5c7111b049",
+          "byteSize": 3916
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAgCdASoQAB0APxFysFAsJqSisAgBgCIJaQAAeyAA/u+2t+A+EgKAAAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAACwAgCdASoQAB0APxFysFAsJqSisAgBgCIJaQAAeyAA/u+vRqgkSAoAAAA="
     },
     {
       "captureId": "universal-request--dark--360",
@@ -4240,40 +4176,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
-      "masterSha256": "15583310e96195f21212b1b539db1d86bb9be33d72afcda14f150d46d862d507",
+      "masterSha256": "ae6e90ee921e71f65889f8eaf8ca921feb8c07f3c528cb84e8b5c251f20320f0",
       "derivatives": [
         {
           "format": "png",
           "width": 360,
           "height": 720,
           "path": "captures/universal-request--dark--360.png",
-          "sha256": "15583310e96195f21212b1b539db1d86bb9be33d72afcda14f150d46d862d507",
-          "byteSize": 70272
+          "sha256": "ae6e90ee921e71f65889f8eaf8ca921feb8c07f3c528cb84e8b5c251f20320f0",
+          "byteSize": 43675
         },
         {
           "format": "webp",
           "width": 360,
           "height": 720,
           "path": "captures/universal-request--dark--360.webp",
-          "sha256": "a471cb5154431037fa9e4789d33790101804ee3dda44f9c7053bd0c6ffa840f3",
-          "byteSize": 10080
+          "sha256": "8b65a35bf8d3b91ab9bdac8102753b5f5864d2ad6b416ff2f06331b00207f02b",
+          "byteSize": 7458
         },
         {
           "format": "avif",
           "width": 360,
           "height": 720,
           "path": "captures/universal-request--dark--360.avif",
-          "sha256": "b595badda67db77ceaa73e98d9244169005e1448dcede15b1e0b0cdce655033c",
-          "byteSize": 5961
+          "sha256": "3b96cfa456dab064dceccddc70e3172839dc3e2bc5665d0951664c12f332015d",
+          "byteSize": 4800
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAwCdASoQACAAPxFysFAsJqSisAgBgCIJZwBTBA/4DxaTRfIeFyAAAP7ox++SS7mmvVni6YgEqU+KqWtHM/gvqMcRPkSIXrbif6eKAupgAA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAwCdASoQACAAPxF0sVAsJySisAgBgCIJZwBTBA/4FA1EcVuAAP7vMml6a4Na33gp0j4rZFuoBrRGA00166wTwiIAAA=="
     },
     {
       "captureId": "universal-request--dark--400",
@@ -4301,40 +4237,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "792d15a846cf1a355de757813f1a6cc41810aad12c3db8bc26bbedcf4def17e4",
+      "masterSha256": "58cbfeb5c2cac112874cc51588152d1d332c882340a4af13686456645dfa574a",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/universal-request--dark--400.png",
-          "sha256": "792d15a846cf1a355de757813f1a6cc41810aad12c3db8bc26bbedcf4def17e4",
-          "byteSize": 74088
+          "sha256": "58cbfeb5c2cac112874cc51588152d1d332c882340a4af13686456645dfa574a",
+          "byteSize": 45564
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/universal-request--dark--400.webp",
-          "sha256": "2a0d735b615b96d512c031a1f8eaf5190cfbb5a3042d1dcfe0654f663b45853b",
-          "byteSize": 10198
+          "sha256": "c6dfffce48b8b08199dc2ae962cd7b131bfc2d7827ee25fff6b25e8f2b45cc41",
+          "byteSize": 7550
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/universal-request--dark--400.avif",
-          "sha256": "e8fbe355c90172e21b18b2a3a9f94a810e3b5e4a590e4beaeffb13deb1d934f5",
-          "byteSize": 6020
+          "sha256": "7cfcc7a1d5cd04ab776a781ff251f7d3ce826363911cde4c733f57bee9019fdd",
+          "byteSize": 4810
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACQAwCdASoQAB0APxF0sVCsJqSisAgBgCIJZwBUfoebPo0VO/wAAP7owkmTdSF39vZI8lXWpAlapE3CMuAsuk6KQAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAABQAwCdASoQAB0APxF0sFAsJySisAgBgCIJZwBTAAohCIiMAAD+7zI9OUnu4jobBej6Gx1T7emwAAAA"
     },
     {
       "captureId": "universal-request--light--400",
@@ -4362,40 +4298,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "b169bf14f910fd689aef5e1447dd8f11c09ad3c7544bde5e0ceedbc200dda035",
+      "masterSha256": "d5218d02037a73e5ad01a1a7559f3cb8c148396801ee69e0b40c961f329b6815",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/universal-request--light--400.png",
-          "sha256": "b169bf14f910fd689aef5e1447dd8f11c09ad3c7544bde5e0ceedbc200dda035",
-          "byteSize": 56743
+          "sha256": "d5218d02037a73e5ad01a1a7559f3cb8c148396801ee69e0b40c961f329b6815",
+          "byteSize": 24638
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/universal-request--light--400.webp",
-          "sha256": "36ed06d273a32655d16ca085e386c1f6686f4399a3af350cb6e51fdd970d1950",
-          "byteSize": 10052
+          "sha256": "a1d3db37d418368d69a80d2fc0c8ff988366a5aac38f6cdbcdb9a8ca2bec8282",
+          "byteSize": 7316
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/universal-request--light--400.avif",
-          "sha256": "6f401509435f03fa8e5e82618bb8e343f5aa0c85089ff7cfa2661ae4516077e7",
-          "byteSize": 5956
+          "sha256": "092384ffd628913b6cc9a0e5a622efe0f0b13515d0be2eac608a379f9de77b70",
+          "byteSize": 4605
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAAAQAwCdASoQAB0APxFysFAsJqSisAgBgCIJZwAAetFFnAAA/u+Od9LjRaErYD9/Cani7Y37JHQAAA=="
+      "blurPlaceholder": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAAAQAwCdASoQAB0APxF0sVCsJqSisAgBgCIJZwAAetFFnAAA/u+TZpng4bCofrTkGTz9NaqnIAA="
     },
     {
       "captureId": "welcome--dark--360",
@@ -4428,40 +4364,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 360,
       "intrinsicHeight": 720,
-      "masterSha256": "9930a2c7f5c0ff9e6846a9faefaac76dddbda6524c076c0c872394c6f6eab6bd",
+      "masterSha256": "219f34e74e0be23773d3ca6fbb6b0e756474bac802807ede3d69f723512e2531",
       "derivatives": [
         {
           "format": "png",
           "width": 360,
           "height": 720,
           "path": "captures/welcome--dark--360.png",
-          "sha256": "9930a2c7f5c0ff9e6846a9faefaac76dddbda6524c076c0c872394c6f6eab6bd",
-          "byteSize": 191648
+          "sha256": "219f34e74e0be23773d3ca6fbb6b0e756474bac802807ede3d69f723512e2531",
+          "byteSize": 190606
         },
         {
           "format": "webp",
           "width": 360,
           "height": 720,
           "path": "captures/welcome--dark--360.webp",
-          "sha256": "376b50ff168751042e58dd94310100c14b52def2ab65256dfc16a2c6d81c1792",
-          "byteSize": 26460
+          "sha256": "613f3bd14668a2bf07b554eee23d38a411f0a90e909863356c3d9d6e0a528074",
+          "byteSize": 26466
         },
         {
           "format": "avif",
           "width": 360,
           "height": 720,
           "path": "captures/welcome--dark--360.avif",
-          "sha256": "a3942ee71c70a92bd4c2e5f250489a5361b0e0192f111077c0b7dafeb73b8f77",
-          "byteSize": 13652
+          "sha256": "b188a6c1b942a58ab513cf620cf4fe46b6cf59bfda368cf1c3bd6f3957853ca8",
+          "byteSize": 13763
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoQACAAPxF4tFGsJyUisAgBgCIJYgCdIIjJWrR6MhVAhmaKAAD++RDxjI/JzkqHZcnrM4VDOE81p3NPMbjd0/K6oOhWO2Eaq4sCHxuH4CE0fx8gFI2m1WeTtsS92BRogAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAwBACdASoQACAAPxF6tFAsKCUisAgBgCIJYgCdIIjJWrTvIPU4wlUp3SwA/vrslNe4oK4Rk6rZWuXdPFOgG++rtQqwL7etcHRCYDIwj0EaY/dpjxznqm5TAo1xLQKNSc69EvdgUaIAAA=="
     },
     {
       "captureId": "welcome--dark--400",
@@ -4494,40 +4430,40 @@
         "method": "fixture-backed harness, public BIP-39 test vector, synthetic origin example-site.test",
         "result": "approved"
       },
-      "releaseId": "wallet-2.0.23",
-      "walletVersion": "2.0.23",
-      "walletSourceCommit": "28e0d467f48c1799b58417b0250c5a51ed3a214d",
-      "capabilitySnapshotSha256": "090ea4def5c2e9b63d3aae4f428fb2a0abd8f8209bfccd7e756d8e21971ca910",
+      "releaseId": "wallet-2.0.25",
+      "walletVersion": "2.0.25",
+      "walletSourceCommit": "8ccbbad8840850f00bc2b426d9dc59183b076f5f",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "intrinsicWidth": 400,
       "intrinsicHeight": 720,
-      "masterSha256": "12fc53f73e4214598792aa11478353cdf79ee6b68e882af589014552a80e351d",
+      "masterSha256": "eeb62a71cf51f2f60d2251cd07858306ad10d2fdcfd8d408ad2375c83a50deaf",
       "derivatives": [
         {
           "format": "png",
           "width": 400,
           "height": 720,
           "path": "captures/welcome--dark--400.png",
-          "sha256": "12fc53f73e4214598792aa11478353cdf79ee6b68e882af589014552a80e351d",
-          "byteSize": 208494
+          "sha256": "eeb62a71cf51f2f60d2251cd07858306ad10d2fdcfd8d408ad2375c83a50deaf",
+          "byteSize": 208129
         },
         {
           "format": "webp",
           "width": 400,
           "height": 720,
           "path": "captures/welcome--dark--400.webp",
-          "sha256": "ff0712eb6236a4dec8c51b3dcf75317b1aeafd89452c2a40af299156759302de",
-          "byteSize": 27754
+          "sha256": "6bc09804683521069e4e299b31f4abb2dddfba32260eaca29a97c56789dffa2d",
+          "byteSize": 28044
         },
         {
           "format": "avif",
           "width": 400,
           "height": 720,
           "path": "captures/welcome--dark--400.avif",
-          "sha256": "4a62cba24da0d343a68c1dd4bb26d4105c2918fd76da44b909a9ea83cd1aabe9",
-          "byteSize": 14297
+          "sha256": "ac2acba47bfefde8d44543ee0b4226e7b85864bc61f60b917600aec43798395c",
+          "byteSize": 14454
         }
       ],
-      "blurPlaceholder": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwBACdASoQAB0APxF2sVAsJ6SisAgBgCIJYgCdH8GJ/gu9ygptPFNYZgAA/vrslNeX7kpZle7Tex6LzF8PVtkZJtFWN/Dbg47WirkoiH/3cNDBknWxW5EVqjYSMVCGYXe104fhG7YeJE4gAAA="
+      "blurPlaceholder": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQBACdASoQAB0APxF4tFGsJyUisAgBgCIJQBOiP/wXf2Nn24xfbCOrsAD++REPsV9WHPGHcrJnr4nYvr+H0p4b6VWG4TkIHVl8Y6wqyNzFpYRm+i3wXZj+7cW+68hY4lG8o4TcNT6AAA=="
     }
   ]
 }

@@ -1,4 +1,7 @@
 {
+  "watch_only_address_xpub": {
+    "message": "Lecture seule (adresse ou xpub)"
+  },
   "appName": {
     "message": "Universe Bitcoin Wallet"
   },
@@ -1257,7 +1260,7 @@
     "message": "Erreur inconnue"
   },
   "version": {
-    "message": "Version :"
+    "message": "Version"
   },
   "latest_version": {
     "message": "Dernière Version"

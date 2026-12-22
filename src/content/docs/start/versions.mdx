@@ -1,33 +1,28 @@
 ---
 title: Which version you are running
-description: Evidence-backed distinction between the live Universe Web Wallet (wallet.bitcoinuniverse.io), the live Chrome Web Store build (2.0.23), and the committed capability snapshot.
+description: Evidence-backed distinction between the live Universe Web Wallet (wallet.bitcoinuniverse.io), the live Chrome Web Store build (2.0.25), and the committed capability snapshot.
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: docs/STORE-LISTING.md, docs/PUBLIC-CAPABILITY-SUMMARY.json
 lifecycle: experimental
-lastVerified: 2026-12-20
+lastVerified: 2026-12-22
 ---
 
 import { Aside } from '@astrojs/starlight/components';
 import snapshot from '../../../../capability-snapshot.json';
 
-There are multiple wallet surfaces and version numbers in play. This page separates what is live
-for users today from what this site's Screen Atlas was captured against. For the complete
-cross-surface hub covering Web Wallet, Chrome Extension, and Shielded Wallet, also see
-[Universe Wallet on docs.bitcoinuniverse.io](https://docs.bitcoinuniverse.io/products/wallet/versions/).
+In the extension, open **Settings**, then **About**. The version is shown there.
 
-## Live surfaces and documented builds (verified 2026-12-20)
+## Live today
 
-| Surface / Track | Version / Release | Status | Where verified |
-| --- | --- | --- | --- |
-| **Universe Web Wallet** | Commit `682872d64caf` (2026-12-19) | **Live** (Bitcoin mainnet, no extension needed) | [wallet.bitcoinuniverse.io/release.json](https://wallet.bitcoinuniverse.io/release.json) |
-| **Universe Bitcoin Wallet (Chrome Web Store)** | **2.0.23** (published 2026-12-20) | **Live** on Chrome Web Store | Chrome Web Store item `fjalkkkbjffhgdoheannkodafhemfdba` |
-| **Screen Atlas and simulator on this site** | **{snapshot.walletVersion}** | Source build (`{snapshot.supportedProtocolCount}` of `{snapshot.protocolCount}` protocols authorized in committed baseline) | `bitcoinuniverseio/wallet` source |
+| Wallet | Version | Updated |
+| --- | --- | --- |
+| [Chrome extension](https://chromewebstore.google.com/detail/universe-bitcoin-wallet/fjalkkkbjffhgdoheannkodafhemfdba) | **2.0.25** | 22 December 2026 |
+| [Web Wallet](https://wallet.bitcoinuniverse.io/) | `3d78ba4f82ca` | 22 December 2026 |
 
 <Aside type="note" title="What this means for you">
-If you installed Universe Bitcoin Wallet from the Chrome Web Store, you are running **2.0.23** or
-later. The Screen Atlas and simulator show the {snapshot.walletVersion} source build, which can be
-ahead of the store, and every screen uses sample data. Where documentation and your installed wallet
-disagree, **your wallet is correct**. For a wallet on desktop or mobile without an extension, use
+If you installed Universe Bitcoin Wallet from the Chrome Web Store, you are running **2.0.25** or
+later. The Screen Atlas and simulator show {snapshot.walletVersion} with sample data. Where this site
+and your installed wallet disagree, **your wallet is correct**. For a wallet on desktop or mobile without an extension, use
 [Universe Web Wallet](https://wallet.bitcoinuniverse.io/).
 </Aside>
 
