@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "universe-practice-requests-v1",
+  "note": "Sample requests written for the Safety Lab. Ids match education-fixtures.json. Amounts are made up and always add up; scripts/validate-data.mjs checks both.",
+  "requests": [
+    {
+      "id": "ordinary-send",
+      "title": "A simple payment",
+      "ask": "You're sending 50,000 sats to a friend.",
+      "from": [{ "label": "Your wallet", "amount": 80000, "yours": true }],
+      "to": [
+        { "label": "Your friend", "amount": 50000 },
+        { "label": "Back to you", "amount": 29700, "yours": true }
+      ],
+      "fee": { "amount": 300, "usual": 300 },
+      "answer": "approve",
+      "why": "Your friend gets the right amount, the rest comes back to you and the fee is small."
+    },
+    {
+      "id": "unusually-high-fee",
+      "title": "A very high fee",
+      "ask": "You're sending 50,000 sats to a friend.",
+      "from": [{ "label": "Your wallet", "amount": 100000, "yours": true }],
+      "to": [
+        { "label": "Your friend", "amount": 50000 },
+        { "label": "Back to you", "amount": 8000, "yours": true }
+      ],
+      "fee": { "amount": 42000, "usual": 400, "flag": true },
+      "answer": "reject",
+      "why": "The fee is nearly as big as the payment. Reject it, choose a lower fee and send again."
+    },
+    {
+      "id": "multiple-outputs",
+      "title": "Paying two people at once",
+      "ask": "You're paying Ana 40,000 sats and Ben 30,000 sats.",
+      "from": [{ "label": "Your wallet", "amount": 100000, "yours": true }],
+      "to": [
+        { "label": "Ana", "amount": 40000 },
+        { "label": "Ben", "amount": 30000 },
+        { "label": "Back to you", "amount": 29500, "yours": true }
+      ],
+      "fee": { "amount": 500, "usual": 500 },
+      "answer": "approve",
+      "why": "One request can pay several people. Both amounts are right and the rest comes back to you."
+    },
+    {
+      "id": "unexpected-output",
+      "title": "A payment you did not ask for",
+      "ask": "A site asks you to pay 10,000 sats for a mint.",
+      "from": [{ "label": "Your wallet", "amount": 100000, "yours": true }],
+      "to": [
+        { "label": "The site", "amount": 10000 },
+        { "label": "Unknown address", "amount": 85000, "flag": true },
+        { "label": "Back to you", "amount": 4500, "yours": true }
+      ],
+      "fee": { "amount": 500, "usual": 500 },
+      "answer": "reject",
+      "why": "The site gets its 10,000, but another 85,000 goes to an address you don't know."
+    },
+    {
+      "id": "psbt-input-ownership",
+      "title": "Paying together with someone",
+      "ask": "You and a friend are splitting a 50,000 sat bill. You pay 30,000 and the fee.",
+      "from": [
+        { "label": "Your wallet", "amount": 30400, "yours": true },
+        { "label": "Your friend's wallet", "amount": 20000 }
+      ],
+      "to": [{ "label": "The shop", "amount": 50000 }],
+      "fee": { "amount": 400, "usual": 400 },
+      "answer": "approve",
+      "why": "Your part is 30,400, as agreed. You only approve your own money; your friend approves theirs."
+    },
+    {
+      "id": "change-address-ambiguity",
+      "title": "Money that does not come back",
+      "ask": "You're sending 50,000 sats to a friend.",
+      "from": [{ "label": "Your wallet", "amount": 80000, "yours": true }],
+      "to": [
+        { "label": "Your friend", "amount": 50000 },
+        { "label": "Unknown address", "amount": 29700, "flag": true }
+      ],
+      "fee": { "amount": 300, "usual": 300 },
+      "answer": "reject",
+      "why": "Your friend is paid, but the 29,700 left over should come back to you. Here a stranger gets it."
+    },
+    {
+      "id": "protected-output-rare-sat",
+      "title": "Sending a rare sat",
+      "ask": "You're sending a rare sat to a friend. It sits in a coin worth 10,000 sats.",
+      "from": [
+        { "label": "Your coin with the rare sat", "amount": 10000, "yours": true },
+        { "label": "Your wallet", "amount": 5000, "yours": true }
+      ],
+      "to": [
+        { "label": "Your friend, with the rare sat", "amount": 10000 },
+        { "label": "Back to you", "amount": 4600, "yours": true }
+      ],
+      "fee": { "amount": 400, "usual": 400 },
+      "answer": "approve",
+      "why": "The whole coin goes to your friend in one piece, and the fee is paid from your other money."
+    },
+    {
+      "id": "fail-closed-missing-data",
+      "title": "A request the wallet cannot read",
+      "ask": "A site asks you to approve something. The wallet can't read it.",
+      "from": [],
+      "to": [],
+      "fee": null,
+      "answer": "reject",
+      "why": "If the wallet can't show where your money goes, you can't check it. Reject it."
+    },
+    {
+      "id": "sighash-single-listing",
+      "title": "Listing something for sale",
+      "ask": "You're listing a collectible for 200,000 sats.",
+      "from": [{ "label": "Your collectible", "amount": null, "yours": true }],
+      "to": [{ "label": "You get paid", "amount": 20000, "yours": true, "flag": true }],
+      "fee": null,
+      "feeNote": "Paid by the buyer",
+      "answer": "reject",
+      "why": "You would get 20,000, not 200,000. Once you approve a listing, anyone can buy at that price."
+    }
+  ]
+}

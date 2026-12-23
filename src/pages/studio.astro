@@ -18,17 +18,11 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   description="Explore the generated provider contract, simulate every method, run the Compatibility Doctor, and download a working starter."
 >
   <p>
-    Everything here is generated from the wallet's real provider surface - {contract.methodCount}{' '}
-    methods, {contract.events.length} events, namespaces{' '}
-    <code>{contract.providerNamespaces.join(', ')}</code>. The default playground runs a fake
-    provider built from the contract: it reproduces shapes, events, and documented errors without
-    contacting any wallet or network.
+    Try the wallet's {contract.methodCount} methods with sample answers, then copy the code. Nothing
+    here connects to a wallet or a network.
   </p>
   <p>
-    This release authorizes {contract.releaseAuthorization.supportedProtocolCount} of{' '}
-    {contract.releaseAuthorization.protocolCount} protocols. The simulation reproduces those
-    refusals faithfully: methods whose protocol operation is unauthorized answer with the same
-    error the real wallet gives, so your unavailable states get built against the truth.
+    <a href={resolve('/developers/provider-api')}>Method reference</a>
   </p>
 
   <div
