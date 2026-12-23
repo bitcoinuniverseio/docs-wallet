@@ -4,7 +4,7 @@ description: The failures people actually hit, what each one means about your fu
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: docs/ROUTE-INVENTORY.md
 lifecycle: experimental
-lastVerified: 2026-09-01
+lastVerified: 2026-12-23
 ---
 
 import { Aside } from '@astrojs/starlight/components';
@@ -60,6 +60,16 @@ to wait, or, if you marked the transaction replaceable when you created it, to b
 using separate software. A transaction that is never mined is eventually dropped by nodes and the
 coins become spendable again, with no fixed timetable.
 </Aside>
+
+## A payment says Payment status unknown
+
+The wallet handed over your transaction, but the answer did not arrive. It may have been sent.
+
+1. Do not pay again yet.
+2. Choose **Check activity**, or look up the transaction ID shown on the screen.
+3. If it appears, you are done. If it does not appear, wait and check again before you prepare a new payment.
+
+**Not sent** is different. It means your bitcoin did not move, so it is safe to try again.
 
 ## Assets do not appear, but the balance does
 
