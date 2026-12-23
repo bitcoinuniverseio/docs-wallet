@@ -1903,6 +1903,27 @@ select:focus-visible {
   transform: translateY(-1px);
   box-shadow: 0 8px 22px rgba(194, 65, 12, 0.35);
 }
+/* A phone cannot install the extension, so there the web wallet leads.
+   It holds Bitcoin only, so the other coins and the store version step aside. */
+.u-btn--web {
+  display: none;
+}
+@media (max-width: 40rem) and (pointer: coarse) {
+  .u-hero--land .u-btn--store,
+  .u-hero--land .u-hero__store,
+  .u-hero--land .u-chainlogos li:not(:first-child) {
+    display: none;
+  }
+  .u-hero--land .u-btn--web {
+    display: inline-flex;
+    min-block-size: 3rem;
+    padding-inline: 1.4rem;
+    font-size: 1.05rem;
+    background: #c2410c;
+    border-color: #c2410c;
+    color: #ffffff;
+  }
+}
 .u-chainlogos {
   list-style: none;
   display: flex;
@@ -1936,6 +1957,11 @@ select:focus-visible {
 .site-title img {
   border-radius: 22%;
   box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16);
+}
+@media (max-width: 22rem) {
+  .site-title {
+    font-size: 1rem;
+  }
 }
 .u-benefits {
   list-style: none;
