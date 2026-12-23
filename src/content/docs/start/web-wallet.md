@@ -4,7 +4,7 @@ description: The extension-free Universe Web Wallet and Universe Shielded Wallet
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: backend/shared/web-wallet/, frontend/web-wallet/
 lifecycle: experimental
-lastVerified: 2026-12-22
+lastVerified: 2026-12-23
 ---
 
 **Status:** early release. The web wallet runs at `wallet.bitcoinuniverse.io`, and Core links to it
@@ -64,8 +64,20 @@ On a computer the screens sit in a side rail. On a phone they sit in tabs at the
 If Universe cannot check one kind of asset, the wallet says so and offers Retry. A missing answer is
 never shown as a zero balance.
 
-The wallet locks after 15 minutes without use. A send only uses coins that Universe has checked
-carry no inscription, rune, or Atomicals asset.
+The wallet locks after 15 minutes without use.
+
+## Coins that are not checked yet
+
+A send uses coins that Universe has checked for inscriptions, runes and other assets. New coins wait
+for that check, and sometimes the check does not answer.
+
+You can still send. On **Send**, open **Use coins not checked yet** and choose the coins yourself.
+Nothing is chosen for you, and the last screen names each unchecked coin.
+
+An unchecked coin may hold something valuable, and sending it gives that away for good. Small coins
+often hold inscriptions. If you are not sure, wait for the check.
+
+## Signing for an app
 
 When an app asks you to sign a transaction that spends from the address holding your collectibles and
 tokens, the wallet warns you and lists every coin. Check that list before you approve.
