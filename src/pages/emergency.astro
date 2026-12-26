@@ -3,39 +3,26 @@
 // freshness markers. The service worker caches exactly these routes when the
 // reader asks; the offline banner reports the cache age.
 import snapshot from '../../capability-snapshot.json';
-import releases from '../data/releases.json';
 import BaseHead from '../layouts/BaseGuide.astro';
 import { resolve } from '../lib/nav';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const described = releases.releases.find((release) => release.id === `wallet-${snapshot.walletVersion}`);
 ---
 
 <BaseHead
   title="Emergency handbook"
   description="Suspected compromise, phishing, recovery boundaries, and transaction review - designed to work offline once saved."
 >
-  <h1>Emergency handbook</h1>
 
   <p class="u-offline-status" data-offline-status role="status">
-    Checking whether the emergency bundle is saved for offline use…
+    Checking whether this guide is saved on this device…
   </p>
 
   <p>
-    <button type="button" class="u-button" data-save-offline>Save emergency guide offline</button>
-    <button type="button" class="u-button" data-refresh-offline hidden>Refresh cached copy</button>
-    <button type="button" class="u-button" data-clear-offline hidden>Remove cached copy</button>
+    <button type="button" class="u-button" data-save-offline>Save for offline use</button>
+    <button type="button" class="u-button" data-refresh-offline hidden>Update saved copy</button>
+    <button type="button" class="u-button" data-clear-offline hidden>Remove saved copy</button>
   </p>
-
-  <div class="u-status not-content">
-    <h2>How old is this guidance?</h2>
-    <p>
-      Documentation snapshot: wallet <strong>{snapshot.walletVersion}</strong> (source tree, unpublished).
-      Stored release commit: {described?.sourceCommit ? <code>{described.sourceCommit.slice(0, 12)}</code> : 'not pinned'}.
-      When offline, this page shows the date the bundle was cached at the top of every cached page.
-      Old safety guidance must never pose as current: the banner is the difference.
-    </p>
-  </div>
 
   <h2>Printable checklists</h2>
 
@@ -76,7 +63,7 @@ const described = releases.releases.find((release) => release.id === `wallet-${s
     <h3>4 · Version identification</h3>
     <ol>
       <li>Settings → About shows your version.</li>
-      <li>Store build 1.0.13 (April 2025) differs from the documented {snapshot.walletVersion} source tree.</li>
+      <li>The Chrome Web Store version is 2.0.25 (22 December 2026). If yours is older, update it.</li>
       <li>Where this site and your wallet disagree, your wallet is correct.</li>
     </ol>
     <p><a href={resolve('/start/versions')}>Full guide</a></p>

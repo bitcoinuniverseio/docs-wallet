@@ -5,7 +5,7 @@
  * cache fallback: fresh guidance wins whenever the network answers, and the
  * cache exists so an outage or an emergency never leaves a reader stranded.
  * The emergency bundle is the one explicit, user-requested exception: its
- * routes are pre-fetched on demand (the Save emergency guide offline action)
+ * routes are pre-fetched on demand (the Save for offline use action)
  * and answered cache-first, because someone reading them offline cannot
  * tolerate a failed fetch.
  *
@@ -14,7 +14,7 @@
  * Nothing user-entered is ever serializable into this cache because nothing
  * user-entered is ever sent to this site.
  */
-const VERSION = 'universe-docs-sw-v1';
+const VERSION = 'universe-docs-sw-v2';
 const RUNTIME_CACHE = `${VERSION}-runtime`;
 const EMERGENCY_CACHE = 'universe-emergency-bundle';
 const BASE = new URL(self.registration.scope).pathname;
@@ -49,7 +49,16 @@ self.addEventListener('message', (event) => {
           try {
             // Cache API requires same-origin Request objects; the base is ours.
             const response = await fetch(new Request(route, { credentials: 'omit' }));
-            if (response.ok) await cache.put(route, response);
+            if (!response.ok) continue;
+            const page = await response.clone().text();
+            await cache.put(route, response);
+            // A saved page needs its own styles to be readable.
+            for (const [, href] of page.matchAll(/<link[^>]+href="([^"]+\.css)"/g)) {
+              const url = new URL(href, self.location.origin);
+              if (url.origin !== self.location.origin || (await cache.match(url.pathname))) continue;
+              const style = await fetch(url.pathname, { credentials: 'omit' });
+              if (style.ok) await cache.put(url.pathname, style);
+            }
           } catch {
             // A route that fails to fetch simply is not cached; the banner
             // reports what actually saved.
@@ -66,6 +75,7 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (event.request.method !== 'GET' || url.origin !== self.location.origin) return;
   if (!url.pathname.startsWith(BASE)) return;
+  if (url.pathname.startsWith(`${BASE}simulator/app/`)) return; // large, never cached
   if (url.search) return; // fresh, query-bearing requests go to the network
 
   // Pagefind assets: cache-first, they are content-addressed by the build.
@@ -113,7 +123,9 @@ self.addEventListener('fetch', (event) => {
         return response;
       } catch {
         const cache = await caches.open(RUNTIME_CACHE);
-        const hit = await cache.match(event.request);
+        const hit =
+          (await cache.match(event.request)) ??
+          (await (await caches.open(EMERGENCY_CACHE)).match(event.request, { ignoreVary: true }));
         if (hit) return hit;
         return new Response(
           '<!doctype html><html lang="en"><meta charset="utf-8"><title>Offline</title><body style="font-family:system-ui;max-width:40rem;margin:4rem auto;padding:0 1rem"><h1>You are offline</h1><p>This page was not saved for offline use. The emergency handbook saves explicitly from its page, so it is available even here.</p></body></html>',

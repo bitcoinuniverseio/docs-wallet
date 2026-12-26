@@ -39,68 +39,75 @@ if (existsSync(contractPath)) {
   }
 }
 
-// The store build's publication date is recorded in the wallet repository's
-// store listing and in this site's versions page. It predates the current
-// source tree by more than a year and carries no capability snapshot here.
+// The store build's version and update date are read from the public Chrome
+// Web Store listing (item fjalkkkbjffhgdoheannkodafhemfdba). Update STORE when
+// a new build goes live there.
+const STORE = { version: '2.0.25', publishedAt: '2026-12-22' };
+const chains = snapshot.chains.map((chain) => ({
+        chain: chain.id,
+        networks: chain.networks.map((network) => network.toLowerCase()),
+      }));
+
+// When the store serves the version this site documents, they are one release.
+// Listing it twice made the header call a published build "(source)".
+const documentedIsLive = STORE.version === snapshot.walletVersion;
+const protocolLimit = `${snapshot.supportedProtocolCount} of ${snapshot.protocolCount} protocols are authorized; every other protocol write fails closed.`;
+
+const documented = {
+  id: `wallet-${snapshot.walletVersion}`,
+  version: snapshot.walletVersion,
+  channel: documentedIsLive ? 'store' : 'source-development',
+  publicationStatus: documentedIsLive ? 'published' : 'unpublished',
+  publishedAt: documentedIsLive ? STORE.publishedAt : null,
+  sourceCommit,
+  capabilitySnapshotSha256: snapshotSha256,
+  chains,
+  documentationStatus: 'described',
+  knownLimitations: [
+    protocolLimit,
+    documentedIsLive
+      ? 'Screens in the atlas and simulator come from the same version, built from source.'
+      : 'Screens in the atlas and simulator come from this source tree, which can be ahead of the store build.',
+  ],
+  notes: documentedIsLive
+    ? 'The build on the Chrome Web Store, and the version every page here was checked against.'
+    : 'The source tree every page on this site was verified against. Its capture set, simulator, and provider contract all pin this version.',
+};
+
+const storeOnly = {
+  id: `wallet-${STORE.version}-store`,
+  version: STORE.version,
+  channel: 'store',
+  publicationStatus: 'published',
+  publishedAt: STORE.publishedAt,
+  sourceCommit: null,
+  capabilitySnapshotSha256: null,
+  chains,
+  documentationStatus: 'reference-only',
+  knownLimitations: [protocolLimit],
+  notes:
+    'The build on the Chrome Web Store. Where this documentation and that build disagree, the installed build is correct for you.',
+};
+
 const catalog = {
   schemaVersion: 'universe-doc-releases-v1',
   generatedAt: new Date().toISOString(),
-  defaultReleaseId: `wallet-${snapshot.walletVersion}`,
+  defaultReleaseId: documented.id,
   releases: [
+    ...(documentedIsLive ? [] : [storeOnly]),
+    documented,
     {
       id: 'wallet-1.0.13-store',
       version: '1.0.13',
       channel: 'store',
-      publicationStatus: 'published',
+      publicationStatus: 'superseded',
       publishedAt: '2025-04-15',
       sourceCommit: null,
       capabilitySnapshotSha256: null,
       chains: [{ chain: 'bitcoin', networks: ['mainnet'] }],
-      documentationStatus: 'reference-only',
-      knownLimitations: [
-        'Predates the current documentation by more than a year; screens described here may not exist in this build.',
-        'Predates Zcash support entirely.',
-        'Protocol authorization state is not verifiable from this site for this build.',
-      ],
-      notes:
-        'The build published to the Chrome Web Store in April 2025. Where this documentation and that build disagree, the installed build is correct for you.',
-    },
-    {
-      id: `wallet-${snapshot.walletVersion}`,
-      version: snapshot.walletVersion,
-      channel: 'source-development',
-      publicationStatus: 'unpublished',
-      publishedAt: null,
-      sourceCommit,
-      capabilitySnapshotSha256: snapshotSha256,
-      chains: snapshot.chains.map((chain) => ({
-        chain: chain.id,
-        networks: chain.networks.map((network) => network.toLowerCase()),
-      })),
-      documentationStatus: 'described',
-      knownLimitations: [
-        `This source tree authorizes ${snapshot.supportedProtocolCount} of ${snapshot.protocolCount} protocols; every write operation fails closed.`,
-        'Not submitted to the Chrome Web Store; no user has this build unless they built it from source.',
-      ],
-      notes:
-        'The source tree every page on this site was verified against. Its capture set, simulator, and provider contract all pin this version.',
-    },
-    {
-      id: 'wallet-qualification-candidate-2026-08',
-      version: snapshot.walletVersion,
-      channel: 'candidate',
-      publicationStatus: 'unpublished',
-      publishedAt: null,
-      sourceCommit: null,
-      capabilitySnapshotSha256: null,
-      chains: [{ chain: 'bitcoin', networks: ['mainnet'] }],
       documentationStatus: 'not-described',
-      knownLimitations: [
-        'A qualification campaign covering thirteen Zerdinals and ZRunes operations completed against one candidate commit, and that authorization was never published.',
-        'The candidate build is not documented on this site because no artifact users could install came from it.',
-      ],
-      notes:
-        'Recorded so the release history is honest: an authorizable artifact exists, and it has not been published.',
+      knownLimitations: ['Replaced on the Chrome Web Store by the 2.0 builds.'],
+      notes: 'The first store build, kept so the release history is complete.',
     },
   ],
 };

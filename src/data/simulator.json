@@ -1,10 +1,10 @@
 {
   "schemaVersion": "universe-docs-simulator-imported-v1",
-  "importedAt": "2026-09-14T18:51:41.535Z",
-  "walletVersion": "1.7.5.8",
-  "walletSourceCommit": "85ec7b70dd810472efd3602215b2ebf12354aa08",
+  "importedAt": "2026-12-22T21:56:48.717Z",
+  "walletVersion": "2.0.25",
+  "walletSourceCommit": "5e8bde54993380d8475bf9b16eb40d03780964f5",
   "artifactPath": "simulator/app/",
-  "entrySha256": "29daff05e369c2c6c4df8172eca2bd82b4daad91b98ed0f8d3f40996048b6d93",
+  "entrySha256": "7c4869f95b45c887979734b977767fa74be6b19867d627c7890d9b77d6383a73",
   "isolation": {
     "offlineByConstruction": true,
     "noExtensionApis": true,
@@ -98,7 +98,7 @@
     {
       "id": "unavailable-operation",
       "title": "Unavailable operation",
-      "description": "The fail-closed send screen in a build that cannot send.",
+      "description": "What Send shows while sending is switched off.",
       "route": "wallet/tx/create",
       "workflow": "send",
       "consumers": [

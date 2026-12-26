@@ -121,6 +121,18 @@ function sha256(buffer) {
   return createHash('sha256').update(buffer).digest('hex');
 }
 
+// The wallet's visual tests paint changing regions solid magenta before they
+// compare. That is right for a test and wrong for a reader, so a picture that
+// carries the paint is never published.
+async function carriesTestPaint(png) {
+  const { data } = await sharp(png).removeAlpha().raw().toBuffer({ resolveWithObject: true });
+  let painted = 0;
+  for (let i = 0; i < data.length; i += 3) {
+    if (data[i] > 250 && data[i + 1] < 5 && data[i + 2] > 250) painted += 1;
+  }
+  return painted > 400;
+}
+
 rmSync(outDir, { recursive: true, force: true });
 mkdirSync(outDir, { recursive: true });
 mkdirSync(path.join(root, 'src', 'data'), { recursive: true });
@@ -131,6 +143,10 @@ const imported = [];
 for (const capture of manifest.captures) {
   const master = readFileSync(path.join(exportDir, capture.screenshot));
   const base = capture.captureId;
+  if (await carriesTestPaint(master)) {
+    process.stdout.write(`  ${base} skipped: it shows test paint\n`);
+    continue;
+  }
   const image = sharp(master);
   const metadata = await image.metadata();
 

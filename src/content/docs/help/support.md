@@ -4,7 +4,7 @@ description: Where to ask a question, where to report a security issue, what to 
 sourceRepo: bitcoinuniverseio/docs-wallet
 sourcePath: .
 lifecycle: experimental
-lastVerified: 2026-09-01
+lastVerified: 2026-12-06
 ---
 
 :::danger[Read this before contacting anyone]
@@ -50,8 +50,10 @@ Include:
 - what you expected and what happened;
 - a transaction id, if there is one. Transaction ids are public and safe to share.
 
-Never include your recovery phrase, a private key, a screenshot showing either, or a screenshot of a
-balance you would rather not publish.
+Never include your recovery phrase, a private key, a BIP-39 passphrase, a wallet or backup password, an
+encrypted backup `.json` file, a screenshot showing any of these, or a screenshot of a balance you would
+rather not publish. In the Web Wallet, use **Settings -> Download non-secret diagnostics** to export a
+safe JSON summary containing only release, network, and connection counts.
 
 ## Security vulnerabilities
 

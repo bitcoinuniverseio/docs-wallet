@@ -1,28 +1,101 @@
-.universe-empty-state {
-  align-self: center;
-  display: flex;
-  flex-direction: column;
+html body .u5-page.labels-page {
+  width: 100%;
+  margin: 0 auto;
+}
+html body .labels-iconbtn {
+  width: 44px;
+  height: 44px;
+}
+html body .labels-empty {
+  padding-top: 64px;
+}
+html body .labels-empty .universe-button {
+  width: 100%;
+  max-width: 280px;
+  margin-top: 14px;
+}
+html body .labels-search {
+  position: relative;
+  display: block;
+}
+html body .labels-search > svg {
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  z-index: 1;
+  color: var(--u3-dim);
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+html body .labels-search input {
+  padding-left: 40px !important;
+  padding-right: 44px !important;
+}
+html body .labels-search__clear,
+html body .labels-rowbtn {
+  display: inline-flex;
+  flex: none;
   align-items: center;
   justify-content: center;
-  gap: var(--u-space-3);
-  width: min(100%, 480px);
-  max-width: 100%;
-  min-height: 156px;
-  padding: var(--u-space-6) var(--u-space-4);
-  box-sizing: border-box;
-  text-align: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--u3-dim);
+  cursor: pointer;
 }
-.universe-empty-state--compact {
-  min-height: 96px;
-  padding: var(--u-space-4) var(--u-space-3);
+html body .labels-search__clear:hover,
+html body .labels-rowbtn:hover {
+  background: var(--u5-out-bg);
+  color: var(--u3-text);
 }
-.universe-empty-state__icon {
+html body .labels-search__clear:focus-visible,
+html body .labels-rowbtn:focus-visible {
+  outline: 2px solid var(--u3-orange);
+  outline-offset: -2px;
+}
+html body .labels-search__clear {
+  position: absolute;
+  top: 50%;
+  right: 2px;
+  z-index: 1;
+  transform: translateY(-50%);
+}
+html body .labels-rowbtn--danger {
+  background: var(--u5-out-bg);
+  color: var(--u3-red, var(--u3-text));
+}
+html body .labels-page .u5-row {
+  gap: 6px;
+  padding-right: 6px;
+}
+html body .labels-page .u5-row > .u5-row__text {
+  margin-left: 6px;
+}
+html body .labels-quiet,
+html body .labels-link {
   display: inline-flex;
   align-items: center;
+  align-self: center;
   justify-content: center;
-  width: 40px;
-  height: 40px;
-  border-radius: var(--u-radius-md);
-  background: var(--u-surface-2);
-  color: var(--u-text-dim);
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--u3-dim);
+  font: 600 13px/1 var(--u3-font);
+  cursor: pointer;
+}
+html body .labels-quiet:hover,
+html body .labels-link:hover {
+  color: var(--u3-text);
+}
+html body .labels-quiet:focus-visible,
+html body .labels-link:focus-visible {
+  outline: 2px solid var(--u3-orange);
+  outline-offset: 2px;
 }

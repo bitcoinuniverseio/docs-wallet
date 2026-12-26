@@ -34,7 +34,7 @@ recovery phrase to be given to anyone. See [Phishing and impostors](/docs-wallet
 ## The defences in the product
 
 **Password and auto-lock.** The wallet locks itself after your chosen idle time, from 30 seconds to 4
-hours. The default is 30 minutes, and the lock-time screen recommends 5 minutes. Lock Immediately sits
+hours. The default is 30 minutes, and the lock-time screen recommends 5 minutes. **Lock now** sits
 at the bottom of Settings.
 
 **Approval on everything.** No connected site can spend or sign without a request you read and accept.

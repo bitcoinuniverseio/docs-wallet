@@ -6,64 +6,63 @@ lastUpdated: false
 pagefind: false
 provenance: false
 hideTitle: true
+tableOfContents: false
 ---
 
 import snapshot from '../../../capability-snapshot.json';
 import journeysData from '../../data/journeys.json';
-import ProductShot from '../../components/shots/ProductShot.astro';
 import TaskLauncher from '../../components/TaskLauncher.astro';
 import AudienceSwitch from '../../components/AudienceSwitch.astro';
 import EmergencyAction from '../../components/EmergencyAction.astro';
-import ChainBadge from '../../components/badges/ChainBadge.astro';
-import ReleaseBadge from '../../components/badges/ReleaseBadge.astro';
 import { resolve } from '../../lib/nav';
 
-<div class="u-hero not-content">
+<div class="u-hero u-hero--land not-content">
   <div>
-    <h1>A wallet you can read before you sign it</h1>
-    <p>
-      Universe Wallet is a self-custody browser extension for Bitcoin, Dogecoin, Zcash, and Fractal
-      Bitcoin. It keeps coins that carry digital artifacts out of ordinary payments, and it puts a
-      plain-language account of what you are about to authorize in front of every signature.
-    </p>
+    <h1>Bitcoin, safely in your browser</h1>
+    <p class="u-hero__lead">Your keys. Plain approvals. Collectibles kept safe.</p>
     <div class="u-actions">
-      <a class="u-btn u-btn--primary" href={resolve('/start/what-this-is')}>Start here</a>
-      <a class="u-btn" href={resolve('/start/versions')}>Detect my wallet version</a>
-      <a class="u-btn" href={resolve('/journeys/')}>Guided journeys</a>
+      <a class="u-btn u-btn--primary u-btn--store" href="https://chromewebstore.google.com/detail/universe-bitcoin-wallet/fjalkkkbjffhgdoheannkodafhemfdba" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Add to Chrome</span></a>
+      <a class="u-btn u-btn--web" href="https://wallet.bitcoinuniverse.io/" rel="noopener">Open web wallet</a>
+      <a class="u-btn" href={resolve('/simulator/')}>Try the demo</a>
     </div>
-    <div class="u-hero__context not-content">
-      <ReleaseBadge releaseId={`wallet-${snapshot.walletVersion}`} />
-      <span class="u-hero__chains">
-        <ChainBadge chain="bitcoin" />
-        <ChainBadge chain="dogecoin" />
-        <ChainBadge chain="zcash" />
-      </span>
-      <span class="u-hero__context-note">{`${snapshot.supportedProtocolCount} of ${snapshot.protocolCount} protocols authorize operations in the documented source tree. Every write action fails closed.`}</span>
-    </div>
+    <ul class="u-chainlogos" aria-label="Supported chains">
+      <li><img src={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/chains/bitcoin.svg`} alt="" width="28" height="28" />Bitcoin</li>
+      <li><img src={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/chains/dogecoin.svg`} alt="" width="28" height="28" />Dogecoin</li>
+      <li><img src={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/chains/zcash.svg`} alt="" width="28" height="28" />Zcash</li>
+      <li><img src={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/chains/fractal.svg`} alt="" width="28" height="28" />Fractal</li>
+    </ul>
+    <p class="u-hero__fine">Free · No account<span class="u-hero__store"> · Store version 2.0.25 · <a href={resolve('/start/versions')}>Check my version</a></span></p>
   </div>
   <div>
-    <ProductShot captureId="home-populated--dark--400" compact />
+    <figure class="u-hero__device">
+      <img src={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/landing/home-dark.png`} alt="Universe Wallet home screen with a sample balance of 0.01234567 BTC and one collectible" width="400" height="720" />
+    </figure>
+    <p class="u-hero__sample"><span class="u-badge u-badge--caution">Sample data</span></p>
   </div>
 </div>
 
-<div class="u-status not-content">
-  <h2>Read this before you trust anything else on this site</h2>
-  <p>
-    The build published on the Chrome Web Store is <b>1.0.13, from 15 April 2025</b>. This
-    documentation is written against the <b>{snapshot.walletVersion}</b> source tree, which has not
-    been submitted or published. If you installed from the store, you are running the older build,
-    and screens described here may not exist in it.
-  </p>
-  <p>
-    In {snapshot.walletVersion} as committed, <b>{snapshot.supportedProtocolCount} of {snapshot.protocolCount} protocols</b>{' '}
-    authorize any operation. Nothing on this site should be read as a promise that a protocol action
-    will work in your build. The screen in your own wallet is the answer.
-  </p>
-  <p>
-    <a href={resolve('/start/versions')}>The full version and release position</a> ·
-    <a href={resolve('/reference/release-notes')}>Release notes</a>
-  </p>
-</div>
+<ul class="u-benefits not-content">
+  <li>
+    <span class="u-benefits__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
+    <b>See what you sign</b>
+    <span>Every approval in plain words.</span>
+  </li>
+  <li>
+    <span class="u-benefits__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+    <b>Collectibles stay put</b>
+    <span>Inscriptions and runes are held back from payments.</span>
+  </li>
+  <li>
+    <span class="u-benefits__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></span>
+    <b>Only you hold the keys</b>
+    <span>Nobody else can move your coins.</span>
+  </li>
+</ul>
+
+<p class="u-caution-line not-content">
+  {snapshot.supportedProtocolCount === 0 ? 'Protocol actions are off in this version.' : `${snapshot.supportedProtocolCount} of ${snapshot.protocolCount} protocols are on in this version.`}{' '}Your wallet screen is the final word.{' '}
+  <a href={resolve('/reference/supported-features')}>What works today</a>
+</p>
 
 <EmergencyAction />
 
@@ -77,8 +76,7 @@ import { resolve } from '../../lib/nav';
 <div class="u-not-content">
   <h2>Guided journeys</h2>
   <p class="u-journey-blurb not-content">
-    Step-by-step walkthroughs with checkpoints, recovery paths, and progress that stays in this
-    browser.
+    Step by step, with progress saved in this browser.
   </p>
   <div
     data-journey-resume
@@ -96,12 +94,8 @@ import { resolve } from '../../lib/nav';
     <dd>Experimental</dd>
   </div>
   <div class="u-fact">
-    <dt>Documented version</dt>
-    <dd>{snapshot.walletVersion}</dd>
-  </div>
-  <div class="u-fact">
-    <dt>Published version</dt>
-    <dd>1.0.13</dd>
+    <dt>Chrome Web Store version</dt>
+    <dd>2.0.25</dd>
   </div>
   <div class="u-fact">
     <dt>Chains</dt>
@@ -113,37 +107,32 @@ import { resolve } from '../../lib/nav';
   </div>
 </dl>
 
-## What this documentation is for
-
-You are holding your own keys. That means no company can move your money, and equally that no company
-can give it back. Every page here is written so that believing it cannot cost you anything: where a
-capability could not be verified in the wallet's source, this site says it is not available rather
-than describing how it might work.
+## Start here
 
 <ul class="u-cards not-content">
   <li class="u-card">
     <h3><a href={resolve('/start/install')}>Install and set up</a></h3>
-    <p>Which browsers work, where the real extension lives, and how to create or import a wallet without losing it a week later.</p>
+    <p>Get the real extension and set up a wallet.</p>
   </li>
   <li class="u-card">
     <h3><a href={resolve('/concepts/what-a-signature-authorizes')}>What a signature authorizes</a></h3>
-    <p>The single most valuable page here. Four kinds of approval, and the exact boundary of each one.</p>
+    <p>Four kinds of approval, and what each allows.</p>
   </li>
   <li class="u-card">
     <h3><a href={resolve('/concepts/protected-outputs')}>Protected outputs</a></h3>
-    <p>Why some of your balance will not spend, and why that is the feature rather than the fault.</p>
+    <p>Why some coins are held back from payments.</p>
   </li>
   <li class="u-card">
     <h3><a href={resolve('/tasks/review-a-transaction')}>Review before you sign</a></h3>
-    <p>How to read the approval screen top to bottom, and which line to check when you are in a hurry.</p>
+    <p>Read the approval screen in seconds.</p>
   </li>
   <li class="u-card">
     <h3><a href={resolve('/concepts/backup-and-recovery')}>Backup and recovery</a></h3>
-    <p>Which loss your recovery phrase covers, which it does not, and the one situation with no way back.</p>
+    <p>What your recovery phrase protects.</p>
   </li>
   <li class="u-card u-card--alert">
     <h3><a href={resolve('/safety/compromised-wallet')}>If something is wrong</a></h3>
-    <p>What to do first when you think your phrase was seen, a signature went wrong, or coins moved without you.</p>
+    <p>First steps if your phrase or coins are at risk.</p>
   </li>
 </ul>
 
@@ -152,39 +141,39 @@ than describing how it might work.
 <ul class="u-cards not-content">
   <li class="u-card">
     <h3><a href={resolve('/reference/supported-features')}>Supported features</a></h3>
-    <p>What is present, what is behind a release gate, and what does not exist at all.</p>
+    <p>What works, what is off, what does not exist.</p>
   </li>
   <li class="u-card">
     <h3><a href={resolve('/atlas/')}>Screen Atlas</a></h3>
-    <p>Every verified screenshot of the wallet, filterable and deep-linkable, with its release and provenance.</p>
+    <p>Every wallet screen, in light and dark.</p>
   </li>
   <li class="u-card">
     <h3><a href={resolve('/simulator/')}>Safe simulator</a></h3>
-    <p>The real wallet interface on fixture data: no keys, no network, nothing that can sign.</p>
+    <p>The real wallet on sample data. Nothing is sent.</p>
   </li>
   <li class="u-card">
     <h3><a href={resolve('/safety-lab/')}>Transaction Safety Lab</a></h3>
-    <p>Study real approval scenarios - fees, change, protected outputs - without signing anything.</p>
+    <p>Practice reading approvals without signing.</p>
   </li>
   <li class="u-card">
     <h3><a href={resolve('/assets/protocol-registry')}>Protocol registry</a></h3>
-    <p>All {snapshot.protocolCount} protocols, their chains, their intended operations, and their authorization state.</p>
+    <p>All {snapshot.protocolCount} protocols and their status.</p>
   </li>
   <li class="u-card">
     <h3><a href={resolve('/reference/known-limitations')}>Known limitations</a></h3>
-    <p>Every limit we can state plainly, including the ones that are inconvenient to admit.</p>
+    <p>Every limit, stated plainly.</p>
   </li>
   <li class="u-card">
     <h3><a href={resolve('/developers/provider-api')}>Provider API</a></h3>
-    <p>For application developers integrating a connect and sign flow with the extension.</p>
+    <p>Connect and sign from your app.</p>
   </li>
   <li class="u-card">
     <h3><a href={resolve('/help/troubleshooting')}>Troubleshooting</a></h3>
-    <p>The failures people actually hit, and what each one means about your funds.</p>
+    <p>Common problems and fixes.</p>
   </li>
   <li class="u-card">
     <h3><a href={resolve('/help/support')}>Support and security reporting</a></h3>
-    <p>Where to ask, where to report a vulnerability, and what nobody will ever ask you for.</p>
+    <p>Get help or report a security issue.</p>
   </li>
 </ul>
 
@@ -195,8 +184,3 @@ than describing how it might work.
 - Release candidates: [wallet releases](https://github.com/bitcoinuniverseio/wallet/releases)
 - Every Bitcoin Universe component: [docs.bitcoinuniverse.io](https://docs.bitcoinuniverse.io)
 - Report a documentation error: [docs-wallet issues](https://github.com/bitcoinuniverseio/docs-wallet/issues)
-
-<script>
-  // The island module self-mounts on DOMContentLoaded and reads its data from
-  // the rendered attributes above; nothing else to do here.
-</script>

@@ -405,20 +405,139 @@
         "unauthorized"
       ]
     },
-    "sendZcashPayment": {
-      "explanation": "Requests approval to send a Zcash payment.",
-      "safetyNote": "Unavailable in this release. Requires wallet permission, an unlocked account, and explicit approval; check the current capability response before offering this action.",
-      "example": "try {\n  await provider.sendZcashPayment(request);\n} catch {\n  renderUnavailableState();\n}",
-      "relatedGuide": "/docs-wallet/concepts/what-a-signature-authorizes",
-      "simulatedScenarios": [
-        "unauthorized"
-      ]
-    },
     "signZcashMarketSettlement": {
       "explanation": "Requests a signature for a Zcash market settlement.",
       "safetyNote": "Unavailable in this release. Requires wallet permission, an unlocked account, and explicit approval; check the current capability response before offering this action.",
       "example": "try {\n  await provider.signZcashMarketSettlement(request);\n} catch {\n  renderUnavailableState();\n}",
       "relatedGuide": "/docs-wallet/concepts/what-a-signature-authorizes",
+      "simulatedScenarios": [
+        "unauthorized"
+      ]
+    },
+    "agentAction": {
+      "explanation": "Runs one action from the versioned Universe agent action registry, such as wallet.getBalance, wallet.getReceiveAddress, wallet.getHistory or wallet.preparePaymentDraft. Input is checked against the action's closed schema before anything runs.",
+      "safetyNote": "Scoped to the calling site's own connection, account and network. Payment, send and PSBT actions still open a review the person must approve in the wallet; an agent can prepare, never sign on its own.",
+      "example": "const balance = await provider.agentAction('wallet.getBalance', {});\nrender(balance.total);",
+      "relatedGuide": "/docs-wallet/developers/integration",
+      "simulatedScenarios": [
+        "success",
+        "locked",
+        "disconnected"
+      ]
+    },
+    "getDogecoinAccount": {
+      "explanation": "Returns the Dogecoin account view for the requested Dogecoin network, or null while the wallet is locked.",
+      "safetyNote": "Dogecoin support is separate from Bitcoin authorization. Presence of the method is not presence of authorization.",
+      "example": "const account = await provider.getDogecoinAccount({ network: 'dogecoin:mainnet' });",
+      "relatedGuide": "/docs-wallet/concepts/chains-and-networks",
+      "simulatedScenarios": [
+        "unauthorized"
+      ]
+    },
+    "createDoginal": {
+      "explanation": "Requests a Doginal inscription of the given content. The approval shows the content and the Dogecoin it will spend.",
+      "safetyNote": "Unauthorized in this release. Inscribing spends Dogecoin and writes content permanently; requestId lets a site recover an interrupted request instead of paying twice.",
+      "example": "try {\n  await provider.createDoginal({ contentHex, requestId });\n} catch {\n  renderUnavailableState();\n}",
+      "relatedGuide": "/docs-wallet/assets/dogecoin-marketplace",
+      "simulatedScenarios": [
+        "unauthorized"
+      ]
+    },
+    "recoverDoginalCreate": {
+      "explanation": "Resumes a Doginal inscription that was interrupted, identified by the requestId of the original createDoginal call.",
+      "safetyNote": "Unauthorized in this release. Recovery finishes the original request; it never starts a new inscription or spends again.",
+      "example": "try {\n  await provider.recoverDoginalCreate({ requestId });\n} catch {\n  renderUnavailableState();\n}",
+      "relatedGuide": "/docs-wallet/assets/dogecoin-marketplace",
+      "simulatedScenarios": [
+        "unauthorized"
+      ]
+    },
+    "signDogecoinInscriptionTransfer": {
+      "explanation": "Requests a signature to transfer a Doginal inscription. The approval shows the inscription and the receiving address.",
+      "safetyNote": "Unauthorized in this release. A signed transfer moves the inscription for good; check the receiving address on the approval.",
+      "example": "try {\n  await provider.signDogecoinInscriptionTransfer(request);\n} catch {\n  renderUnavailableState();\n}",
+      "relatedGuide": "/docs-wallet/concepts/what-a-signature-authorizes",
+      "simulatedScenarios": [
+        "unauthorized"
+      ]
+    },
+    "rpowGetCapabilities": {
+      "explanation": "Returns what this wallet supports for rpow: network, modes, profiles, operations, and a reason when it is not supported. Needs no connection.",
+      "safetyNote": "Read it before offering an rpow action, and follow supported and reason rather than assuming support from the method existing.",
+      "example": "const caps = await provider.rpowGetCapabilities();\nif (!caps.supported) render(caps.reason);",
+      "relatedGuide": "/docs-wallet/assets/support-state",
+      "simulatedScenarios": [
+        "success"
+      ]
+    },
+    "rpowListCustody": {
+      "explanation": "Lists the rpow custody records held by the unlocked wallet. Returns an empty list while locked.",
+      "safetyNote": "Unauthorized in this release. An empty list can mean locked, not empty; do not tell a user they hold nothing from this alone.",
+      "example": "try {\n  await provider.rpowListCustody();\n} catch {\n  renderUnavailableState();\n}",
+      "relatedGuide": "/docs-wallet/assets/support-state",
+      "simulatedScenarios": [
+        "unauthorized"
+      ]
+    },
+    "rpowCreateCustodyRequest": {
+      "explanation": "Asks the wallet to take custody of an rpow position. The approval shows a review the wallet decodes from the request bytes.",
+      "safetyNote": "Unauthorized in this release. The wallet re-derives the review after approval and refuses if anything changed.",
+      "example": "try {\n  await provider.rpowCreateCustodyRequest(request);\n} catch {\n  renderUnavailableState();\n}",
+      "relatedGuide": "/docs-wallet/concepts/what-a-signature-authorizes",
+      "simulatedScenarios": [
+        "unauthorized"
+      ]
+    },
+    "rpowSignIntent": {
+      "explanation": "Requests a signature over an rpow intent. The approval shows the decoded intent, not raw bytes.",
+      "safetyNote": "Unauthorized in this release. The signature commits the wallet's rpow key to the intent; private keys never leave the vault.",
+      "example": "try {\n  await provider.rpowSignIntent(request);\n} catch {\n  renderUnavailableState();\n}",
+      "relatedGuide": "/docs-wallet/concepts/what-a-signature-authorizes",
+      "simulatedScenarios": [
+        "unauthorized"
+      ]
+    },
+    "rpowSignOfferAction": {
+      "explanation": "Requests a signature for an rpow offer action such as accepting or cancelling an offer. The approval shows the decoded action.",
+      "safetyNote": "Unauthorized in this release. An accepted offer can move value; read the decoded action, not the site's description of it.",
+      "example": "try {\n  await provider.rpowSignOfferAction(request);\n} catch {\n  renderUnavailableState();\n}",
+      "relatedGuide": "/docs-wallet/concepts/what-a-signature-authorizes",
+      "simulatedScenarios": [
+        "unauthorized"
+      ]
+    },
+    "rpowConfirmSpent": {
+      "explanation": "Records that a custody record was spent, after the site has seen the spend. Only valid while the original signing request is still active.",
+      "safetyNote": "Unauthorized in this release. It updates the wallet's custody records and signs nothing.",
+      "example": "try {\n  await provider.rpowConfirmSpent(request);\n} catch {\n  renderUnavailableState();\n}",
+      "relatedGuide": "/docs-wallet/assets/support-state",
+      "simulatedScenarios": [
+        "unauthorized"
+      ]
+    },
+    "rpowConfirmActive": {
+      "explanation": "Records that a custody record is active, after the site has seen it confirmed. Only valid while the original signing request is still active.",
+      "safetyNote": "Unauthorized in this release. It updates the wallet's custody records and signs nothing.",
+      "example": "try {\n  await provider.rpowConfirmActive(request);\n} catch {\n  renderUnavailableState();\n}",
+      "relatedGuide": "/docs-wallet/assets/support-state",
+      "simulatedScenarios": [
+        "unauthorized"
+      ]
+    },
+    "rpowExportRecovery": {
+      "explanation": "Exports an rpow recovery package after the person approves it in the wallet.",
+      "safetyNote": "Unauthorized in this release. A recovery package can restore custody elsewhere; treat it like a backup and never paste it into a website.",
+      "example": "try {\n  await provider.rpowExportRecovery(request);\n} catch {\n  renderUnavailableState();\n}",
+      "relatedGuide": "/docs-wallet/concepts/backup-and-recovery",
+      "simulatedScenarios": [
+        "unauthorized"
+      ]
+    },
+    "rpowImportRecovery": {
+      "explanation": "Imports an rpow recovery package after the person approves it in the wallet.",
+      "safetyNote": "Unauthorized in this release. Import only a package you exported yourself.",
+      "example": "try {\n  await provider.rpowImportRecovery(request);\n} catch {\n  renderUnavailableState();\n}",
+      "relatedGuide": "/docs-wallet/concepts/backup-and-recovery",
       "simulatedScenarios": [
         "unauthorized"
       ]

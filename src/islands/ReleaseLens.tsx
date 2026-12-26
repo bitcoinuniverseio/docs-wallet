@@ -45,7 +45,10 @@ function Lens({ releases, defaultReleaseId }: Props) {
     if (prefs.releaseId && releases.some((release) => release.id === prefs.releaseId)) {
       setReleaseId(prefs.releaseId);
     }
-    setTheme(readTheme());
+    const current = readTheme();
+    setTheme(current);
+    // Starlight only knows light and dark, so OLED is put back after a reload.
+    if (current === 'oled') applyTheme(current);
   }, [releases]);
 
   const changeRelease = (next: string) => {
@@ -77,31 +80,26 @@ function Lens({ releases, defaultReleaseId }: Props) {
     }
   };
 
-  const selected = releases.find((release) => release.id === releaseId);
-
   return (
     <div class="u-release-lens">
-      <label class="u-visually-hidden" for="u-release-select">
-        Documentation release
-      </label>
+      {releases.length > 1 ? (
+        <select
+          aria-label="Documentation release"
+          value={releaseId}
+          onChange={(event) => changeRelease((event.target as HTMLSelectElement).value)}
+        >
+          {releases.map((release) => (
+            <option value={release.id}>
+              Wallet {release.version}
+              {release.publicationStatus === 'published' ? '' : ' (not released)'}
+            </option>
+          ))}
+        </select>
+      ) : (
+        <span class="u-release-lens__version">Wallet {releases[0]?.version}</span>
+      )}
       <select
-        id="u-release-select"
-        value={releaseId}
-        onChange={(event) => changeRelease((event.target as HTMLSelectElement).value)}
-      >
-        {releases.map((release) => (
-          <option value={release.id} disabled={release.documentationStatus === 'not-described'}>
-            Wallet {release.version}
-            {release.publicationStatus === 'published' ? '' : ' (source)'}
-            {release.documentationStatus === 'not-described' ? ' - not documented' : ''}
-          </option>
-        ))}
-      </select>
-      <label class="u-visually-hidden" for="u-theme-select">
-        Appearance
-      </label>
-      <select
-        id="u-theme-select"
+        aria-label="Appearance"
         value={theme}
         onChange={(event) => changeTheme((event.target as HTMLSelectElement).value as any)}
       >
@@ -125,11 +123,6 @@ function Lens({ releases, defaultReleaseId }: Props) {
       {detectState === 'unknown' && (
         <span class="u-release-lens__status" role="status">
           Detected wallet {detected}, which this release catalog does not know. Nothing was assumed.
-        </span>
-      )}
-      {selected && selected.publicationStatus !== 'published' && (
-        <span class="u-release-lens__status" title="This release is a source tree, not a published build">
-          source tree
         </span>
       )}
     </div>

@@ -1,0 +1,51 @@
+html body .u5-page.favorites-page {
+  width: 100%;
+  margin: 0 auto;
+}
+html body .favorites-action {
+  width: 100%;
+  max-width: 280px;
+  margin-top: 14px;
+}
+html body .favorites-action .universe-button {
+  width: 100%;
+}
+html body .favorites-search {
+  position: relative;
+  display: block;
+}
+html body .favorites-search > svg {
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  z-index: 1;
+  color: var(--u3-dim);
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+html body .favorites-search input {
+  padding-left: 40px !important;
+  padding-right: 44px !important;
+}
+html body .favorites-search__clear {
+  position: absolute;
+  top: 50%;
+  right: 2px;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--u3-dim);
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+html body .favorites-search__clear:focus-visible {
+  outline: 2px solid var(--u3-orange);
+  outline-offset: -2px;
+}

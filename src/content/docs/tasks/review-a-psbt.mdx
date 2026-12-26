@@ -4,7 +4,7 @@ description: How to read a partially signed transaction someone else built, whic
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: backend/shared/utils/psbt-safety.ts, frontend/ui/pages/Approval/components/SignPsbt.tsx, backend/background/controller/provider/product-provider-boundary.ts
 lifecycle: experimental
-lastVerified: 2026-09-06
+lastVerified: 2026-12-20
 ---
 
 import Approval from '../../../components/Approval.astro';
@@ -101,11 +101,11 @@ Check your activity. A PSBT you signed may not appear as a transaction until it 
 broadcast by the other party. That gap is normal, and it is also why a partial signature deserves more
 thought than a payment: there may be no immediate evidence of what you agreed to.
 
-## What the transaction inspector is not
+## Offline BIP-174 PSBT review and durable replay protection
 
-Universe Wallet has a transaction inspector that looks up a transaction by its id. It is a lookup
-tool for transactions that already exist. **It does not decode or review a PSBT.** The approval screen
-is the place where a PSBT is reviewed.
+In addition to live site approval prompts, Universe Web Wallet's **Decode a transaction** panel decodes unsigned BIP-174 PSBT v0 payloads in both hex (`70736274ff...`) and base64 (`cHNidP8...`) completely offline with zero network requests. It displays inputs, prevout proof state, outputs, fee, RBF signaling, and the immutable SHA-256 review digest without holding any signing keys.
+
+For air-gapped offline signing, each reviewed PSBT creates a random, expiring, one-use session with durable replay protection across workers, concurrent tabs, and restarts. Returning a mutated, expired, wrong-account, wrong-origin, or replayed PSBT is rejected before finalization, and a verified signature never triggers automatic broadcast. If a broadcast times out, Universe Wallet reconciles status by exact transaction id instead of auto-resending.
 
 ## Related
 

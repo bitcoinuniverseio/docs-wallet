@@ -1,6 +1,9 @@
 {
+  "watch_only_address_xpub": {
+    "message": "Просмотр (адрес или xpub)"
+  },
   "appName": {
-    "message": "Universe"
+    "message": "Universe Bitcoin Wallet"
   },
   "appDescription": {
     "message": "Некастодиальный кошелёк для Bitcoin, Dogecoin и Zcash. Монеты с активами никогда не оплачивают перевод, и каждая подпись читаема."
@@ -1257,7 +1260,7 @@
     "message": "Неизвестная ошибка"
   },
   "version": {
-    "message": "Версия:"
+    "message": "Версия"
   },
   "latest_version": {
     "message": "Последняя версия"
@@ -2409,12 +2412,12 @@
     "message": "Критично"
   },
   "assets_no_protocol_title": {
-    "message": "В этой версии нет протоколов активов"
+    "message": "Нет активов для отображения"
   },
   "assets_no_protocol_body": {
-    "message": "Эта сборка не разрешает ни один протокол активов Bitcoin, поэтому показывать здесь нечего. Ничего не загружается и ничего не скрыто."
+    "message": "Протоколы активов в этой версии не включены."
   },
   "assets_no_protocol_action": {
-    "message": "Посмотреть удержанные выходы"
+    "message": "Защищённые выходы"
   }
 }

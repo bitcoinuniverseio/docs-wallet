@@ -1,6 +1,9 @@
 {
+  "watch_only_address_xpub": {
+    "message": "仅观察（地址或 xpub）"
+  },
   "appName": {
-    "message": "Universe"
+    "message": "Universe Bitcoin Wallet"
   },
   "appDescription": {
     "message": "Bitcoin、Dogecoin 和 Zcash 的自托管钱包。承载资产的币不会用于支付，每一次签名都清晰可读。"
@@ -477,7 +480,7 @@
     "message": "设置"
   },
   "version": {
-    "message": "版本:"
+    "message": "版本"
   },
   "latest_version": {
     "message": "最新版本"
@@ -2325,12 +2328,12 @@
     "message": "严重"
   },
   "assets_no_protocol_title": {
-    "message": "此版本不包含资产协议"
+    "message": "没有可显示的资产"
   },
   "assets_no_protocol_body": {
-    "message": "此构建未授权任何比特币资产协议，因此这里没有可显示的内容。没有正在加载的内容，也没有隐藏任何内容。"
+    "message": "此版本未启用资产协议。"
   },
   "assets_no_protocol_action": {
-    "message": "查看被保留的输出"
+    "message": "受保护的输出"
   }
 }

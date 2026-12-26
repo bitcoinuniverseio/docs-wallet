@@ -166,6 +166,18 @@
   border-top: 1px solid var(--sl-color-hairline);
   letter-spacing: -0.011em;
 }
+/* Starlight sets a linked heading inline, so a border on it cuts through a
+   heading that wraps. The rule belongs to the block around it. */
+.sl-markdown-content .sl-heading-wrapper.level-h2 {
+  margin-top: 2.75rem;
+  padding-top: 0.35rem;
+  border-top: 1px solid var(--sl-color-hairline);
+}
+.sl-markdown-content .sl-heading-wrapper.level-h2 > h2 {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
 
 .sl-markdown-content h1 {
   letter-spacing: -0.018em;
@@ -225,8 +237,13 @@
 }
 
 .sl-markdown-content th,
-.sl-markdown-content td {
-  padding: 0.55rem 0.7rem;
+.sl-markdown-content td,
+.sl-markdown-content th:first-child,
+.sl-markdown-content td:first-child,
+.sl-markdown-content th:last-child,
+.sl-markdown-content td:last-child {
+  padding-inline: 0.85rem !important;
+  padding-block: 0.6rem !important;
   border-bottom: 1px solid var(--sl-color-hairline);
   vertical-align: top;
 }
@@ -447,22 +464,22 @@
 
 .u-btn:hover {
   background: var(--u-surface-sunken);
-  border-color: var(--u-focus, #ff007a);
+  border-color: var(--u-focus);
   color: var(--sl-color-text-accent);
 }
 
 .u-btn--primary {
-  background: #c20058;
+  background: #c2410c;
   color: #ffffff;
-  border-color: #c20058;
-  box-shadow: 0 2px 10px rgba(194, 0, 88, 0.25);
+  border-color: #c2410c;
+  box-shadow: 0 2px 10px rgba(194, 65, 12, 0.25);
 }
 
 .u-btn--primary:hover {
-  background: #a3004a;
-  border-color: #a3004a;
+  background: #9a3412;
+  border-color: #9a3412;
   color: #ffffff;
-  box-shadow: 0 4px 14px rgba(194, 0, 88, 0.35);
+  box-shadow: 0 4px 14px rgba(194, 65, 12, 0.35);
   transform: translateY(-1px);
 }
 
@@ -1003,6 +1020,11 @@
   color: var(--u-dim);
   line-height: 1.4;
 }
+.u-shot__caption .u-shot__sample {
+  margin-inline-end: 0.4rem;
+  vertical-align: 0.1em;
+}
+
 .u-shot__caption .u-shot__meta {
   color: var(--u-dim);
   font-size: 0.78rem;
@@ -1411,6 +1433,35 @@
 .u-release-lens__status {
   font-size: 0.78rem;
   color: var(--u-dim);
+  white-space: nowrap;
+}
+.u-release-lens .u-button {
+  white-space: nowrap;
+}
+/* Detection results are full sentences; let them wrap under the controls. */
+.u-release-lens__status[role='status'] {
+  white-space: normal;
+  max-inline-size: 16rem;
+}
+.u-release-lens__version {
+  font-size: 0.8rem;
+  color: var(--u-dim);
+  white-space: nowrap;
+  padding-inline-end: 0.4rem;
+}
+
+/* Screen-reader-only labels (release and appearance selects). */
+.u-visually-hidden {
+  position: absolute !important;
+  inline-size: 1px;
+  block-size: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
 }
 
 /* ------------------------------------------------------------- feedback ---- */
@@ -1471,6 +1522,9 @@ select:focus-visible {
   flex-direction: column;
   align-items: center;
   justify-content: center;
+}
+.u-lightbox-dialog:not([open]) {
+  display: none;
 }
 .u-lightbox-dialog::backdrop {
   background: rgba(0, 0, 0, 0.85);
@@ -1606,8 +1660,8 @@ select:focus-visible {
 }
 .u-atlas-card:hover,
 .u-atlas-card:focus-visible {
-  border-color: var(--u-focus, #ff007a);
-  outline: 2px solid var(--u-focus, #ff007a);
+  border-color: var(--u-focus);
+  outline: 2px solid var(--u-focus);
   outline-offset: 1px;
   transform: translateY(-2px);
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
@@ -1677,6 +1731,14 @@ select:focus-visible {
   background: #000;
   padding: 0.6rem;
   max-inline-size: 27rem;
+}
+.u-simhost__sample {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 0.5rem;
+  font-size: 0.8rem;
+  color: #c3c7cc; /* the frame wrap is black in both themes */
 }
 .u-simhost__frame {
   display: block;
@@ -1784,4 +1846,274 @@ select:focus-visible {
 /* Header trigger: never wraps, even beside the release lens. */
 .u-palette-trigger {
   white-space: nowrap;
+}
+.u-palette-trigger svg {
+  flex: none;
+}
+@media (min-width: 50rem) {
+  .u-palette-trigger {
+    min-inline-size: 13rem;
+  }
+  .u-palette-trigger kbd {
+    margin-inline-start: auto;
+  }
+}
+/* On a phone the name of the site matters more than the word Search. */
+@media (max-width: 49.99rem) {
+  .u-palette-trigger {
+    inline-size: 2.75rem;
+    block-size: 2.75rem;
+    padding: 0;
+    justify-content: center;
+  }
+  .u-palette-trigger__label,
+  .u-palette-trigger kbd {
+    display: none;
+  }
+}
+
+/* A page that draws its own heading leaves the title panel empty: drop it. */
+.content-panel:not(:has(.sl-container > *)) {
+  display: none;
+}
+
+/* --------------------------------------------------------- landing hero ---- */
+
+.u-hero--land h1 {
+  font-size: clamp(2rem, 4.2vw, 3rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+.u-hero--land .u-hero__lead {
+  font-size: 1.15rem;
+  color: var(--u-dim);
+  margin: 0.75rem 0 1.5rem;
+}
+.u-btn--store {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.05rem;
+  padding-inline: 1.4rem;
+  min-block-size: 3rem;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+.u-btn--store:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 22px rgba(194, 65, 12, 0.35);
+}
+/* A phone cannot install the extension, so there the web wallet leads.
+   It holds Bitcoin only, so the other coins and the store version step aside. */
+.u-btn--web {
+  display: none;
+}
+@media (max-width: 40rem) and (pointer: coarse) {
+  .u-hero--land .u-btn--store,
+  .u-hero--land .u-hero__store,
+  .u-hero--land .u-chainlogos li:not(:first-child) {
+    display: none;
+  }
+  .u-hero--land .u-btn--web {
+    display: inline-flex;
+    min-block-size: 3rem;
+    padding-inline: 1.4rem;
+    font-size: 1.05rem;
+    background: #c2410c;
+    border-color: #c2410c;
+    color: #ffffff;
+  }
+}
+.u-chainlogos {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  padding: 0;
+  margin: 1.25rem 0 0;
+}
+.u-chainlogos li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.u-chainlogos img {
+  inline-size: 28px;
+  block-size: 28px;
+  border-radius: 50%;
+}
+.u-hero--land .u-hero__fine {
+  margin: 1.25rem 0 0;
+  font-size: 0.85rem;
+  color: var(--u-dim);
+}
+.u-hero--land .u-hero__fine a {
+  color: var(--sl-color-text-accent);
+}
+/* The mark is dark, so it needs an edge on a dark header. */
+.site-title img {
+  border-radius: 22%;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16);
+}
+@media (max-width: 22rem) {
+  .site-title {
+    font-size: 1rem;
+  }
+}
+.u-benefits {
+  list-style: none;
+  display: grid;
+  gap: 0.75rem;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+@media (min-width: 40rem) {
+  .u-benefits {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.u-benefits li {
+  display: grid;
+  align-content: start;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid var(--u-hairline);
+  border-radius: var(--u-radius-lg);
+  background: var(--u-surface);
+}
+.u-benefits b {
+  font-size: 1rem;
+}
+.u-benefits li > span:last-child {
+  color: var(--u-dim);
+  font-size: 0.9rem;
+}
+.u-benefits__icon {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  border-radius: 0.75rem;
+  color: var(--sl-color-text-accent);
+  background: color-mix(in srgb, var(--sl-color-text-accent) 14%, transparent);
+  margin-block-end: 0.35rem;
+}
+.u-caution-line {
+  margin: 1rem 0 0;
+  font-size: 0.9rem;
+  color: var(--u-dim);
+}
+@media (prefers-reduced-motion: reduce) {
+  .u-btn--store {
+    transition: none;
+  }
+  .u-btn--store:hover {
+    transform: none;
+  }
+}
+
+.u-hero--land .u-shot__caption {
+  display: none;
+}
+.u-hero__sample {
+  display: flex;
+  justify-content: center;
+  margin: 0.6rem 0 0;
+}
+.u-hero__device {
+  margin: 0 auto;
+  max-inline-size: min(100%, 300px);
+  border-radius: 1.4rem;
+  padding: 0.45rem;
+  background: linear-gradient(160deg, #2a2d33, #101215);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35), inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  animation: u-hero-rise 600ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.u-hero__device img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  border-radius: 1rem;
+}
+@keyframes u-hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .u-hero__device {
+    animation: none;
+  }
+}
+
+/* A control marked hidden stays hidden, whatever its display style says. */
+[hidden] {
+  display: none !important;
+}
+
+/* A whole card that links is not a sentence: no underline on every line, and
+   every card in a row starts at the same height. */
+.sl-markdown-content a.u-atlas-card,
+.sl-markdown-content a.u-journey-card,
+.sl-markdown-content .u-audience-filter a {
+  text-decoration: none;
+  color: inherit;
+}
+.sl-markdown-content .u-atlas-grid > li,
+.sl-markdown-content .u-journey-directory > li,
+.sl-markdown-content .u-atlas-card *,
+.sl-markdown-content .u-journey-card *,
+.sl-markdown-content .u-explorer__toolbar > * {
+  margin-block: 0;
+}
+.sl-markdown-content .u-journey-card {
+  align-content: start;
+}
+.sl-markdown-content .u-atlas-card__thumb {
+  margin-block-end: 0.65rem;
+}
+.sl-markdown-content .u-explorer__toolbar > select {
+  min-block-size: 2.75rem;
+}
+.sl-markdown-content .u-explorer__toolbar > input[type='search'] {
+  min-block-size: 2.75rem;
+}
+.u-atlas-card__thumb {
+  height: 260px;
+}
+
+/* One picture opened from the atlas: large enough to read. */
+.u-atlas-grid--one {
+  grid-template-columns: minmax(0, 30rem);
+}
+.u-atlas-grid--one .u-atlas-card__thumb {
+  height: auto;
+}
+.u-atlas-grid--one .u-atlas-card__thumb img {
+  height: auto;
+  max-height: 80vh;
+}
+
+/* Buttons next to each other in running text need air between them. */
+.sl-markdown-content .u-button + .u-button {
+  margin-inline-start: 0.5rem;
+}
+.sl-markdown-content .u-emergency-checklist > h3:first-child {
+  margin-block-start: 0;
+}
+/* The frame shows its own focus on each control, not a ring round everything. */
+.u-explorer:focus-within {
+  outline: none;
+}
+.sl-markdown-content .u-atlas-grid {
+  margin-block-start: 0.75rem;
 }

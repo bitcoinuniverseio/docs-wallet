@@ -6,7 +6,7 @@
  */
 import { render } from 'preact';
 import { autoMount } from './mount';
-import { useMemo, useState } from 'preact/hooks';
+import { useEffect, useMemo, useState } from 'preact/hooks';
 
 interface Fixture {
   id: string;

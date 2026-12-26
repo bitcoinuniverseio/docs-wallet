@@ -1,15 +1,15 @@
 ---
 title: Universe Web Wallet
-description: The extension-free Universe Web Wallet and Universe Shielded Wallet, why they are not yet available, how they differ from the extension, and what a wallet stored in a browser page can lose.
+description: The extension-free Universe Web Wallet and Universe Shielded Wallet, how they differ from the extension, and what a wallet stored in a browser page can lose.
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: backend/shared/web-wallet/, frontend/web-wallet/
 lifecycle: experimental
-lastVerified: 2026-09-29
+lastVerified: 2026-12-23
 ---
 
-**Status:** not yet available. The web wallet is built and tested on a private test network, but it
-is not released. The address it will run from, `wallet.bitcoinuniverse.io`, is not live, and Core
-does not offer it yet. Do not type a recovery phrase into any page claiming to be it.
+**Status:** early release. The web wallet runs at `wallet.bitcoinuniverse.io`, and Core links to it
+from its Wallet page. Only type a recovery phrase on that exact address. Any other page asking for it
+is a scam.
 
 ## What it is
 
@@ -27,7 +27,7 @@ end of this page.
 | Install | From the Chrome Web Store | Nothing to install |
 | Where keys are kept | Extension storage | Storage of the wallet page in this browser |
 | Chains | Bitcoin, Dogecoin, Zcash, Fractal Bitcoin | Bitcoin only |
-| What it can do | See [What this release authorizes](/docs-wallet/assets/support-state) | View, receive, and send bitcoin |
+| What it can do | See [What this release authorizes](/docs-wallet/assets/support-state) | View, receive, and send bitcoin. See your collectibles and tokens |
 | Addresses from the same phrase | Payment and ordinals addresses | The same payment and ordinals addresses |
 
 You can import your extension's recovery phrase, or an export of the extension's encrypted keys, and
@@ -41,11 +41,46 @@ see the same addresses. The two stay separate: connecting one never connects the
   an extension export.
 - Receive, with a QR code for the Bitcoin address and for the ordinals address.
 - Send bitcoin. The review shows what leaves, the fee, and the change, before you approve.
-- Show the recovery phrase again, after entering your password. Change the password. Add accounts.
+- Add accounts, name them, see the balance of each, and switch with one tap. Names stay in this
+  browser.
+- Show the recovery phrase again, after entering your password. Change the password.
 - See which sites are connected, and disconnect them.
 
-The wallet locks after 15 minutes without use. A send only uses coins that Universe has checked
-carry no inscription, rune, or Atomicals asset.
+## Screens
+
+On a computer the screens sit in a side rail. On a phone they sit in tabs at the bottom.
+
+- **Home.** Your balance, Send, Receive, Payment link and Coins, with a preview of your collectibles,
+  tokens and recent activity.
+- **Collectibles.** Your inscriptions and other collectibles as a gallery. Open one to see its art,
+  number and type, copy its ID, pin it, or view it on Universe.
+- **Tokens.** Runes, BRC-20 and the other token balances Universe can read for your addresses.
+- **Activity.** Your payments, with filters and a plain explanation of each one.
+- **Pending.** Shows on Home and Activity while a payment you sent is not in your history yet. If it
+  says **Needs checking**, choose **Check and send again**. It checks first and only ever sends the same
+  payment, so it cannot be paid twice.
+- **Explore.** Universe apps, protocol hubs and featured collections. It works without a wallet.
+
+If Universe cannot check one kind of asset, the wallet says so and offers Retry. A missing answer is
+never shown as a zero balance.
+
+The wallet locks after 15 minutes without use.
+
+## Coins that are not checked yet
+
+A send uses coins that Universe has checked for inscriptions, runes and other assets. New coins wait
+for that check, and sometimes the check does not answer.
+
+You can still send. On **Send**, open **Use coins not checked yet** and choose the coins yourself.
+Nothing is chosen for you, and the last screen names each unchecked coin.
+
+An unchecked coin may hold something valuable, and sending it gives that away for good. Small coins
+often hold inscriptions. If you are not sure, wait for the check.
+
+## Signing for an app
+
+When an app asks you to sign a transaction that spends from the address holding your collectibles and
+tokens, the wallet warns you and lists every coin. Check that list before you approve.
 
 ## Backups
 

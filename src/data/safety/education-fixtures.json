@@ -1,8 +1,8 @@
 {
   "schemaVersion": "universe-education-fixtures-v1",
-  "walletVersion": "1.7.5.8",
-  "walletSourceCommit": "a971a076d5786ca789fc93a17a126a840aac8e6b",
-  "generatedAt": "2026-09-06T11:35:42.407Z",
+  "walletVersion": "2.0.25",
+  "walletSourceCommit": "933cc54fba201b69a1fe80db969c7c703b145b50",
+  "generatedAt": "2026-12-22T18:40:18.893Z",
   "privacyNotes": "All addresses are synthetic examples, all txids are repeated-letter patterns, and no key material, signature, or seed phrase exists in any fixture.",
   "fixtureCount": 9,
   "fixtures": [

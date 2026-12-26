@@ -1,7 +1,7 @@
 {
   "schemaVersion": "universe-provider-contract-v1",
-  "walletVersion": "1.7.5.8",
-  "walletSourceCommit": "85ec7b70dd810472efd3602215b2ebf12354aa08",
+  "walletVersion": "2.0.25",
+  "walletSourceCommit": "933cc54fba201b69a1fe80db969c7c703b145b50",
   "generatedFrom": [
     "backend/content-script/pageProvider/index.ts",
     "backend/content-script/pageProvider/pushEventHandlers.ts",
@@ -10,7 +10,7 @@
     "docs/PROTOCOL-RELEASE-MATRIX.json",
     "docs/PUBLIC-CAPABILITY-SUMMARY.json"
   ],
-  "generatedAt": "2026-09-14T18:47:05.517Z",
+  "generatedAt": "2026-12-22T18:40:18.422Z",
   "providerNamespaces": [
     "tapwallet",
     "tap_wallet",
@@ -40,11 +40,40 @@
   ],
   "releaseAuthorization": {
     "supportedProtocolCount": 0,
-    "protocolCount": 42,
+    "protocolCount": 43,
     "anyProtocolSupported": false
   },
-  "methodCount": 45,
+  "methodCount": 59,
   "methods": [
+    {
+      "id": "agentAction",
+      "requestMethod": "agentAction",
+      "aliases": [],
+      "parameters": [
+        {
+          "name": "action",
+          "type": "string",
+          "optional": false
+        },
+        {
+          "name": "input",
+          "type": "Record<string, unknown>",
+          "optional": false
+        }
+      ],
+      "category": "account-read",
+      "effect": "mutation",
+      "public": false,
+      "accountSensitive": true,
+      "requiresPermission": true,
+      "requiresUnlock": true,
+      "requiresApproval": false,
+      "protocol": null,
+      "operation": null,
+      "semanticIntent": null,
+      "releaseStatus": "available-without-protocol-authorization",
+      "releaseEvidence": null
+    },
     {
       "id": "broadcastZcashTransaction",
       "requestMethod": "broadcastZcashTransaction",
@@ -65,6 +94,30 @@
       "requiresApproval": true,
       "protocol": "zerdinals",
       "operation": "broadcast",
+      "semanticIntent": null,
+      "releaseStatus": "not-authorized-in-this-release",
+      "releaseEvidence": null
+    },
+    {
+      "id": "createDoginal",
+      "requestMethod": "createDoginal",
+      "aliases": [],
+      "parameters": [
+        {
+          "name": "request",
+          "type": "{ contentHex: string; requestId: string }",
+          "optional": false
+        }
+      ],
+      "category": "dogecoin",
+      "effect": "sign",
+      "public": false,
+      "accountSensitive": true,
+      "requiresPermission": true,
+      "requiresUnlock": true,
+      "requiresApproval": true,
+      "protocol": "doginals",
+      "operation": "inscribe",
       "semanticIntent": null,
       "releaseStatus": "not-authorized-in-this-release",
       "releaseEvidence": null
@@ -207,10 +260,40 @@
       "releaseEvidence": null
     },
     {
+      "id": "getDogecoinAccount",
+      "requestMethod": "getDogecoinAccount",
+      "aliases": [],
+      "parameters": [
+        {
+          "name": "request",
+          "type": "{ network: 'dogecoin:mainnet' | 'dogecoin:testnet' }",
+          "optional": false
+        }
+      ],
+      "category": "account-read",
+      "effect": "read",
+      "public": false,
+      "accountSensitive": true,
+      "requiresPermission": true,
+      "requiresUnlock": true,
+      "requiresApproval": false,
+      "protocol": "dogecoin",
+      "operation": "read",
+      "semanticIntent": null,
+      "releaseStatus": "not-authorized-in-this-release",
+      "releaseEvidence": null
+    },
+    {
       "id": "getDogecoinMarketplaceAccount",
       "requestMethod": "getDogecoinMarketplaceAccount",
       "aliases": [],
-      "parameters": [],
+      "parameters": [
+        {
+          "name": "params",
+          "type": "{ network: 'dogecoin:mainnet' | 'dogecoin:testnet' }",
+          "optional": true
+        }
+      ],
       "category": "account-read",
       "effect": "read",
       "public": false,
@@ -544,10 +627,34 @@
       "accountSensitive": true,
       "requiresPermission": true,
       "requiresUnlock": true,
-      "requiresApproval": false,
+      "requiresApproval": true,
       "protocol": "bitcoin",
       "operation": "broadcast",
       "semanticIntent": "bitcoin-or-declared-protocol",
+      "releaseStatus": "not-authorized-in-this-release",
+      "releaseEvidence": null
+    },
+    {
+      "id": "recoverDoginalCreate",
+      "requestMethod": "recoverDoginalCreate",
+      "aliases": [],
+      "parameters": [
+        {
+          "name": "request",
+          "type": "{ requestId: string }",
+          "optional": false
+        }
+      ],
+      "category": "dogecoin",
+      "effect": "sign",
+      "public": false,
+      "accountSensitive": true,
+      "requiresPermission": true,
+      "requiresUnlock": true,
+      "requiresApproval": true,
+      "protocol": "doginals",
+      "operation": "inscribe",
+      "semanticIntent": null,
       "releaseStatus": "not-authorized-in-this-release",
       "releaseEvidence": null
     },
@@ -615,6 +722,210 @@
       "requiresApproval": true,
       "protocol": "arc-20",
       "operation": "mint",
+      "semanticIntent": null,
+      "releaseStatus": "not-authorized-in-this-release",
+      "releaseEvidence": null
+    },
+    {
+      "id": "rpowConfirmActive",
+      "requestMethod": "rpowConfirmActive",
+      "aliases": [],
+      "parameters": [
+        {
+          "name": "request",
+          "type": "unknown",
+          "optional": false
+        }
+      ],
+      "category": "protocol-mutation",
+      "effect": "mutation",
+      "public": false,
+      "accountSensitive": true,
+      "requiresPermission": true,
+      "requiresUnlock": true,
+      "requiresApproval": false,
+      "protocol": "rpow",
+      "operation": "transfer",
+      "semanticIntent": null,
+      "releaseStatus": "not-authorized-in-this-release",
+      "releaseEvidence": null
+    },
+    {
+      "id": "rpowConfirmSpent",
+      "requestMethod": "rpowConfirmSpent",
+      "aliases": [],
+      "parameters": [
+        {
+          "name": "request",
+          "type": "unknown",
+          "optional": false
+        }
+      ],
+      "category": "protocol-mutation",
+      "effect": "mutation",
+      "public": false,
+      "accountSensitive": true,
+      "requiresPermission": true,
+      "requiresUnlock": true,
+      "requiresApproval": false,
+      "protocol": "rpow",
+      "operation": "transfer",
+      "semanticIntent": null,
+      "releaseStatus": "not-authorized-in-this-release",
+      "releaseEvidence": null
+    },
+    {
+      "id": "rpowCreateCustodyRequest",
+      "requestMethod": "rpowCreateCustodyRequest",
+      "aliases": [],
+      "parameters": [
+        {
+          "name": "request",
+          "type": "unknown",
+          "optional": false
+        }
+      ],
+      "category": "protocol-mutation",
+      "effect": "mutation",
+      "public": false,
+      "accountSensitive": true,
+      "requiresPermission": true,
+      "requiresUnlock": true,
+      "requiresApproval": true,
+      "protocol": "rpow",
+      "operation": "transfer",
+      "semanticIntent": null,
+      "releaseStatus": "not-authorized-in-this-release",
+      "releaseEvidence": null
+    },
+    {
+      "id": "rpowExportRecovery",
+      "requestMethod": "rpowExportRecovery",
+      "aliases": [],
+      "parameters": [
+        {
+          "name": "request",
+          "type": "unknown",
+          "optional": false
+        }
+      ],
+      "category": "raw-signing",
+      "effect": "mutation",
+      "public": false,
+      "accountSensitive": true,
+      "requiresPermission": true,
+      "requiresUnlock": true,
+      "requiresApproval": true,
+      "protocol": "rpow",
+      "operation": "sign",
+      "semanticIntent": null,
+      "releaseStatus": "not-authorized-in-this-release",
+      "releaseEvidence": null
+    },
+    {
+      "id": "rpowGetCapabilities",
+      "requestMethod": "rpowGetCapabilities",
+      "aliases": [],
+      "parameters": [],
+      "category": "public-read",
+      "effect": "read",
+      "public": true,
+      "accountSensitive": false,
+      "requiresPermission": false,
+      "requiresUnlock": false,
+      "requiresApproval": false,
+      "protocol": null,
+      "operation": null,
+      "semanticIntent": null,
+      "releaseStatus": "available-without-protocol-authorization",
+      "releaseEvidence": null
+    },
+    {
+      "id": "rpowImportRecovery",
+      "requestMethod": "rpowImportRecovery",
+      "aliases": [],
+      "parameters": [
+        {
+          "name": "request",
+          "type": "unknown",
+          "optional": false
+        }
+      ],
+      "category": "raw-signing",
+      "effect": "mutation",
+      "public": false,
+      "accountSensitive": true,
+      "requiresPermission": true,
+      "requiresUnlock": true,
+      "requiresApproval": true,
+      "protocol": "rpow",
+      "operation": "sign",
+      "semanticIntent": null,
+      "releaseStatus": "not-authorized-in-this-release",
+      "releaseEvidence": null
+    },
+    {
+      "id": "rpowListCustody",
+      "requestMethod": "rpowListCustody",
+      "aliases": [],
+      "parameters": [],
+      "category": "account-read",
+      "effect": "read",
+      "public": false,
+      "accountSensitive": true,
+      "requiresPermission": true,
+      "requiresUnlock": true,
+      "requiresApproval": false,
+      "protocol": "rpow",
+      "operation": "read",
+      "semanticIntent": null,
+      "releaseStatus": "not-authorized-in-this-release",
+      "releaseEvidence": null
+    },
+    {
+      "id": "rpowSignIntent",
+      "requestMethod": "rpowSignIntent",
+      "aliases": [],
+      "parameters": [
+        {
+          "name": "request",
+          "type": "unknown",
+          "optional": false
+        }
+      ],
+      "category": "protocol-signing",
+      "effect": "sign",
+      "public": false,
+      "accountSensitive": true,
+      "requiresPermission": true,
+      "requiresUnlock": true,
+      "requiresApproval": true,
+      "protocol": "rpow",
+      "operation": "sign",
+      "semanticIntent": null,
+      "releaseStatus": "not-authorized-in-this-release",
+      "releaseEvidence": null
+    },
+    {
+      "id": "rpowSignOfferAction",
+      "requestMethod": "rpowSignOfferAction",
+      "aliases": [],
+      "parameters": [
+        {
+          "name": "request",
+          "type": "unknown",
+          "optional": false
+        }
+      ],
+      "category": "protocol-signing",
+      "effect": "sign",
+      "public": false,
+      "accountSensitive": true,
+      "requiresPermission": true,
+      "requiresUnlock": true,
+      "requiresApproval": true,
+      "protocol": "rpow",
+      "operation": "sign",
       "semanticIntent": null,
       "releaseStatus": "not-authorized-in-this-release",
       "releaseEvidence": null
@@ -840,6 +1151,30 @@
       "releaseEvidence": null
     },
     {
+      "id": "signDogecoinInscriptionTransfer",
+      "requestMethod": "signDogecoinInscriptionTransfer",
+      "aliases": [],
+      "parameters": [
+        {
+          "name": "request",
+          "type": "unknown",
+          "optional": false
+        }
+      ],
+      "category": "dogecoin",
+      "effect": "sign",
+      "public": false,
+      "accountSensitive": true,
+      "requiresPermission": true,
+      "requiresUnlock": true,
+      "requiresApproval": true,
+      "protocol": "doginals",
+      "operation": "transfer",
+      "semanticIntent": null,
+      "releaseStatus": "not-authorized-in-this-release",
+      "releaseEvidence": null
+    },
+    {
       "id": "signDogecoinMarketplaceAction",
       "requestMethod": "signDogecoinMarketplaceAction",
       "aliases": [],
@@ -901,6 +1236,11 @@
           "name": "type",
           "type": "string",
           "optional": false
+        },
+        {
+          "name": "intent",
+          "type": "{ protocol?: string }",
+          "optional": true
         }
       ],
       "category": "raw-signing",

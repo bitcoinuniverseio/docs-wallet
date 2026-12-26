@@ -4,7 +4,7 @@ description: What the password actually protects, how to set the auto-lock windo
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: frontend/ui/pages/Settings/ChangePasswordScreen.tsx, LockTimePage.tsx
 lifecycle: experimental
-lastVerified: 2026-09-01
+lastVerified: 2026-12-21
 ---
 
 **Intended reader:** everyone.
@@ -28,8 +28,9 @@ the wallet without it.
 
 ## Auto-lock
 
-**Settings**, then **Lock time**. The range runs from 30 seconds to 4 hours, with a default of 30
-minutes.
+**Settings**, then **Advanced**, then **Auto-lock**. Pick one choice from the list. The
+range runs from 30 seconds to 4 hours, with a default of 30 minutes. The list marks 5 minutes as
+**Recommended**.
 
 | Your situation | Suggested |
 | --- | --- |
@@ -38,11 +39,11 @@ minutes.
 | Home machine only you use | 30 minutes, the default |
 | Large holdings, anywhere | Shorter than feels convenient |
 
-You can also lock immediately from the wallet menu, which is worth doing every time you step away.
+You can also tap **Lock now** at the bottom of Settings, which is worth doing every time you step away.
 
 ## Changing your password
 
-**Settings**, then **Password**. You need the current one.
+**Settings**, then **Change password** under Security. You need the current one.
 
 Changing it re-encrypts the vault on this device. It does not change your recovery phrase, your keys,
 your addresses, or anything on any chain. A password change is not a response to a phrase compromise:

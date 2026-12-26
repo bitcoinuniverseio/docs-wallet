@@ -1,6 +1,6 @@
 ---
-// Journey directory: every guided journey with filters. The audience filter is
-// server-rendered from the query string, so it works without JavaScript.
+// Journey directory: every guided journey with filters. The site is static, so
+// the list is always complete and a small script narrows it in the browser.
 import journeys from '../../data/journeys.json';
 import ReleaseBadge from '../../components/badges/ReleaseBadge.astro';
 import RiskBadge from '../../components/badges/RiskBadge.astro';
@@ -8,33 +8,27 @@ import EstimatedTime from '../../components/EstimatedTime.astro';
 import { resolve } from '../../lib/nav';
 import BaseHead from '../../layouts/BaseGuide.astro';
 
-const audienceParam = Astro.url.searchParams.get('audience');
 const AUDIENCE_LABELS: Record<string, string> = {
   'new-user': 'New user',
   'wallet-user': 'Wallet user',
   developer: 'Developer',
   emergency: 'Emergency',
 };
-const visible = audienceParam ? journeys.filter((journey) => journey.audience.includes(audienceParam)) : journeys;
 ---
 
 <BaseHead
   title="Guided journeys"
   description="Step-by-step Universe Wallet walkthroughs with checkpoints, recovery paths, and progress that stays in your browser."
 >
-  <h1>Guided journeys</h1>
   <p>
-    Every journey is a sequence of steps that tells you what you are trying to achieve, what you
-    should see, what to do, what to check, what can go wrong, and whether the step is reversible.
-    Progress is stored only in this browser. Journey data was verified against the release shown on
-    each card.
+    Pick what you want to do and follow it step by step. Your progress stays in this browser.
   </p>
 
   <nav class="u-audience-filter" aria-label="Filter journeys by audience">
-    <a href={resolve('/journeys/')} class={!audienceParam ? 'is-active' : ''} aria-current={!audienceParam ? 'page' : undefined}>All</a>
+    <a href={resolve('/journeys/')} data-audience="" class="is-active" aria-current="page">All</a>
     {
       Object.entries(AUDIENCE_LABELS).map(([id, label]) => (
-        <a href={`${resolve('/journeys/')}?audience=${id}`} class={audienceParam === id ? 'is-active' : ''} aria-current={audienceParam === id ? 'page' : undefined}>
+        <a href={`${resolve('/journeys/')}?audience=${id}`} data-audience={id}>
           {label}
         </a>
       ))
@@ -43,8 +37,8 @@ const visible = audienceParam ? journeys.filter((journey) => journey.audience.in
 
   <ul class="u-journey-directory">
     {
-      visible.map((journey) => (
-        <li>
+      journeys.map((journey) => (
+        <li data-audiences={journey.audience.join(' ')}>
           <a class="u-journey-card" href={resolve(`/journeys/${journey.id}/`)}>
             <h3>{journey.title}</h3>
             <p>{journey.outcome}</p>
@@ -60,10 +54,35 @@ const visible = audienceParam ? journeys.filter((journey) => journey.audience.in
       ))
     }
   </ul>
-  {
-    visible.length === 0 && <p>No journey matches this audience yet.</p>
-  }
 </BaseHead>
+
+<script>
+  const links = [...document.querySelectorAll<HTMLAnchorElement>('.u-audience-filter [data-audience]')];
+  const items = [...document.querySelectorAll<HTMLElement>('.u-journey-directory > li')];
+  const show = (wanted: string | null) => {
+    const audience = links.some((link) => link.dataset.audience === wanted) ? (wanted ?? '') : '';
+    for (const link of links) {
+      const on = link.dataset.audience === audience;
+      link.classList.toggle('is-active', on);
+      if (on) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    }
+    for (const item of items) {
+      item.hidden = audience !== '' && !(item.dataset.audiences ?? '').split(' ').includes(audience);
+    }
+  };
+  const fromUrl = () => show(new URLSearchParams(location.search).get('audience'));
+  for (const link of links) {
+    link.addEventListener('click', (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey) return;
+      event.preventDefault();
+      history.pushState(null, '', link.href);
+      fromUrl();
+    });
+  }
+  window.addEventListener('popstate', fromUrl);
+  fromUrl();
+</script>
 
 <style>
   .u-audience-filter {

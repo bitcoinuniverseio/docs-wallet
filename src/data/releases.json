@@ -1,40 +1,16 @@
 {
   "schemaVersion": "universe-doc-releases-v1",
-  "generatedAt": "2026-09-02T17:14:40.501Z",
-  "defaultReleaseId": "wallet-1.7.5.8",
+  "generatedAt": "2026-12-22T22:15:23.346Z",
+  "defaultReleaseId": "wallet-2.0.25",
   "releases": [
     {
-      "id": "wallet-1.0.13-store",
-      "version": "1.0.13",
+      "id": "wallet-2.0.25",
+      "version": "2.0.25",
       "channel": "store",
       "publicationStatus": "published",
-      "publishedAt": "2025-04-15",
+      "publishedAt": "2026-12-22",
       "sourceCommit": null,
-      "capabilitySnapshotSha256": null,
-      "chains": [
-        {
-          "chain": "bitcoin",
-          "networks": [
-            "mainnet"
-          ]
-        }
-      ],
-      "documentationStatus": "reference-only",
-      "knownLimitations": [
-        "Predates the current documentation by more than a year; screens described here may not exist in this build.",
-        "Predates Zcash support entirely.",
-        "Protocol authorization state is not verifiable from this site for this build."
-      ],
-      "notes": "The build published to the Chrome Web Store in April 2025. Where this documentation and that build disagree, the installed build is correct for you."
-    },
-    {
-      "id": "wallet-1.7.5.8",
-      "version": "1.7.5.8",
-      "channel": "source-development",
-      "publicationStatus": "unpublished",
-      "publishedAt": null,
-      "sourceCommit": "cf0b6d60d00a3086f93b6be83375bbc90b2c4acd",
-      "capabilitySnapshotSha256": "d80abc66ab386b59d704c8ada9e3aba1cf029a1346c00c36bcf3d79aec3ea366",
+      "capabilitySnapshotSha256": "3865e2f7bb1f297ed54b533684a3ce81da55055072f337ef88c33ec3ba392942",
       "chains": [
         {
           "chain": "bitcoin",
@@ -43,6 +19,12 @@
             "signet",
             "testnet",
             "testnet4"
+          ]
+        },
+        {
+          "chain": "eip155",
+          "networks": [
+            "mainnet"
           ]
         },
         {
@@ -75,17 +57,17 @@
       ],
       "documentationStatus": "described",
       "knownLimitations": [
-        "This source tree authorizes 0 of 42 protocols; every write operation fails closed.",
-        "Not submitted to the Chrome Web Store; no user has this build unless they built it from source."
+        "0 of 43 protocols are authorized; every other protocol write fails closed.",
+        "Screens in the atlas and simulator come from the same version, built from source."
       ],
-      "notes": "The source tree every page on this site was verified against. Its capture set, simulator, and provider contract all pin this version."
+      "notes": "The build on the Chrome Web Store, and the version every page here was checked against."
     },
     {
-      "id": "wallet-qualification-candidate-2026-08",
-      "version": "1.7.5.8",
-      "channel": "candidate",
-      "publicationStatus": "unpublished",
-      "publishedAt": null,
+      "id": "wallet-1.0.13-store",
+      "version": "1.0.13",
+      "channel": "store",
+      "publicationStatus": "superseded",
+      "publishedAt": "2025-04-15",
       "sourceCommit": null,
       "capabilitySnapshotSha256": null,
       "chains": [
@@ -98,10 +80,9 @@
       ],
       "documentationStatus": "not-described",
       "knownLimitations": [
-        "A qualification campaign covering thirteen Zerdinals and ZRunes operations completed against one candidate commit, and that authorization was never published.",
-        "The candidate build is not documented on this site because no artifact users could install came from it."
+        "Replaced on the Chrome Web Store by the 2.0 builds."
       ],
-      "notes": "Recorded so the release history is honest: an authorizable artifact exists, and it has not been published."
+      "notes": "The first store build, kept so the release history is complete."
     }
   ]
 }

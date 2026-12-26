@@ -26,7 +26,7 @@ function Host({
   walletVersion: string;
 }) {
   const [scenario, setScenario] = useState(initialScenario);
-  const [status, setStatus] = useState('The simulator has not announced itself yet.');
+  const [status, setStatus] = useState('Loading the wallet…');
   const frameRef = useRef<HTMLIFrameElement>(null);
 
   const frameSrc = `${artifactPath}index.html#/scenario=${scenario}`;
@@ -39,10 +39,10 @@ function Host({
       if (typeof data.type !== 'string' || !data.type.startsWith('simulator-')) return;
       switch (data.type) {
         case 'simulator-ready':
-          setStatus(`Simulator ready: ${data.scenarioId ?? scenario}. Deterministic, offline, no keys.`);
+          setStatus('Ready. Tap anything.');
           break;
         case 'simulator-route':
-          setStatus(`Simulator showing route: ${data.route ?? ''}`);
+          setStatus('Ready. Tap anything.');
           break;
         case 'simulator-ack':
           break;
@@ -67,7 +67,7 @@ function Host({
       </p>
       <div class="u-explorer__toolbar">
         <label for="u-sim-scenario" style={{ alignSelf: 'center', fontSize: '0.88rem' }}>
-          Scenario
+          Screen
         </label>
         <select
           id="u-sim-scenario"
@@ -99,6 +99,13 @@ function Host({
       </div>
 
       <div class="u-simhost__frame-wrap">
+        <p class="u-simhost__sample">
+          <span class="u-badge u-badge--caution">
+            <span class="u-badge-dot" aria-hidden="true" />
+            Sample data
+          </span>
+          <span>Nothing here is real or sent.</span>
+        </p>
         <iframe
           ref={frameRef}
           key={scenario}
@@ -109,22 +116,21 @@ function Host({
           class="u-simhost__frame"
         />
       </div>
-      <p class="u-simhost__notes">
-        Inside the frame: the real wallet interface, driven by fixture data. It has no key, no
-        network, no extension access, and no storage beyond this page. Every approval button answers
-        with a simulated result; nothing can be signed, sent, or broadcast. Built from wallet{' '}
-        {walletVersion}.
-      </p>
     </div>
   );
 }
 
 export function mountSimulatorHost(el: HTMLElement) {
+  const scenarios = JSON.parse(el.dataset.scenarios ?? '[]') as Scenario[];
+  // The site is static, so ?scenario= links from journeys and the scenario
+  // list are read here at runtime. Only known scenario ids are accepted.
+  const requested = new URLSearchParams(window.location.search).get('scenario');
+  const fromUrl = scenarios.find((candidate) => candidate.id === requested)?.id;
   render(
     <Host
-      scenarios={JSON.parse(el.dataset.scenarios ?? '[]')}
+      scenarios={scenarios}
       artifactPath={el.dataset.artifact ?? '/simulator/'}
-      initialScenario={el.dataset.scenario ?? 'first-launch'}
+      initialScenario={fromUrl ?? el.dataset.scenario ?? 'first-launch'}
       walletVersion={el.dataset.walletVersion ?? ''}
     />,
     el,

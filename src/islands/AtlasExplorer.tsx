@@ -23,29 +23,62 @@ interface Capture {
   consumers: string[];
 }
 
+const FIRST = ['home', 'receive', 'send', 'connection-approval', 'history'];
+
+/** 'install-and-onboarding' reads as 'Install and onboarding'. */
+function plain(id: string): string {
+  if (id === 'oled') return 'OLED black';
+  if (id === 'nft-gallery') return 'Collectibles';
+  const words = id.replace(/-/g, ' ');
+  return words.charAt(0).toUpperCase() + words.slice(1);
+}
+
 function Explorer({ captures, base }: { captures: Capture[]; base: string }) {
   const [query, setQuery] = useState('');
   const [workflow, setWorkflow] = useState('');
   const [theme, setTheme] = useState('');
-  const [risk, setRisk] = useState('');
   const [deepLink, setDeepLink] = useState<string | null>(null);
 
   useEffect(() => {
-    const match = window.location.hash.match(/capture=([a-z0-9-]+)/i);
-    if (match) setDeepLink(match[1]);
+    const read = () => {
+      const match = window.location.hash.match(/capture=([a-z0-9-]+)/i);
+      setDeepLink(match ? match[1] : null);
+    };
+    read();
+    window.addEventListener('hashchange', read);
+    return () => window.removeEventListener('hashchange', read);
   }, []);
+
+  const showAll = () => {
+    setDeepLink(null);
+    window.history.replaceState(null, '', window.location.pathname);
+  };
 
   const workflows = useMemo(() => [...new Set(captures.map((capture) => capture.workflow))].sort(), [captures]);
   const themes = useMemo(() => [...new Set(captures.map((capture) => capture.theme))].sort(), [captures]);
-  const risks = useMemo(() => [...new Set(captures.map((capture) => capture.riskLevel))].sort(), [captures]);
+
+  // The same screen is captured at several widths. Browsing shows it once, and
+  // the screens people use every day come first.
+  const browse = useMemo(() => {
+    const widest = captures.filter(
+      (capture) =>
+        !/--360$/.test(capture.captureId) ||
+        !captures.some((other) => other.captureId === capture.captureId.replace(/--360$/, '--400')),
+    );
+    const rank = (capture: Capture) => {
+      if (capture.captureId.startsWith('home-populated')) return -1;
+      const at = FIRST.indexOf(capture.workflow);
+      return at === -1 ? FIRST.length : at;
+    };
+    return widest.slice().sort((a, b) => rank(a) - rank(b));
+  }, [captures]);
 
   const filtered = useMemo(() => {
     const needle = query.trim().toLowerCase();
-    return captures.filter((capture) => {
+    return (deepLink ? captures : browse).filter((capture) => {
+      if (deepLink) return capture.captureId === deepLink;
       if (workflow && capture.workflow !== workflow) return false;
       if (theme && capture.theme !== theme) return false;
-      if (risk && capture.riskLevel !== risk) return false;
-      if (deepLink) return capture.captureId === deepLink;
       if (!needle) return true;
       return (
         capture.publicTitle.toLowerCase().includes(needle) ||
@@ -54,47 +87,46 @@ function Explorer({ captures, base }: { captures: Capture[]; base: string }) {
         capture.workflow.toLowerCase().includes(needle)
       );
     });
-  }, [captures, query, workflow, theme, risk, deepLink]);
+  }, [captures, browse, query, workflow, theme, deepLink]);
 
   return (
     <div class="u-explorer" data-atlas-explorer>
       <div class="u-explorer__toolbar">
         <input
           type="search"
-          placeholder="Filter by title, caption, or state…"
-          aria-label="Filter captures"
+          placeholder="Search screens"
+          aria-label="Search screens"
           value={deepLink ? '' : query}
           onInput={(event) => {
-            setDeepLink(null);
+            if (deepLink) showAll();
             setQuery((event.target as HTMLInputElement).value);
           }}
         />
-        <select value={workflow} onChange={(event) => setWorkflow((event.target as HTMLSelectElement).value)} aria-label="Filter by workflow">
-          <option value="">All workflows</option>
+        <select value={workflow} onChange={(event) => setWorkflow((event.target as HTMLSelectElement).value)} aria-label="Topic">
+          <option value="">All topics</option>
           {workflows.map((name) => (
-            <option value={name}>{name}</option>
+            <option value={name}>{plain(name)}</option>
           ))}
         </select>
         <select value={theme} onChange={(event) => setTheme((event.target as HTMLSelectElement).value)} aria-label="Filter by theme">
           <option value="">All themes</option>
           {themes.map((name) => (
-            <option value={name}>{name}</option>
-          ))}
-        </select>
-        <select value={risk} onChange={(event) => setRisk((event.target as HTMLSelectElement).value)} aria-label="Filter by risk level">
-          <option value="">All risk levels</option>
-          {risks.map((name) => (
-            <option value={name}>{name}</option>
+            <option value={name}>{plain(name)}</option>
           ))}
         </select>
       </div>
 
       <p role="status" style={{ margin: '0 0 0.6rem', fontSize: '0.85rem', color: 'var(--u-dim)' }}>
-        {filtered.length} of {captures.length} verified captures
-        {deepLink ? ' (deep link to one capture - clear filters to browse)' : ''}
+        {deepLink ? (
+          <button type="button" class="u-button" onClick={showAll}>
+            Show all {browse.length} screens
+          </button>
+        ) : (
+          `${filtered.length} of ${browse.length} screens`
+        )}
       </p>
 
-      <ul class="u-atlas-grid">
+      <ul class={deepLink ? 'u-atlas-grid u-atlas-grid--one' : 'u-atlas-grid'}>
         {filtered.map((capture) => {
           const imgSrc = `${base}/${capture.imageWebp || `captures/${capture.captureId}.webp`}`;
           return (
@@ -112,7 +144,7 @@ function Explorer({ captures, base }: { captures: Capture[]; base: string }) {
                 <div class="u-atlas-card__body">
                   <span class="u-atlas-card__title">{capture.publicTitle}</span>
                   <span class="u-atlas-card__meta">
-                    {capture.workflow} · {capture.state} · {capture.theme}
+                    {plain(capture.workflow)} · {plain(capture.theme)}
                   </span>
                   <span class="u-atlas-card__caption">{capture.caption}</span>
                 </div>
@@ -121,7 +153,7 @@ function Explorer({ captures, base }: { captures: Capture[]; base: string }) {
           );
         })}
       </ul>
-      {filtered.length === 0 && <p class="u-explorer__empty">No capture matches these filters.</p>}
+      {filtered.length === 0 && <p class="u-explorer__empty">No screen matches. Try another word or topic.</p>}
     </div>
   );
 }

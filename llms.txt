@@ -6,10 +6,10 @@
 
 ## Facts that govern every claim on this site
 
-- Documented version: Universe Wallet 1.7.5.8, from the source tree.
-- Published version: 1.0.13, on the Chrome Web Store since 2025-04-15.
-- 1.7.5.8 has NOT been submitted or published.
-- Protocol authorization in the committed baseline: 0 of 42 protocols.
+- Screen Atlas documented baseline: Universe Wallet 2.0.25, from the screen snapshot.
+- Published Chrome Web Store version: 2.0.25 (item fjalkkkbjffhgdoheannkodafhemfdba, live since 22 December 2026).
+- Live Web Wallet: https://wallet.bitcoinuniverse.io/ (self-custody browser wallet with 11 documented / 10 broker-callable skills at /.well-known/agent-card.json).
+- Protocol authorization in the committed baseline: 0 of 43 protocols.
 - No protocol operation is available in any released build. Ordinary Bitcoin sending is also gated.
 - There is no fee bump, no speed up, and no child-pays-for-parent flow anywhere in the product.
 - Universe cannot recover a lost recovery phrase, move funds, or reverse a transaction.
@@ -19,15 +19,15 @@
 
 ## Start here
 
-- [Back up your recovery phrase](https://bitcoinuniverseio.github.io/docs-wallet/start/back-up): How to record the phrase so it survives fire, theft, moving house, and your own memory, and how to prove the backup actually works.
+- [Back up your recovery phrase or private key](https://bitcoinuniverseio.github.io/docs-wallet/start/back-up): How to record recovery phrases and case-sensitive WIF private keys accurately, and how Universe Wallet protects secrets on screen.
 - [Create a wallet](https://bitcoinuniverseio.github.io/docs-wallet/start/create-a-wallet): Generate a new 12-word wallet, choose a password, pick an address type, and finish the backup check before any money is involved.
 - [Receive for the first time](https://bitcoinuniverseio.github.io/docs-wallet/start/first-receive): Get an address, check it in more than one place, and use a small test amount before anything that matters.
 - [Send for the first time](https://bitcoinuniverseio.github.io/docs-wallet/start/first-send): Your first outgoing payment, done in the order that makes a mistake survivable, with the two facts about sending that surprise people most.
 - [Import an existing wallet](https://bitcoinuniverseio.github.io/docs-wallet/start/import-a-wallet): Bring a wallet in from a recovery phrase or a private key, including the derivation-path presets for Unisat, Sparrow, Xverse, and Ordinals Wallet.
 - [Install](https://bitcoinuniverseio.github.io/docs-wallet/start/install): Where the real extension is, which browsers can run it, which permissions it asks for, and how to check that what you installed is what you meant to install.
 - [Holding your own keys](https://bitcoinuniverseio.github.io/docs-wallet/start/self-custody): What self-custody actually transfers to you, the four irreversible facts it creates, and the habits that keep it survivable.
-- [Which version you are running](https://bitcoinuniverseio.github.io/docs-wallet/start/versions): The published Chrome Web Store build is 1.0.13 from April 2025. This documentation describes the 1.7.5.8 source tree, which has not been published. Here is exactly what that means for you.
-- [Universe Web Wallet](https://bitcoinuniverseio.github.io/docs-wallet/start/web-wallet): The extension-free Universe Web Wallet and Universe Shielded Wallet, why they are not yet available, how they differ from the extension, and what a wallet stored in a browser page can lose.
+- [Which version you are running](https://bitcoinuniverseio.github.io/docs-wallet/start/versions): Evidence-backed distinction between the live Universe Web Wallet (wallet.bitcoinuniverse.io), the live Chrome Web Store build (2.0.25), and the committed capability snapshot.
+- [Universe Web Wallet](https://bitcoinuniverseio.github.io/docs-wallet/start/web-wallet): The extension-free Universe Web Wallet and Universe Shielded Wallet, how they differ from the extension, and what a wallet stored in a browser page can lose.
 - [What Universe Wallet is](https://bitcoinuniverseio.github.io/docs-wallet/start/what-this-is): A self-custody browser extension for Bitcoin, Dogecoin, Zcash, and Fractal Bitcoin, built so that coins carrying digital artifacts never fund an ordinary payment.
 
 ## How it works
@@ -48,7 +48,7 @@
 - [Choose a fee](https://bitcoinuniverseio.github.io/docs-wallet/tasks/choose-a-fee): What the presets mean, how to pick a custom rate, and why the choice matters more here than in most wallets.
 - [Coin control](https://bitcoinuniverseio.github.io/docs-wallet/tasks/coin-control): Where manual coin selection actually exists in this build, what the locked-coins and coin-health screens show, and what is not available.
 - [Connect an application](https://bitcoinuniverseio.github.io/docs-wallet/tasks/connect-an-application): Approve a site's connection request, choose the idle window, and check the one line on the screen that a hostile page cannot forge.
-- [Hardware wallets](https://bitcoinuniverseio.github.io/docs-wallet/tasks/hardware-wallet): Keystone is the one hardware integration present in this build. Ledger and Trezor are shown as coming soon and cannot be connected.
+- [Hardware wallets and offline signing](https://bitcoinuniverseio.github.io/docs-wallet/tasks/hardware-wallet): How Universe Wallet reviews unsigned PSBTs, enforces one-use offline signing sessions, and verifies returned signatures before finalization.
 - [Inspect a Lightning invoice](https://bitcoinuniverseio.github.io/docs-wallet/tasks/inspect-lightning-invoice): Read invoice details without sending a payment.
 - [Locking and passwords](https://bitcoinuniverseio.github.io/docs-wallet/tasks/lock-and-password): What the password actually protects, how to set the auto-lock window, and what changing a password does and does not do.
 - [Manage connections](https://bitcoinuniverseio.github.io/docs-wallet/tasks/manage-connections): Identify connected sites by origin and chain, read the displayed connection state, and verify that revocation was saved.
@@ -59,14 +59,14 @@
 - [Send bitcoin](https://bitcoinuniverseio.github.io/docs-wallet/tasks/send): Make an outgoing payment, understand the replaceable flag, and know what the wallet does not offer if the transaction gets stuck.
 - [Sign a message](https://bitcoinuniverseio.github.io/docs-wallet/tasks/sign-a-message): What message signing proves, why the wallet has no screen for composing one yourself, and why raw data signing is off by default.
 - [Switch chain and network](https://bitcoinuniverseio.github.io/docs-wallet/tasks/switch-chain-and-network): Change which chain and network the wallet is showing, and understand what that does to connected sites and to your addresses.
-- [Watch-only wallets](https://bitcoinuniverseio.github.io/docs-wallet/tasks/watch-only): What the cold-wallet import actually is in this build, where its entry point lives, and what you cannot do with it.
+- [Watch-only wallets](https://bitcoinuniverseio.github.io/docs-wallet/tasks/watch-only): Watch a Bitcoin address, extended public key, public descriptor, COLDCARD Generic JSON, or Sparrow export without moving private keys or using a camera.
 
 ## Assets and protocols
 
 - [Dogecoin marketplace](https://bitcoinuniverseio.github.io/docs-wallet/assets/dogecoin-marketplace): What the wallet verifies before signing an integrated Dogecoin marketplace transaction, and what it still leaves for you to check.
 - [Media and large portfolios](https://bitcoinuniverseio.github.io/docs-wallet/assets/media-and-performance): How the wallet renders thousands of assets without stalling, where images come from, and what a dimmed number means.
 - [The protocol registry](https://bitcoinuniverseio.github.io/docs-wallet/assets/protocol-registry): Every protocol the wallet knows about, the chains it runs on, the operations the product intends, and what this release actually authorizes.
-- [What this release authorizes](https://bitcoinuniverseio.github.io/docs-wallet/assets/support-state): The generated answer to which protocol operations Universe Wallet 1.7.5.8 authorizes, and why the number is what it is.
+- [What this release authorizes](https://bitcoinuniverseio.github.io/docs-wallet/assets/support-state): The generated answer to which protocol operations the documented Universe Wallet build authorizes, and why the number is what it is.
 - [What a digital artifact is](https://bitcoinuniverseio.github.io/docs-wallet/assets/what-a-digital-artifact-is): How an inscription, a token balance, and a rare satoshi actually exist on Bitcoin, and why that makes them fragile in an ordinary wallet.
 - [Why an action is unavailable](https://bitcoinuniverseio.github.io/docs-wallet/assets/why-unavailable): What the unavailable screen means, what it is not, and the list of things that will not change it.
 - [Zcash market listings](https://bitcoinuniverseio.github.io/docs-wallet/assets/zcash-market-listings): Review Zerdinal listings and full token lots with exact total prices, clear quantities, and a separate purchase approval.
@@ -83,9 +83,9 @@
 - [Capability evidence](https://bitcoinuniverseio.github.io/docs-wallet/reference/capability-evidence): The rule that decides whether an operation ships, what counts as evidence, and how to check a claim yourself instead of taking anyone's word.
 - [Diagram conventions](https://bitcoinuniverseio.github.io/docs-wallet/reference/diagram-conventions): The rules every diagram on this site follows, so that a contributor can add one that matches and a reader knows what the drawing is claiming.
 - [Glossary](https://bitcoinuniverseio.github.io/docs-wallet/reference/glossary): The words this documentation uses, defined precisely, including the ones that mean something different here than elsewhere.
-- [Known limitations](https://bitcoinuniverseio.github.io/docs-wallet/reference/known-limitations): Every limit of Universe Wallet 1.7.5.8 that could be established from source, including the ones that are inconvenient to admit.
+- [Known limitations](https://bitcoinuniverseio.github.io/docs-wallet/reference/known-limitations): Every limit of Universe Wallet that could be established from source, including the ones that are inconvenient to admit.
 - [Release notes](https://bitcoinuniverseio.github.io/docs-wallet/reference/release-notes): What changed between the wallet builds this documentation can verify, and what has and has not reached users.
-- [Supported features](https://bitcoinuniverseio.github.io/docs-wallet/reference/supported-features): What is present with no gate, what is present behind a release gate, and what does not exist at all in Universe Wallet 1.7.5.8.
+- [Supported features](https://bitcoinuniverseio.github.io/docs-wallet/reference/supported-features): What is present with no gate, what is present behind a release gate, and what does not exist at all in the documented Universe Wallet build.
 
 ## Developers
 
