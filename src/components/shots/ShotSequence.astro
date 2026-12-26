@@ -6,7 +6,8 @@ import ProductShot from './ProductShot.astro';
 import { getCapture } from '../../lib/captures';
 
 interface Props {
-  steps: { captureId: string; label: string }[];
+  /** A step shows a capture, or says in a few points what to do where no capture exists. */
+  steps: { label: string; captureId?: string; points?: { title: string; text: string }[] }[];
   danger?: boolean;
 }
 const { steps, danger = false } = Astro.props;
@@ -17,7 +18,17 @@ const { steps, danger = false } = Astro.props;
     steps.map((step) => (
       <li>
         <p class="u-sequence__label">{step.label}</p>
-        <ProductShot captureId={step.captureId} compact danger={danger} />
+        {step.captureId && <ProductShot captureId={step.captureId} compact plain danger={danger} />}
+        {step.points && (
+          <ul class="u-sequence__points">
+            {step.points.map((point) => (
+              <li>
+                <b>{point.title}</b>
+                <span>{point.text}</span>
+              </li>
+            ))}
+          </ul>
+        )}
       </li>
     ))
   }
@@ -29,10 +40,11 @@ const { steps, danger = false } = Astro.props;
     padding: 0;
     list-style: none;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
     gap: 1.25rem;
   }
-  .u-sequence li {
+  .u-sequence > li {
+    margin: 0;
     border: 1px solid var(--u-hairline);
     border-radius: var(--u-radius-lg);
     background: var(--u-surface);
@@ -42,11 +54,24 @@ const { steps, danger = false } = Astro.props;
   }
   .u-sequence__label {
     font-weight: 700;
-    font-size: 0.92rem;
+    font-size: 1.0625rem;
     margin: 0 0 0.5rem;
   }
   .u-sequence :global(.u-shot) {
-    margin: auto auto 0 auto;
+    margin: 0 auto;
     max-inline-size: 220px;
+    text-align: center;
+  }
+  .u-sequence__points {
+    display: grid;
+    gap: 1rem;
+    margin: 0.25rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .u-sequence__points li {
+    display: grid;
+    gap: 0.15rem;
+    margin: 0;
   }
 </style>
