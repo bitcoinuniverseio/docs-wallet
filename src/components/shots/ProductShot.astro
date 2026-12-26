@@ -17,8 +17,10 @@ interface Props {
   danger?: boolean;
   /** Hide the provenance disclosure. Default keeps it. */
   compact?: boolean;
+  /** Only the picture and its sample label, for a step that already says what it shows. */
+  plain?: boolean;
 }
-const { captureId, wide = false, danger = false, compact = false } = Astro.props;
+const { captureId, wide = false, danger = false, compact = false, plain = false } = Astro.props;
 
 // Development placeholder: until the wallet capture export is imported, the
 // catalog is empty and every shot renders this explicit pending state instead
@@ -67,21 +69,27 @@ const base = import.meta.env.BASE_URL.replace(/$/, '');
             />
           </picture>
         </div>
-        <button
-          class="u-button u-shot__zoom"
-          type="button"
-          data-lightbox-trigger={capture.captureId}
-          aria-label={`Enlarge: ${capture.publicTitle}`}
-        >
-          Enlarge
-        </button>
+        {!plain && (
+          <button
+            class="u-button u-shot__zoom"
+            type="button"
+            data-lightbox-trigger={capture.captureId}
+            aria-label={`Enlarge: ${capture.publicTitle}`}
+          >
+            Enlarge
+          </button>
+        )}
       </div>
       <figcaption class="u-shot__caption">
         <span class="u-badge u-badge--caution u-shot__sample">Sample data</span>
-        {capture.publicTitle} - {capture.caption}
-        <span class="u-shot__meta">
-          ({capture.theme} theme, {capture.viewport.width}px, wallet {capture.walletVersion})
-        </span>
+        {!plain && (
+          <>
+            {capture.publicTitle} - {capture.caption}
+            <span class="u-shot__meta">
+              ({capture.theme} theme, {capture.viewport.width}px, wallet {capture.walletVersion})
+            </span>
+          </>
+        )}
       </figcaption>
       {
         !compact && (
@@ -108,7 +116,7 @@ const base = import.meta.env.BASE_URL.replace(/$/, '');
 
 <!-- The lightbox dialog lives with the shot so focus returns to its trigger. -->
 {
-  capture && (
+  capture && !plain && (
     <dialog class="u-lightbox-dialog" data-lightbox={capture.captureId} aria-label={capture.publicTitle}>
       <div class="u-lightbox-bar">
         <span>{capture.publicTitle} - wallet {capture.walletVersion}</span>

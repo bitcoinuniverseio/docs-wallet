@@ -1,0 +1,45 @@
+---
+title: Create a wallet
+description: Set a password, write down 12 words, check them, and your wallet is ready.
+sourceRepo: bitcoinuniverseio/wallet
+sourcePath: frontend/ui/pages/Account/CreateHDWalletScreen.tsx, frontend/ui/pages/Account/CreatePasswordScreen.tsx
+lifecycle: experimental
+lastVerified: 2026-12-27
+---
+
+import ShotSequence from '../../../components/shots/ShotSequence.astro';
+
+Have a pen and paper ready, and make sure nobody can see your screen.
+
+<ShotSequence
+  steps={[
+    { label: '1. Tap Create new wallet', captureId: 'welcome--dark--400' },
+    { label: '2. Choose a password', captureId: 'create-password--dark--400' },
+    {
+      label: '3. Write down 12 words',
+      points: [
+        { title: 'On paper, in order', text: 'No photo, and never typed anywhere.' },
+        { title: 'Tap the words you wrote', text: 'The wallet checks your copy.' },
+        { title: 'Keep the suggested address type', text: 'It is right for Bitcoin.' },
+      ],
+    },
+  ]}
+/>
+
+Want to hold inscriptions? Choose [Taproot](/docs-wallet/concepts/addresses) as the address type.
+
+:::danger[The 12 words are your wallet]
+Anyone who has them can take everything. If you lose them, nobody can get them back for you. The
+password only unlocks this device.
+:::
+
+## Try your words before you add money
+
+Restore the wallet from your paper in a second browser profile. The first address should be the same.
+If it is not, a word, the order or the address type differs. An empty wallet costs nothing to redo.
+
+## Next
+
+- [Receive for the first time](/docs-wallet/start/first-receive)
+- [Keep your words safe](/docs-wallet/start/back-up)
+- [Bring in a wallet you already have](/docs-wallet/start/import-a-wallet)
