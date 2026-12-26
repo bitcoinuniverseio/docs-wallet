@@ -34,9 +34,10 @@ coins.
 | --- | --- |
 | Chrome 88 or later | Yes. This is the target. The packaged extension declares Manifest V3 with a minimum Chrome version of 88. |
 | Edge, Brave, Opera, other Chromium browsers | The same package runs on Chromium at that version or later. There is no separate store listing for them. |
+| Web Wallet (desktop and mobile browsers) | Live at [wallet.bitcoinuniverse.io](https://wallet.bitcoinuniverse.io) with an offline Bitcoin payment request checker at `/request`. |
+| iOS and Android native apps | Offline watch-only Receive and Check preview targets exist in the Wallet repository (`native/ios-wallet` and `native/android-wallet`), but no App Store, TestFlight, or Google Play release is published yet. Use Web Wallet on iPhone, iPad, and Android devices. |
 | Firefox | Build targets exist in the source tree, but no Firefox listing is published. Treat Firefox as unavailable. |
-| Safari | Not supported. |
-| Mobile browsers | Not supported. Browser extensions do not run on mobile Chrome or mobile Safari. |
+| Safari | Browser extensions are not published for Safari. Use Web Wallet in Safari instead. |
 
 ## Permissions it asks for
 

@@ -29,9 +29,9 @@ Address confusion is the failure mode here, and it is silent.
 - **Check the first four and last four characters** against what the sender sees, out loud if
   possible. Clipboard-replacement malware changes the middle.
 - **Check the prefix matches the network.** A mainnet Bitcoin address starts `bc1q`, `bc1p`, `3`, or
-  `1`. Test network addresses look different. Sending mainnet coins to a testnet address, or the
-  reverse, does not bounce back.
+  `1`. Test network addresses look different (`tb1`, `m`, `n`, or `2`), and Bitcoin Signet and Testnet4 share the same `tb1` encoding, so confirm the target test network explicitly before sending.
 - **Check the chain.** A Bitcoin address is not a Dogecoin address. Nothing will warn the sender.
+- **Check payment links offline before continuing.** Web Wallet (`/request`), Chrome Universal Pay, and the watch-only native preview targets replay the same BIP-321 conformance rules: exact satoshi parsing up to 21,000,000 BTC, standard 546-sat dust warnings, fail-closed rejection of unknown `req-*` parameters, and local rejection of private keys, recovery phrases, or extended keys (`xprv`/`xpub`). Continuation links never place addresses, amounts, or labels in URL query strings.
 
 ## Expected result
 
