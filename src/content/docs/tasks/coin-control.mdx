@@ -13,7 +13,7 @@ import { Aside } from '@astrojs/starlight/components';
 **Goal:** control over selection, or a clear understanding of where you do not have it.
 **Prerequisites:** an unlocked wallet.
 **Safety:** selecting the wrong coin is how an artifact gets spent. The protection described in
-[Protected outputs](/docs-wallet/concepts/protected-outputs) is what stops that on the default path.
+[Protected coins](/docs-wallet/concepts/protected-outputs) is what stops that on the default path.
 
 <Aside type="caution" title="Where manual selection exists, and where it does not">
 In Universe Wallet, manual coin selection is offered **inside the PSBT approval flow**, where
@@ -79,11 +79,11 @@ restore will not bring them back.
 | What you see | What it means |
 | --- | --- |
 | No coin picker on the send screen | Correct for this build. Selection is offered in the PSBT approval flow, not the send flow. |
-| A coin you want to spend is not selectable | It is protected. See [Protected outputs](/docs-wallet/concepts/protected-outputs). |
+| A coin you want to spend is not selectable | It is protected. See [Protected coins](/docs-wallet/concepts/protected-outputs). |
 | Consolidation says it is not available in this build | The `bitcoin/send` gate is not authorized in your release |
 
 ## Related
 
-- [Protected outputs](/docs-wallet/concepts/protected-outputs)
+- [Protected coins](/docs-wallet/concepts/protected-outputs)
 - [Inputs, outputs, fees, change](/docs-wallet/concepts/inputs-outputs-fees)
 - [Check a request from a site](/docs-wallet/tasks/review-a-psbt)

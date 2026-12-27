@@ -18,7 +18,7 @@ arrives, rather than waiting for everything before showing anything.
 - The balance expands into **Spendable**, **Protected**, and **Pending**. Protected is currency held
   inside outputs that also carry inscriptions, runes, or other assets. The Portfolio screen repeats
   the spendable and protected split next to the total. See
-  [Protected outputs](/docs-wallet/concepts/protected-outputs).
+  [Protected coins](/docs-wallet/concepts/protected-outputs).
 - The protocol picker lists protocols you hold first, then each group. Protocols with nothing held
   stay reachable but step back. Search, arrow keys, Enter, and Shift with Enter to pin all work from
   the keyboard.

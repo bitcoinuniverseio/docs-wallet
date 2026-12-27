@@ -11,7 +11,7 @@ lastVerified: 2026-09-01
 [Address types](/docs-wallet/concepts/address-types).
 
 **Approval.** The screen the wallet puts in front of you before it signs anything. See
-[Review a transaction](/docs-wallet/tasks/review-a-transaction).
+[Check before you send](/docs-wallet/tasks/review-a-transaction).
 
 **Authorized.** In this documentation, an operation the exact build you are running carries evidence
 for. Not the same as implemented. See [Capability evidence](/docs-wallet/reference/capability-evidence).
@@ -56,7 +56,7 @@ one output.
 
 **Protected.** A coin the wallet will not select for an ordinary payment, because it carries an
 asset, a rare-satoshi candidate, a lock you set, or because the check could not complete. See
-[Protected outputs](/docs-wallet/concepts/protected-outputs).
+[Protected coins](/docs-wallet/concepts/protected-outputs).
 
 **PSBT.** Partially signed Bitcoin transaction. A draft someone else built that can collect signatures
 over time. See [Check a request from a site](/docs-wallet/tasks/review-a-psbt).

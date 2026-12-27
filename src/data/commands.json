@@ -3,7 +3,7 @@
     { "id": "task-install", "label": "Install the wallet", "group": "tasks", "href": "/start/install", "description": "Install from the official listing and verify it", "keywords": ["install", "setup", "extension"] },
     { "id": "task-receive", "label": "Receive", "group": "tasks", "href": "/tasks/receive", "description": "Show and share your address safely", "keywords": ["address", "qr", "get paid"] },
     { "id": "task-send", "label": "Send", "group": "tasks", "href": "/tasks/send", "description": "Send, including when this build cannot send", "keywords": ["transfer", "pay", "unavailable"] },
-    { "id": "task-review", "label": "Review a transaction", "group": "tasks", "href": "/tasks/review-a-transaction", "description": "Read an approval before you sign", "keywords": ["approve", "sign", "check"] },
+    { "id": "task-review", "label": "Check before you send", "group": "tasks", "href": "/tasks/review-a-transaction", "description": "Read an approval before you sign", "keywords": ["approve", "sign", "check"] },
     { "id": "task-psbt", "label": "Review a PSBT", "group": "tasks", "href": "/tasks/review-a-psbt", "description": "Partial transactions: inputs you own and inputs you do not", "keywords": ["psbt", "multisig"] },
     { "id": "task-sign-message", "label": "Sign a message", "group": "tasks", "href": "/tasks/sign-a-message", "description": "What a message signature commits to", "keywords": ["signature", "prove"] },
     { "id": "task-connect", "label": "Connect an application", "group": "tasks", "href": "/tasks/connect-an-application", "description": "What connecting grants and what it never grants", "keywords": ["dapp", "connect", "permission"] },

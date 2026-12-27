@@ -1,88 +1,52 @@
 ---
-title: Protected outputs
-description: Why part of your balance refuses to spend, what puts a coin into that state, and why a coin the wallet could not check is held back rather than released.
+title: Protected coins
+description: Why you cannot spend all of your balance, what the wallet holds back so your inscriptions stay safe, and how to use such a coin on purpose.
 sourceRepo: bitcoinuniverseio/wallet
-sourcePath: README.md, docs/STORE-LISTING.md
+sourcePath: frontend/ui/pages/Utxo/LockedUtxosScreen.tsx
 lifecycle: experimental
-lastVerified: 2026-09-01
+lastVerified: 2026-12-27
 ---
 
-import Diagram from '../../../components/Diagram.astro';
-import ProtectedOutputs from '../../../components/diagrams/ProtectedOutputs.astro';
-import { Aside } from '@astrojs/starlight/components';
+import ProductShot from '../../../components/shots/ProductShot.astro';
 
-On Bitcoin, an inscription lives inside an ordinary coin. There is no separate container for it. A
-wallet that treats every coin as plain money can hand your collectible to a miner as change, and that
-is the single most common way inscriptions are lost.
+An inscription lives on a normal bitcoin coin. Spend that coin, and the inscription is gone too. So the wallet holds
+such coins back.
 
-Universe Wallet classifies every coin before it can be selected. Coins that carry something are held
-back from ordinary payments.
+<ProductShot captureId="protected-outputs-populated--dark--400" compact plain />
 
-<Diagram title="How asset-bearing coins are kept out of an ordinary payment">
-  <ProtectedOutputs />
-  <span slot="caption">
-    Protected value still counts in your <b>total</b> balance. It does not count as <b>available</b>.
-    That gap between the two numbers is the feature working, not a fault.
-  </span>
-</Diagram>
+## Which coins
 
-## What puts a coin into the protected state
+- Coins with an inscription, a rune, another token or a rare sat.
+- Coins you locked yourself.
+- Coins the wallet could not check yet.
 
-A coin is shown as Protected when it carries any of the following:
-
-- an inscription,
-- an indexed protocol balance,
-- a rare-satoshi candidate,
-- a lock you applied yourself.
-
-And one more, which is the important one:
-
-<Aside type="caution" title="Unknown is treated as unsafe">
-If the wallet cannot complete the check, because an indexer is unreachable or a lookup timed out, the
-coin stays protected. It is not released on the assumption that it is probably fine. A wallet that
-guesses in your favour when it cannot see is a wallet that eventually guesses wrong with something
-irreplaceable.
-</Aside>
-
-## What that means in practice
+## What you may notice
 
 | You see | Why |
 | --- | --- |
-| Total balance higher than available balance | Some coins are protected. The difference is exactly the protected amount. |
-| A payment says there are not enough funds | The available pool is smaller than the amount plus fee, even though the total is larger. |
-| More is protected than usual today | An indexer may be lagging or unreachable, so coins that are normally clear are being held back. |
-| A protected coin holds a very small amount, like 546 satoshis | That is normal. Asset-bearing outputs are usually near the dust limit, because the value is what is written on them, not what they hold. |
+| **Available** is less than your balance | The rest is protected. |
+| Not enough bitcoin, but you have some | Add a little plain bitcoin. The protected coins stay where they are. |
+| A coin of only 546 sats | Normal. Its value is what sits on it. |
+| **Some coins couldn't be checked** | Press **Retry**. |
 
-## Spending a protected coin on purpose
+## Use one on purpose
 
-You can. It is deliberately not on the default path.
+To send an inscription or a token, open it and press **Send**. You do not need to unlock anything.
+Is there no **Send**? [Why an action is missing](/docs-wallet/assets/why-unavailable)
 
-Moving an artifact uses the flow built for that asset, not the plain send screen, and it asks you to
-confirm by name before the coin can be selected. Those flows sit behind protocol release gates, so
-whether they are available in your build depends on that build. See
-[What this release authorizes](/docs-wallet/assets/support-state).
+To spend the coin as plain bitcoin:
 
-If you set the lock yourself, you can remove it yourself. Locks you set are device settings, and they
-do not travel with your recovery phrase.
+1. Open **Discover**, then **Coin Control**.
+2. Select the coin and press **Allow in sends**.
+3. Confirm. **Whatever sits on the coin goes with it.**
 
-## Where to see the list
+## What this cannot stop
 
-The **Locked coins** screen lists the coins currently being held back and why. It has no protocol
-gate, so it is present regardless of what your build authorizes. The **Coin health** screen shows the
-overall shape of your coin set, including how much is protected.
+- **A request you sign yourself.** The wallet warns you with **RESERVED COINS**, but you decide.
+- **Tokens the wallet does not know.** Their coins look like plain bitcoin.
+- **Another wallet with the same phrase.** It may spend everything.
 
-## What this does not protect you from
+## Next
 
-- **Signing a transaction that someone else built.** If you approve a PSBT that spends a protected
-  coin, it is spent. Classification informs the review screen; it does not veto your approval. See
-  [Check a request from a site](/docs-wallet/tasks/review-a-psbt).
-- **Assets the wallet cannot recognise.** Protection depends on knowing an asset is there. A protocol
-  the wallet does not index cannot be classified, and a coin carrying it can look plain.
-- **Another wallet using the same phrase.** Protection is a Universe Wallet behaviour. Import the same
-  phrase into a wallet without it and every coin becomes ordinary money again.
-
-## Related
-
-- [Coin control](/docs-wallet/tasks/coin-control)
-- [Inputs, outputs, fees, change](/docs-wallet/concepts/inputs-outputs-fees)
-- [What a digital artifact is](/docs-wallet/assets/what-a-digital-artifact-is)
+- [Choose your coins](/docs-wallet/tasks/coin-control)
+- [Check before you send](/docs-wallet/tasks/review-a-transaction)

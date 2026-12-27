@@ -49,7 +49,7 @@ That is not a bug in that wallet. It is a wallet doing exactly its job, on a cha
 is invisible without an extra layer of interpretation.
 
 Universe Wallet adds that layer before coin selection, which is the whole point of
-[Protected outputs](/docs-wallet/concepts/protected-outputs).
+[Protected coins](/docs-wallet/concepts/protected-outputs).
 
 ## Why "supported" is a stronger word here than elsewhere
 
