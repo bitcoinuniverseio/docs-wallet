@@ -38,7 +38,7 @@
 - [Chains and networks](https://bitcoinuniverseio.github.io/docs-wallet/concepts/chains-and-networks): The ten networks the wallet can switch between, what switching does and does not change, and why a test network address must never receive real money.
 - [Confidence marks](https://bitcoinuniverseio.github.io/docs-wallet/concepts/confidence-marks): Every interpreted fact on an approval screen carries EXACT, ESTIMATED, or UNKNOWN. What each one means, and why unknown is never rounded to zero.
 - [What a site can see](https://bitcoinuniverseio.github.io/docs-wallet/concepts/connections): What a connected site gets, what it never gets, how the connection ends, and what stays valid after you disconnect.
-- [Inputs, outputs, fees, change](https://bitcoinuniverseio.github.io/docs-wallet/concepts/inputs-outputs-fees): What a Bitcoin transaction is actually made of, why the fee is not a field you fill in, and why a missing change output is the most expensive thing you can fail to notice.
+- [How coins and change work](https://bitcoinuniverseio.github.io/docs-wallet/concepts/inputs-outputs-fees): Why a payment uses whole coins, what comes back to you, and where the fee comes from.
 - [Protected coins](https://bitcoinuniverseio.github.io/docs-wallet/concepts/protected-outputs): Why you cannot spend all of your balance, what the wallet holds back so your inscriptions stay safe, and how to use such a coin on purpose.
 - [What a signature allows](https://bitcoinuniverseio.github.io/docs-wallet/concepts/what-a-signature-authorizes): Connecting, signing a text, signing a payment and offering an item for sale, and what each one lets somebody else do.
 

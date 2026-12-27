@@ -85,7 +85,7 @@ interchangeable with mainnet.
 anyone.
 
 **UTXO, unspent transaction output.** A coin you own that has not yet been spent. What "your balance"
-is actually made of. See [Inputs, outputs, fees, change](/docs-wallet/concepts/inputs-outputs-fees).
+is actually made of. See [How coins and change work](/docs-wallet/concepts/inputs-outputs-fees).
 
 **Virtual byte, vB.** The unit transaction size is measured in for fee purposes.
 

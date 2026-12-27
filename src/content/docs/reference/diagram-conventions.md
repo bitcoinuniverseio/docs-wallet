@@ -34,7 +34,8 @@ across a theme switch. Arrowheads are explicit paths with their own class.
 see it gets the whole point rather than a shape inventory.
 
 **Legible on a phone.** A diagram scrolls inside its own focusable frame on a narrow screen rather
-than shrinking until its labels are unreadable. The frame is keyboard reachable.
+than shrinking until its labels are unreadable. The frame is keyboard reachable. Better still, draw it 340 wide
+and add the class `u-dg--phone`: then it fits without scrolling.
 
 **Synthetic values only.** Every address, balance, transaction id, outpoint, and site name is
 invented. Nothing in any diagram comes from a real wallet.
@@ -52,7 +53,7 @@ honest substitute. See [What it cannot do yet](/docs-wallet/reference/known-limi
 | Diagram | Explains | Appears on |
 | --- | --- | --- |
 | Address lanes | One phrase, four address types, and why there is no asset address | [Payment and asset addresses](/docs-wallet/concepts/addresses) |
-| Transaction anatomy | Inputs, outputs, fee, and change, with arithmetic that adds up | [Inputs, outputs, fees, change](/docs-wallet/concepts/inputs-outputs-fees) |
+| Transaction anatomy | Coins in, coins out, with arithmetic that adds up | [How coins and change work](/docs-wallet/concepts/inputs-outputs-fees) |
 | Backup and recovery | Which loss the phrase covers, and the one it does not | [Backup and recovery](/docs-wallet/concepts/backup-and-recovery) |
 | Release evidence | Why an action appears only when evidence covers the path | [Capability evidence](/docs-wallet/reference/capability-evidence) |
 

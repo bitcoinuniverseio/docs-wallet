@@ -164,7 +164,7 @@ export default defineConfig({
           items: [
             { label: 'Payment and asset addresses', slug: 'concepts/addresses' },
             { label: 'Address types', slug: 'concepts/address-types' },
-            { label: 'Inputs, outputs, fees, change', slug: 'concepts/inputs-outputs-fees' },
+            { label: 'How coins and change work', slug: 'concepts/inputs-outputs-fees' },
             { label: 'Protected coins', slug: 'concepts/protected-outputs' },
             { label: 'What a signature allows', slug: 'concepts/what-a-signature-authorizes' },
             { label: 'What a site can see', slug: 'concepts/connections' },
