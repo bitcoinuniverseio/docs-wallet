@@ -46,7 +46,7 @@
 
 - [See your payments](https://bitcoinuniverseio.github.io/docs-wallet/tasks/activity): Find a payment, see if it arrived, and know what to do when it takes long.
 - [Choose a fee](https://bitcoinuniverseio.github.io/docs-wallet/tasks/choose-a-fee): Pay more to go faster. What each choice means, and when to wait.
-- [Coin control](https://bitcoinuniverseio.github.io/docs-wallet/tasks/coin-control): Where manual coin selection actually exists in this build, what the locked-coins and coin-health screens show, and what is not available.
+- [Coin control](https://bitcoinuniverseio.github.io/docs-wallet/tasks/coin-control): See which coins your wallet holds, check their health, choose coins when a site asks you to sign, and tidy up many small coins safely.
 - [Connect to a site](https://bitcoinuniverseio.github.io/docs-wallet/tasks/connect-an-application): What a site can see, what it can never do, and how to spot a fake one.
 - [Hardware wallets and offline signing](https://bitcoinuniverseio.github.io/docs-wallet/tasks/hardware-wallet): How Universe Wallet reviews unsigned PSBTs, enforces one-use offline signing sessions, and verifies returned signatures before finalization.
 - [Inspect a Lightning invoice](https://bitcoinuniverseio.github.io/docs-wallet/tasks/inspect-lightning-invoice): Read invoice details without sending a payment.
@@ -60,7 +60,7 @@
 - [Sign a message](https://bitcoinuniverseio.github.io/docs-wallet/tasks/sign-a-message): What message signing proves, why the wallet has no screen for composing one yourself, and why raw data signing is off by default.
 - [Set a spending limit](https://bitcoinuniverseio.github.io/docs-wallet/tasks/spending-limits): Let an app or an AI agent pay small amounts for you, with a limit per payment and per day that you can stop at any time.
 - [Switch chain and network](https://bitcoinuniverseio.github.io/docs-wallet/tasks/switch-chain-and-network): Change which chain and network the wallet is showing, and understand what that does to connected sites and to your addresses.
-- [Watch-only wallets](https://bitcoinuniverseio.github.io/docs-wallet/tasks/watch-only): Watch a Bitcoin address, extended public key, public descriptor, COLDCARD Generic JSON, or Sparrow export without moving private keys or using a camera.
+- [Watch-only wallets](https://bitcoinuniverseio.github.io/docs-wallet/tasks/watch-only): See the balance of a Bitcoin wallet without its keys, from an address, a public key or a file of your hardware wallet. Watching can never spend.
 
 ## Assets and protocols
 
