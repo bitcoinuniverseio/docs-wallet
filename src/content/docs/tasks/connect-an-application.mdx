@@ -1,0 +1,57 @@
+---
+title: Connect to a site
+description: What a site can see, what it can never do, and how to spot a fake one.
+sourceRepo: bitcoinuniverseio/wallet
+sourcePath: frontend/ui/pages/Approval/components/Connect.tsx
+lifecycle: experimental
+lastVerified: 2026-12-27
+---
+
+import ShotSequence from '../../../components/shots/ShotSequence.astro';
+
+Connecting shows a site one of your addresses. It cannot move your coins.
+
+<ShotSequence
+  steps={[
+    {
+      label: '1. Pick Universe Wallet on the site',
+      points: [
+        { title: 'A wallet window opens', text: 'Nothing happened yet.' },
+        { title: 'No window?', text: 'Open the wallet from its icon and try again.' },
+      ],
+    },
+    { label: '2. Check the site name on top', captureId: 'approval-connect--dark--400' },
+    {
+      label: '3. Tap Connect, or Cancel',
+      points: [
+        { title: 'It can', text: 'See this address, and ask you to sign.' },
+        { title: 'It can never', text: 'See your words or keys, or move coins without you.' },
+      ],
+    },
+  ]}
+/>
+
+:::danger[The name on top is the one to trust]
+It comes from your browser. A site can show any logo it likes, but it cannot change that line. If it is
+not the address you expect, cancel and close the page.
+:::
+
+## Leave a site
+
+Open **Settings**, then **Connected sites**, and disconnect. The site can no longer ask you for
+anything. What you already signed stays signed.
+
+A connection also ends by itself after 30 days without use. Choose a shorter time for a site you only
+want to try.
+
+## If something is not right
+
+| You see | What to do |
+| --- | --- |
+| **The site says connected, the wallet does not** | The site is faking it. Leave, and sign nothing. |
+| **It asks again on every visit** | The time you chose is short, or you are in a private window. |
+
+## Next
+
+- [What a site can see](/docs-wallet/concepts/connections)
+- [Manage your sites](/docs-wallet/tasks/manage-connections)

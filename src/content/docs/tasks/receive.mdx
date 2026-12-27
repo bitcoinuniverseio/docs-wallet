@@ -1,0 +1,45 @@
+---
+title: Receive
+description: Show your address or its QR code, and get paid.
+sourceRepo: bitcoinuniverseio/wallet
+sourcePath: frontend/ui/pages/Wallet/ReceiveScreen/index.tsx
+lifecycle: experimental
+lastVerified: 2026-12-27
+---
+
+import ShotSequence from '../../../components/shots/ShotSequence.astro';
+
+<ShotSequence
+  steps={[
+    { label: '1. Tap Receive', captureId: 'home-populated--dark--400' },
+    { label: '2. Share the code or address', captureId: 'receive--dark--400' },
+    {
+      label: '3. Compare both ends',
+      points: [
+        { title: 'First and last characters', text: 'The sender should see the same ones as you.' },
+        { title: 'The right coin', text: 'A Bitcoin address is not a Dogecoin address.' },
+        { title: 'Then wait', text: 'The payment shows as Pending first.' },
+      ],
+    },
+  ]}
+/>
+
+Want a certain amount? Open **Request an amount**. The code then carries it for the sender.
+
+## Which address?
+
+| You receive | Use |
+| --- | --- |
+| Bitcoin | The address the wallet shows first |
+| Inscriptions, Runes or tokens | Your [Taproot address](/docs-wallet/concepts/addresses) |
+
+A new address for each payment keeps your payments [harder to link](/docs-wallet/safety/privacy).
+
+## If something is not right
+
+| You see | What to do |
+| --- | --- |
+| **Nothing arrives** | Ask for the transaction ID and look up which address it paid. |
+| **It arrived, but you cannot spend it** | Wait for a confirmation. Coins with art or tokens are [kept safe](/docs-wallet/concepts/protected-outputs). |
+| **Bitcoin is there, the token is not** | Tokens can take longer to show. [Get help](/docs-wallet/help/troubleshooting) if it stays away. |
+| **Less than agreed** | The sender may have taken the fee out of the amount. Ask them. |

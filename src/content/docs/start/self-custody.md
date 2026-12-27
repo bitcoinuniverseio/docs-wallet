@@ -18,7 +18,8 @@ Nobody is holding a copy for you. Read that sentence twice, because everything b
 
 Your password unlocks one installation of the extension on one device. It is not an account
 credential. There is no email link, no identity check, no support override. If you forget it, you
-reinstall and restore from your recovery phrase.
+need your recovery phrase, and the key of every account that has its own. Only with those in hand,
+reinstall and restore.
 
 ### 2. The recovery phrase is the wallet
 
