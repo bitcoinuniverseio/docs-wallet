@@ -20,7 +20,7 @@
     { "id": "page-emergency", "label": "Emergency handbook", "group": "emergency", "href": "/emergency/", "description": "Printable checklists, works offline once saved", "keywords": ["offline", "checklist"] },
     { "id": "product-atlas", "label": "Screen Atlas", "group": "screens", "href": "/atlas/", "description": "Every verified screenshot with provenance", "keywords": ["screenshots", "atlas"] },
     { "id": "product-simulator", "label": "Safe simulator", "group": "tasks", "href": "/simulator/", "description": "The real interface on fixture data", "keywords": ["simulator", "practice", "demo"] },
-    { "id": "product-safety-lab", "label": "Transaction Safety Lab", "group": "tasks", "href": "/safety-lab/", "description": "Study risky approvals without signing", "keywords": ["fees", "change", "sighash", "practice"] },
+    { "id": "product-safety-lab", "label": "Safety Lab", "group": "tasks", "href": "/safety-lab/", "description": "Practise spotting bad requests", "keywords": ["fees", "change", "sighash", "practice"] },
     { "id": "product-studio", "label": "Developer Integration Studio", "group": "developer", "href": "/studio/", "description": "Simulated provider, generated contract, doctor", "keywords": ["api", "provider", "playground"] },
     { "id": "product-answer", "label": "Answer Center", "group": "tasks", "href": "/answer/", "description": "Questions answered from these pages only", "keywords": ["ask", "question", "search"] },
     { "id": "product-machine-readable", "label": "Machine-readable documentation and MCP", "group": "developer", "href": "/developers/machine-readable", "description": "llms.txt, JSON catalog, and the read-only MCP server", "keywords": ["mcp", "ai", "llm", "api"] },
