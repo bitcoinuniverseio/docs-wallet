@@ -91,7 +91,7 @@ function Lens({ releases, defaultReleaseId }: Props) {
           {releases.map((release) => (
             <option value={release.id}>
               Wallet {release.version}
-              {release.publicationStatus === 'published' ? '' : ' (not released)'}
+              {release.publicationStatus === 'published' ? '' : release.publicationStatus === 'superseded' ? ' (older)' : ' (not released)'}
             </option>
           ))}
         </select>
@@ -112,17 +112,17 @@ function Lens({ releases, defaultReleaseId }: Props) {
       </button>
       {detectState === 'absent' && (
         <span class="u-release-lens__status" role="status">
-          No wallet detected in this browser.
+          No wallet found in this browser.
         </span>
       )}
       {detectState === 'found' && (
         <span class="u-release-lens__status" role="status">
-          Detected wallet {detected}. Only the version was read; no accounts or addresses.
+          You have version {detected}. Only the version was read.
         </span>
       )}
       {detectState === 'unknown' && (
         <span class="u-release-lens__status" role="status">
-          Detected wallet {detected}, which this release catalog does not know. Nothing was assumed.
+          You have version {detected}. This guide does not know it yet.
         </span>
       )}
     </div>

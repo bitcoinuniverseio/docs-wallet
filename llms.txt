@@ -85,7 +85,7 @@
 - [Diagram conventions](https://bitcoinuniverseio.github.io/docs-wallet/reference/diagram-conventions): How to draw a diagram for this site so that it reads well on a phone, in dark mode and without colour.
 - [Glossary](https://bitcoinuniverseio.github.io/docs-wallet/reference/glossary): The words you meet in Universe Wallet, each explained in one or two sentences.
 - [What it cannot do yet](https://bitcoinuniverseio.github.io/docs-wallet/reference/known-limitations): What Universe Wallet cannot do today, and what you can do instead.
-- [Release notes](https://bitcoinuniverseio.github.io/docs-wallet/reference/release-notes): What changed between the wallet builds this documentation can verify, and what has and has not reached users.
+- [Release notes](https://bitcoinuniverseio.github.io/docs-wallet/reference/release-notes): What is new in Universe Wallet, newest version first.
 - [What the wallet can do](https://bitcoinuniverseio.github.io/docs-wallet/reference/supported-features): Everything Universe Wallet can do today, by task, with the guide for each one.
 
 ## Developers
