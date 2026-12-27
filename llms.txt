@@ -39,7 +39,7 @@
 - [Confidence marks](https://bitcoinuniverseio.github.io/docs-wallet/concepts/confidence-marks): Every interpreted fact on an approval screen carries EXACT, ESTIMATED, or UNKNOWN. What each one means, and why unknown is never rounded to zero.
 - [What a site can see](https://bitcoinuniverseio.github.io/docs-wallet/concepts/connections): What a connected site gets, what it never gets, how the connection ends, and what stays valid after you disconnect.
 - [Inputs, outputs, fees, change](https://bitcoinuniverseio.github.io/docs-wallet/concepts/inputs-outputs-fees): What a Bitcoin transaction is actually made of, why the fee is not a field you fill in, and why a missing change output is the most expensive thing you can fail to notice.
-- [Protected outputs](https://bitcoinuniverseio.github.io/docs-wallet/concepts/protected-outputs): Why part of your balance refuses to spend, what puts a coin into that state, and why a coin the wallet could not check is held back rather than released.
+- [Protected coins](https://bitcoinuniverseio.github.io/docs-wallet/concepts/protected-outputs): Why you cannot spend all of your balance, what the wallet holds back so your inscriptions stay safe, and how to use such a coin on purpose.
 - [What a signature allows](https://bitcoinuniverseio.github.io/docs-wallet/concepts/what-a-signature-authorizes): Connecting, signing a text, signing a payment and offering an item for sale, and what each one lets somebody else do.
 
 ## Everyday tasks
@@ -54,7 +54,7 @@
 - [Manage your sites](https://bitcoinuniverseio.github.io/docs-wallet/tasks/manage-connections): See which sites are connected to your wallet, disconnect the ones you do not need, and check that it worked.
 - [Receive](https://bitcoinuniverseio.github.io/docs-wallet/tasks/receive): Show your address or its QR code, and get paid.
 - [Check a request from a site](https://bitcoinuniverseio.github.io/docs-wallet/tasks/review-a-psbt): What to read before you sign a transaction a website prepared, what the wallet refuses for you, and when to press Reject.
-- [Review a transaction](https://bitcoinuniverseio.github.io/docs-wallet/tasks/review-a-transaction): How to read the approval screen in the order it is built, the four lines that matter most, and the ones that should make you reject.
+- [Check before you send](https://bitcoinuniverseio.github.io/docs-wallet/tasks/review-a-transaction): The three numbers to read before you sign a payment, which one is the real cost, and when to press Reject.
 - [Security dashboard](https://bitcoinuniverseio.github.io/docs-wallet/tasks/security-dashboard): What the security dashboard tracks, what it can tell you, and the limits of what any dashboard can see.
 - [Send bitcoin](https://bitcoinuniverseio.github.io/docs-wallet/tasks/send): Address, amount, fee, check, send. And what to do when it does not arrive.
 - [Sign a message](https://bitcoinuniverseio.github.io/docs-wallet/tasks/sign-a-message): What message signing proves, why the wallet has no screen for composing one yourself, and why raw data signing is off by default.
@@ -74,7 +74,7 @@
 
 ## Safety
 
-- [If your wallet is compromised](https://bitcoinuniverseio.github.io/docs-wallet/safety/compromised-wallet): What to do first, in order, when you think your phrase was seen, a signature went wrong, or coins moved without you.
+- [If your wallet is compromised](https://bitcoinuniverseio.github.io/docs-wallet/safety/compromised-wallet): What to do first when somebody saw your recovery phrase, coins moved without you, or you signed something you regret.
 - [Phishing and impostors](https://bitcoinuniverseio.github.io/docs-wallet/safety/phishing): The small number of attacks that account for almost all losses, the one rule that defeats most of them, and what the wallet does and does not filter.
 - [Privacy](https://bitcoinuniverseio.github.io/docs-wallet/safety/privacy): What leaves your device by design, what never does, what a connected site can learn, and the limit no wallet can pass.
 - [Security model](https://bitcoinuniverseio.github.io/docs-wallet/safety/security-model): Where your keys live, what protects them, what Universe can and cannot do, and which decisions stay yours no matter what the product does.

@@ -41,7 +41,7 @@ at the bottom of Settings.
 See [What a site can see](/docs-wallet/concepts/connections).
 
 **Asset-aware spending.** Coins carrying assets never fund ordinary payments. See
-[Protected outputs](/docs-wallet/concepts/protected-outputs).
+[Protected coins](/docs-wallet/concepts/protected-outputs).
 
 **Request integrity.** An approval is bound to the exact request that opened it. Approval authority is
 computed once per request identity and re-checked synchronously at every signing entry point. A
