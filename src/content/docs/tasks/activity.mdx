@@ -1,97 +1,60 @@
 ---
-title: Read your activity
-description: What pending really means, how many confirmations to wait for, and what to do about a transaction that will not confirm.
+title: See your payments
+description: Find a payment, see if it arrived, and know what to do when it takes long.
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: frontend/ui/pages/Wallet/HistoryScreen/index.tsx
 lifecycle: experimental
-lastVerified: 2026-12-21
+lastVerified: 2026-12-27
 ---
 
-import { Aside } from '@astrojs/starlight/components';
+import ShotSequence from '../../../components/shots/ShotSequence.astro';
 
-**Intended reader:** anyone waiting on a transaction, or checking what happened.
-**Goal:** correctly reading the state of your own money.
-**Prerequisites:** an unlocked wallet.
+<ShotSequence
+  steps={[
+    { label: '1. Tap History', captureId: 'home-populated--dark--400' },
+    {
+      label: '2. Find the payment',
+      points: [
+        { title: 'Newest first', text: 'Payments are grouped by day.' },
+        { title: 'Search', text: 'By address or transaction ID.' },
+        { title: 'Filter', text: 'All, Received, Sent, Pending or Tokens.' },
+      ],
+    },
+    {
+      label: '3. Tap it',
+      points: [
+        { title: 'Pending', text: 'On its way. It can still fail, so wait before you rely on it.' },
+        { title: 'Confirmed', text: 'It is in a block. Each new block makes it safer.' },
+        { title: 'Failed', text: 'Look in the explorer before you pay again.' },
+      ],
+    },
+  ]}
+/>
 
-## The states
+## How long should I wait?
 
-| State | Meaning |
+| Amount | Wait for |
 | --- | --- |
-| Pending | Broadcast, sitting in the mempool, not in a block. It can still be dropped. |
-| Confirmed | Included in a block. Each new block adds a confirmation. |
-| Failed | A failure was reported. Check the recorded evidence to distinguish a rejected request from an unknown outcome. |
+| Small, from somebody you trust | 1 confirmation |
+| Everyday amounts | 3 confirmations |
+| Money you would hate to lose | 6 confirmations |
 
-A timeout, interrupted page or error message alone does not establish that no funds moved or no fee
-was paid. For a marketplace purchase, keep the existing execution or request reference and return to
-that purchase to check its recorded status. Do not start a replacement purchase or clear wallet
-storage to resolve an uncertain outcome. See
+A block takes about ten minutes on Bitcoin, sometimes much longer.
+
+## If something is not right
+
+| You see | What to do |
+| --- | --- |
+| **Pending for hours** | The fee was low. Wait. The wallet's Speed up button does not work in the current version. |
+| **An error or a timeout** | The payment may still have gone out. Check here and in the explorer first. Do not pay twice. |
+| **A payment you do not know** | It may be change that came back to your own address. If not, [act now](/docs-wallet/safety/compromised-wallet). |
+| **Confirmed, but the token is missing** | Tokens can take longer to show. [Get help](/docs-wallet/help/troubleshooting) if it stays away. |
+| **Nothing after a restore** | You may have picked another [address type](/docs-wallet/concepts/address-types). |
+
+Bought something on Zcash? Return to that purchase to see its state. Do not start it again. See
 [Zcash market listings](/docs-wallet/assets/zcash-market-listings).
 
-## Find a transaction
+## Keep a record
 
-Open **History** from Home. Transactions are grouped by day, newest first.
-
-- **Search** by address or transaction ID.
-- **Filter** with the chips: All, Received, Sent, Pending or Tokens.
-- **Tap a row** to see its details, fee and confirmations.
-- **Export records** with the download button in the header. **Copy list** copies what is on screen.
-
-Home shows your three latest transactions under **Recent activity**. **See all** opens History.
-
-## How many confirmations
-
-There is no universal answer, only a risk judgement.
-
-- **One confirmation** is enough for a small payment between people who trust each other.
-- **Three confirmations** is a common threshold for ordinary amounts.
-- **Six confirmations** is the traditional benchmark for something you would mind losing.
-
-An unconfirmed transaction is not a payment. If someone tells you they have sent funds and your wallet
-shows pending, you have a promise, not money.
-
-## When something will not confirm
-
-The fee rate was below what blocks are currently clearing.
-
-<Aside type="danger" title="This wallet has no way to speed up a stuck transaction">
-There is **no fee bump, no speed up, and no child-pays-for-parent flow** in Universe Wallet.
-If a transaction is stuck, your options are: wait for the mempool to quieten, in which case it may
-confirm eventually; or, if it was marked replaceable when you created it, build a replacement using
-separate software that supports replacement. A transaction that is never mined is eventually dropped
-by nodes and the coins become spendable again, but there is no fixed timetable for that.
-</Aside>
-
-Marking a transaction replaceable at creation does not give you a control in this wallet for replacing
-it later. That is why [choosing the fee](/docs-wallet/tasks/choose-a-fee) carefully the first time
-matters more here than in wallets that offer a bump.
-
-## Reading an entry
-
-Each entry shows the direction and status, the amount, the address it went to or came from, the date and the
-transaction id. The network fee and fee rate appear when the wallet knows them; a pending entry shows
-"Not known yet" until the fee is reported. **Copy summary** copies all of it as plain text.
-The transaction id is the thing you can hand to anyone: it is public, it is verifiable independently,
-and it does not reveal anything about your wallet beyond what the chain already shows.
-
-## Where asset movements appear
-
-Asset transfers appear alongside payments, subject to the wallet being able to read them. Asset data
-comes from indexers, which read the chain and decide what a transaction meant. Indexers can lag behind
-confirmations, so a confirmed transaction can briefly show a payment without its asset effect.
-
-If the wallet cannot read a protocol at all, the payment still appears and the asset effect does not.
-See [What this release authorizes](/docs-wallet/assets/support-state).
-
-## Common failures
-
-| What you see | What it means | What to do |
-| --- | --- | --- |
-| Pending for hours | Fee below current clearing rate | Wait. See the warning above. |
-| A transaction you do not recognise | Either a change output you misread, or a real problem | Check whether the destination is your own address. If not, go to [If your wallet is compromised](/docs-wallet/safety/compromised-wallet) |
-| Confirmed but the asset has not moved | Indexer lag, or an unsupported protocol | Wait, then check [Troubleshooting](/docs-wallet/help/troubleshooting) |
-| Activity is empty after a restore | Wrong address type or derivation path | See [Address types](/docs-wallet/concepts/address-types) |
-
-## Related
-
-- [Choose a fee](/docs-wallet/tasks/choose-a-fee)
-- [Inputs, outputs, fees, change](/docs-wallet/concepts/inputs-outputs-fees)
+The download button in History saves your records. **Copy summary** copies one payment as text. A
+transaction ID is safe to share: it is public anyway.

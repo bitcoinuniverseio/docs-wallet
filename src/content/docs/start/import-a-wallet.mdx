@@ -1,0 +1,47 @@
+---
+title: Bring in a wallet you already have
+description: Pick your old wallet, enter its words, and choose the address you know.
+sourceRepo: bitcoinuniverseio/wallet
+sourcePath: frontend/ui/pages/Account/CreateHDWalletScreen.tsx, backend/shared/constant/index.ts
+lifecycle: experimental
+lastVerified: 2026-12-27
+---
+
+import ShotSequence from '../../../components/shots/ShotSequence.astro';
+
+You need the 12 or 24 words, or the private key, of your old wallet. Your coins stay where they are.
+
+:::danger[Check where you type]
+Open the wallet yourself, from its icon. Never from a link or a window that a site opened.
+:::
+
+<ShotSequence
+  steps={[
+    { label: '1. Pick your old wallet', captureId: 'restore-source--dark--400' },
+    { label: '2. Enter the words', captureId: 'seed-import--dark--400' },
+    { label: '3. Choose the address you know', captureId: 'address-type--dark--400' },
+  ]}
+/>
+
+**One address you used before is the proof.** If you see it, everything is right. An empty balance alone
+says nothing.
+
+## If something is not right
+
+| You see | What to do |
+| --- | --- |
+| **No balance** | Go back and pick the right old wallet, or tap **Find more** on the address screen. |
+| **A word is not accepted** | Check the spelling. Many words differ only in the last letters. |
+| **Different addresses** | Your old wallet may use an extra password with the words, a passphrase. Without it, this is another wallet. |
+| **Bitcoin is there, art or tokens are not** | They can take longer to load. [Get help](/docs-wallet/help/troubleshooting) if they stay away. |
+
+A wrong try cannot move your coins. Remove the wallet and start again.
+
+:::caution[Somebody else has the old device?]
+Then treat your words as known to others and [move your coins](/docs-wallet/safety/compromised-wallet).
+:::
+
+## Next
+
+- [What the address types mean](/docs-wallet/concepts/address-types)
+- [Just watch an address, without its words](/docs-wallet/tasks/watch-only)
