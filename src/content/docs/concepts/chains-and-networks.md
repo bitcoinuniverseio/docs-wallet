@@ -26,7 +26,7 @@ Entries that a build has not enabled appear in the list marked **Coming soon** a
 They are shown rather than hidden so that the list does not silently change shape between builds.
 
 :::note[Babylon and Cosmos]
-The protocol registry records a Babylon entry on a Cosmos network, and the source tree contains Babylon
+Coins and tokens the wallet knows records a Babylon entry on a Cosmos network, and the source tree contains Babylon
 screens. **Babylon is not selectable in the network picker**, and its routes are gated with a design
 obligation recorded as not intended, meaning only the unavailable state ships. Treat Cosmos and
 Babylon as unavailable.
@@ -68,4 +68,4 @@ approve that separately. See [What a site can see](/docs-wallet/concepts/connect
 ## Related
 
 - [Switch chain and network](/docs-wallet/tasks/switch-chain-and-network)
-- [The protocol registry](/docs-wallet/assets/protocol-registry)
+- [Coins and tokens the wallet knows](/docs-wallet/assets/protocol-registry)

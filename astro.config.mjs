@@ -198,8 +198,8 @@ export default defineConfig({
           label: 'Assets and protocols',
           items: [
             { label: 'What a digital artifact is', slug: 'assets/what-a-digital-artifact-is' },
-            { label: 'What this release authorizes', slug: 'assets/support-state' },
-            { label: 'The protocol registry', slug: 'assets/protocol-registry' },
+            { label: 'What is switched on', slug: 'assets/support-state' },
+            { label: 'Coins and tokens the wallet knows', slug: 'assets/protocol-registry' },
             { label: 'Why an action is missing', slug: 'assets/why-unavailable' },
             { label: 'Media and large portfolios', slug: 'assets/media-and-performance' },
             { label: 'Dogecoin marketplace', slug: 'assets/dogecoin-marketplace' },

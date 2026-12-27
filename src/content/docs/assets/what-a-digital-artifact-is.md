@@ -58,10 +58,10 @@ the network, and reconciliation afterwards to all agree. A wallet that shows you
 correctly move is more dangerous than one that shows nothing.
 
 That is why the product treats support as something to be evidenced rather than declared. See
-[What this release authorizes](/docs-wallet/assets/support-state).
+[What is switched on](/docs-wallet/assets/support-state).
 
 ## Related
 
 - [Payment and asset addresses](/docs-wallet/concepts/addresses)
-- [The protocol registry](/docs-wallet/assets/protocol-registry)
+- [Coins and tokens the wallet knows](/docs-wallet/assets/protocol-registry)
 - [Glossary](/docs-wallet/reference/glossary)

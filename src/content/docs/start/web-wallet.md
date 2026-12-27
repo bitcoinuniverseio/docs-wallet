@@ -27,7 +27,7 @@ end of this page.
 | Install | From the Chrome Web Store | Nothing to install |
 | Where keys are kept | Extension storage | Storage of the wallet page in this browser |
 | Chains | Bitcoin, Dogecoin, Zcash, Fractal Bitcoin | Bitcoin only |
-| What it can do | See [What this release authorizes](/docs-wallet/assets/support-state) | View, receive, and send bitcoin. See your collectibles and tokens |
+| What it can do | See [What is switched on](/docs-wallet/assets/support-state) | View, receive, and send bitcoin. See your collectibles and tokens |
 | Addresses from the same phrase | Payment and ordinals addresses | The same payment and ordinals addresses |
 
 You can import your extension's recovery phrase, or an export of the extension's encrypted keys, and
