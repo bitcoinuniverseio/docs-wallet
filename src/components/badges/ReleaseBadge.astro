@@ -19,7 +19,7 @@ const status = known?.publicationStatus ?? 'unknown';
   <span class="u-badge-dot" aria-hidden="true"></span>
   {label}{
     withStatus && known && known.publicationStatus !== 'published' && (
-      <span class="u-release-lens__status">· unpublished</span>
+      <span class="u-release-lens__status">· {known.publicationStatus === 'superseded' ? 'older version' : 'not released'}</span>
     )
   }
 </span>

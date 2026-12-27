@@ -42,7 +42,11 @@ if (existsSync(contractPath)) {
 // The store build's version and update date are read from the public Chrome
 // Web Store listing (item fjalkkkbjffhgdoheannkodafhemfdba). Update STORE when
 // a new build goes live there.
-const STORE = { version: '2.0.25', publishedAt: '2026-12-22' };
+const STORE = { version: '2.0.26', publishedAt: '2026-12-23' };
+
+// Store builds that a newer one has replaced. The version this site documents
+// can be one of them: it was released, so it must never be called unreleased.
+const REPLACED = { '2.0.25': '2026-12-22' };
 const chains = snapshot.chains.map((chain) => ({
         chain: chain.id,
         networks: chain.networks.map((network) => network.toLowerCase()),
@@ -51,27 +55,31 @@ const chains = snapshot.chains.map((chain) => ({
 // When the store serves the version this site documents, they are one release.
 // Listing it twice made the header call a published build "(source)".
 const documentedIsLive = STORE.version === snapshot.walletVersion;
+const replacedAt = REPLACED[snapshot.walletVersion] ?? null;
+const wasReleased = documentedIsLive || replacedAt !== null;
 const protocolLimit = `${snapshot.supportedProtocolCount} of ${snapshot.protocolCount} protocols are authorized; every other protocol write fails closed.`;
 
 const documented = {
   id: `wallet-${snapshot.walletVersion}`,
   version: snapshot.walletVersion,
-  channel: documentedIsLive ? 'store' : 'source-development',
-  publicationStatus: documentedIsLive ? 'published' : 'unpublished',
-  publishedAt: documentedIsLive ? STORE.publishedAt : null,
+  channel: wasReleased ? 'store' : 'source-development',
+  publicationStatus: documentedIsLive ? 'published' : replacedAt ? 'superseded' : 'unpublished',
+  publishedAt: documentedIsLive ? STORE.publishedAt : replacedAt,
   sourceCommit,
   capabilitySnapshotSha256: snapshotSha256,
   chains,
   documentationStatus: 'described',
   knownLimitations: [
     protocolLimit,
-    documentedIsLive
+    wasReleased
       ? 'Screens in the atlas and simulator come from the same version, built from source.'
       : 'Screens in the atlas and simulator come from this source tree, which can be ahead of the store build.',
   ],
   notes: documentedIsLive
     ? 'The build on the Chrome Web Store, and the version every page here was checked against.'
-    : 'The source tree every page on this site was verified against. Its capture set, simulator, and provider contract all pin this version.',
+    : replacedAt
+      ? `An earlier build on the Chrome Web Store, replaced by ${STORE.version}. The pictures and the simulator show it.`
+      : 'The source tree every page on this site was verified against. Its capture set, simulator, and provider contract all pin this version.',
 };
 
 const storeOnly = {
