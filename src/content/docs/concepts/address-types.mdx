@@ -1,0 +1,51 @@
+---
+title: Address types
+description: The four kinds of Bitcoin address, how to tell them apart, and what happens when you switch.
+sourceRepo: bitcoinuniverseio/wallet
+sourcePath: backend/shared/constant/index.ts
+chain: [bitcoin]
+lifecycle: experimental
+lastVerified: 2026-12-27
+---
+
+import AddressKinds from '../../../components/AddressKinds.astro';
+import { Aside } from '@astrojs/starlight/components';
+
+One phrase gives you all four. Not sure? Keep **Native SegWit**, it is already set.
+
+<AddressKinds />
+
+## Switch the kind
+
+1. Open **Settings**, then **Address type**.
+2. Pick one. You see its address and what it holds.
+3. Press **Switch**.
+
+This changes the address of every account in the wallet.
+
+<Aside type="caution" title="Balance gone after switching?">
+Nothing is lost. The wallet shows one kind at a time, and your coins are still at the old address. Switch back to see
+and spend them.
+</Aside>
+
+With a cold wallet, your signing device sets the kind. You cannot change it here.
+
+## Brought in a wallet and it is empty?
+
+The other wallet probably used another kind. Try the four kinds in **Address type** first.
+[Bring in a wallet](/docs-wallet/start/import-a-wallet)
+
+<details>
+<summary>For experts: the paths</summary>
+
+| Kind | Path |
+| --- | --- |
+| Native SegWit (P2WPKH) | `m/84'/0'/0'/0` |
+| Nested SegWit (P2SH-P2WPKH) | `m/49'/0'/0'/0` |
+| Taproot (P2TR) | `m/86'/0'/0'/0` |
+| Legacy (P2PKH) | `m/44'/0'/0'/0` |
+
+Some older wallets made SegWit and Taproot addresses on `m/44'/0'/0'/0`. The wallet knows both, but lists them only
+when there are coins on them.
+
+</details>

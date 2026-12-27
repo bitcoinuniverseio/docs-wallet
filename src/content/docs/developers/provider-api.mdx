@@ -114,7 +114,7 @@ In a build with no authorization, only the ungated read methods work: `getNetwor
 
 **Everything else, including `sendBitcoin`, `signPsbt`, `signMessage`, and `pushTx`, can be
 unavailable in the build your user has.** Call `getCapabilities()` and branch on what it reports
-rather than assuming. See [Capability evidence](/docs-wallet/reference/capability-evidence).
+rather than assuming. See [How an action gets switched on](/docs-wallet/reference/capability-evidence).
 </Aside>
 
 ```js

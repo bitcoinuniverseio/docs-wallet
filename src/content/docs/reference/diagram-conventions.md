@@ -1,64 +1,34 @@
 ---
 title: Diagram conventions
-description: The rules every diagram on this site follows, so that a contributor can add one that matches and a reader knows what the drawing is claiming.
+description: How to draw a diagram for this site so that it reads well on a phone, in dark mode and without colour.
 sourceRepo: bitcoinuniverseio/docs-wallet
 sourcePath: src/components/diagrams
 lifecycle: experimental
-lastVerified: 2026-09-01
+lastVerified: 2026-12-27
 ---
 
-Every diagram here is hand-authored inline SVG, written the same way a paragraph is written. There is
-no diagramming tool in the loop, and no generated image.
+For people who write these guides.
 
-## Rules
+| Rule | Why |
+| --- | --- |
+| One idea in one drawing | A second idea gets its own drawing |
+| Draw it 340 wide, class `u-dg--phone` | It fits a phone without scrolling |
+| Colour only for warnings | It stays noticeable where it matters |
+| Say it in words as well | It works without seeing colour |
+| Use the `dg-` classes and our colour variables | Light and dark both work |
+| Draw arrowheads as paths, not as a `<marker>` | A marker does not follow the theme |
+| Add a `<title>` and a `<desc>` | A screen reader tells the point, not the shapes |
+| Invent every address and amount | Nothing comes from a real wallet |
 
-**One idea per diagram.** If a second idea needs saying, it gets a second diagram.
+Screens of the wallet are welcome. They show sample data and say so.
 
-**Colour carries meaning, never decoration.** The page is near-neutral. Exactly one chromatic accent
-exists, and it is reserved for warnings, irreversible actions, and blocked states. If a diagram uses
-it anywhere else, colour stops meaning anything and a reader stops noticing it where it matters.
+## Add one
 
-**Colour is never the only signal.** A held-back coin is drawn with a hatch pattern **and** labelled
-Protected. A dangerous path is drawn in the accent **and** says so in words. Remove the colour and
-every diagram still reads. This is WCAG 1.4.1, and it is also just better drawing.
+1. Put the component in `src/components/diagrams/`.
+2. Wrap it in `Diagram`, with a title and a caption.
+3. Run `npm run check:diagrams` and `npm run check:copy`.
 
-**Theme-aware by construction.** Diagrams are inline SVG using the site's CSS custom properties, so
-they follow the theme toggle exactly, including for a reader who chose light while their operating
-system is dark. They are not images with a baked-in palette.
+## See them in use
 
-**No markers for arrowheads.** A `<marker>` cannot reliably inherit the referencing path's colour
-across a theme switch. Arrowheads are explicit paths with their own class.
-
-**Accessible.** Every diagram carries `role="img"` and `aria-labelledby` pointing at a `<title>` and a
-`<desc>`. The description says what the diagram shows, not what it looks like, so a reader who cannot
-see it gets the whole point rather than a shape inventory.
-
-**Legible on a phone.** A diagram scrolls inside its own focusable frame on a narrow screen rather
-than shrinking until its labels are unreadable. The frame is keyboard reachable. Better still, draw it 340 wide
-and add the class `u-dg--phone`: then it fits without scrolling.
-
-**Synthetic values only.** Every address, balance, transaction id, outpoint, and site name is
-invented. Nothing in any diagram comes from a real wallet.
-
-**No screenshots.** This documentation contains none. The product's own capture harness currently runs
-the wallet offline, so every screen it captures settles into an empty or error state, and presenting a
-mock as a real capture would be a false claim in image form. Diagrams and written descriptions are the
-honest substitute. See [What it cannot do yet](/docs-wallet/reference/known-limitations).
-
-**No em dashes, no emoji.** The same copy rules as the prose, enforced by
-`npm run check:copy`.
-
-## The diagrams
-
-| Diagram | Explains | Appears on |
-| --- | --- | --- |
-| Address lanes | One phrase, four address types, and why there is no asset address | [Payment and asset addresses](/docs-wallet/concepts/addresses) |
-| Transaction anatomy | Coins in, coins out, with arithmetic that adds up | [How coins and change work](/docs-wallet/concepts/inputs-outputs-fees) |
-| Backup and recovery | Which loss the phrase covers, and the one it does not | [Backup and recovery](/docs-wallet/concepts/backup-and-recovery) |
-| Release evidence | Why an action appears only when evidence covers the path | [Capability evidence](/docs-wallet/reference/capability-evidence) |
-
-## Adding one
-
-Add a component under `src/components/diagrams/`, use the `dg-` classes defined in
-`src/styles/theme.css`, wrap it in the `Diagram` component with a title and a caption, and run
-`npm run check:diagrams`, which fails on a diagram missing a title or a description.
+- [How coins and change work](/docs-wallet/concepts/inputs-outputs-fees)
+- [Backup and recovery](/docs-wallet/concepts/backup-and-recovery)

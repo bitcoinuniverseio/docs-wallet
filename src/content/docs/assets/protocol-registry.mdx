@@ -1,63 +1,48 @@
 ---
-title: The protocol registry
-description: Every protocol the wallet knows about, the chains it runs on, the operations the product intends, and what this release actually authorizes.
+title: Coins and tokens the wallet knows
+description: Every kind of coin, token and inscription Universe Wallet knows, by network, and what is planned for each.
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: docs/PUBLIC-CAPABILITY-SUMMARY.json
 lifecycle: not-released
-lastVerified: 2026-09-01
+lastVerified: 2026-12-27
 ---
 
 import ProtocolTable from '../../../components/ProtocolTable.astro';
 import { Aside } from '@astrojs/starlight/components';
-import snapshot from '../../../../capability-snapshot.json';
 
-This table is generated from the wallet's own capability summary. It is not written by hand and it is
-not a wish list.
-
-<Aside type="caution" title="Read the two operation columns separately">
-**Intended operations** is what the product is built to do for that protocol. **Authorized here** is
-what this release actually permits. In {snapshot.walletVersion} the second column reads `none` for
-every row, because the committed baseline authorizes nothing. See
-[What this release authorizes](/docs-wallet/assets/support-state).
+<Aside type="caution" title="Planned is not the same as ready">
+This list shows what each one is meant to do. In the Chrome extension, sending, minting and trading are still locked.
+[What is switched on](/docs-wallet/assets/support-state)
 </Aside>
 
-## What the operation names mean
+## Bitcoin
 
-| Operation | Meaning |
-| --- | --- |
-| `read` | The wallet can display balances or holdings for the protocol |
-| `explore` | The wallet can browse the protocol's data |
-| `deploy` | Create a new token or collection |
-| `mint` | Create new units of an existing token |
-| `etch` | Define a new rune |
-| `inscribe` | Write new data to the chain |
-| `transfer` | Move an existing holding to another address |
-| `marketplace` | Take part in that protocol's trading flow |
-| `send` | Move the chain's own currency |
-| `sign` | Produce a signature for the protocol's transaction shape |
-| `broadcast` | Submit the signed transaction to the network |
+<ProtocolTable chain="bitcoin" />
 
-A protocol with only `read` and `explore` is one you can look at and not trade. That is a deliberate
-state, not an incomplete one.
+## Dogecoin
 
-## Every protocol
+<ProtocolTable chain="dogecoin" />
 
-<ProtocolTable />
+## Zcash
 
-## Notes on individual entries
+<ProtocolTable chain="zcash" />
 
-- **BRC-110** declares no intended operations and is recorded as intentionally out of scope. It is in
-  the registry so that the list is complete, not because it is planned.
-- **Babylon** appears on a Cosmos network and is **not selectable in the network picker**. Its screens
-  carry a design obligation recorded as not intended, meaning only the unavailable state ships. Treat
-  it as unavailable.
-- **Fractal Bitcoin** appears both as a chain in the picker and as a protocol row with `read` and
-  `explore`.
-- Aliases matter when you read other documentation. `ordinals` covers inscriptions, rare sats, media,
-  text, and names. `zerdinals` and `zrunes` are the Zcash entries.
+ZRC-20 comes in two kinds. The same name in both is two different tokens.
 
-## Related
+## Fractal Bitcoin
 
-- [What this release authorizes](/docs-wallet/assets/support-state)
-- [Why an action is missing](/docs-wallet/assets/why-unavailable)
-- [Chains and networks](/docs-wallet/concepts/chains-and-networks)
+<ProtocolTable chain="fractal" />
+
+## BNB Smart Chain
+
+<ProtocolTable chain="eip155" />
+
+## Cosmos
+
+<ProtocolTable chain="cosmos" />
+
+You cannot pick the network of Babylon in the wallet yet.
+
+## Next
+
+[Switch the network](/docs-wallet/tasks/switch-chain-and-network)

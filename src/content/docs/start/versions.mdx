@@ -1,10 +1,10 @@
 ---
 title: Which version you are running
-description: Evidence-backed distinction between the live Universe Web Wallet (wallet.bitcoinuniverse.io), the live Chrome Web Store build (2.0.26), and the committed capability snapshot.
+description: Find your version of Universe Wallet, see the newest one, and update.
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: docs/STORE-LISTING.md, docs/PUBLIC-CAPABILITY-SUMMARY.json
 lifecycle: experimental
-lastVerified: 2026-12-22
+lastVerified: 2026-12-27
 ---
 
 import { Aside } from '@astrojs/starlight/components';
@@ -19,42 +19,26 @@ In the extension, open **Settings**, then **About**. The version is shown there.
 | [Chrome extension](https://chromewebstore.google.com/detail/universe-bitcoin-wallet/fjalkkkbjffhgdoheannkodafhemfdba) | **2.0.26** | 23 December 2026 |
 | [Web Wallet](https://wallet.bitcoinuniverse.io/) | `bacbbbdc8956` | 23 December 2026 |
 
-<Aside type="note" title="What this means for you">
-If you installed Universe Bitcoin Wallet from the Chrome Web Store, you are running **2.0.26** or
-later. The Screen Atlas and simulator show {snapshot.walletVersion} with sample data. Where this site
-and your installed wallet disagree, **your wallet is correct**. For a wallet on desktop or mobile without an extension, use
-[Universe Web Wallet](https://wallet.bitcoinuniverse.io/).
+<Aside type="note" title="Your wallet is right">
+Pictures and the simulator on this site show {snapshot.walletVersion} with sample data. If your wallet looks
+different, trust your wallet.
 </Aside>
 
-## How releases reach you
+## Is yours older?
 
-1. **Source:** every change lands on the `develop` branch, where the docs simulator and captures are built.
-2. **Chrome Web Store:** a release build is uploaded through the Chrome Web Store API and goes live after Google's review. Earlier store builds include 1.0.13 (April 2025), 2.0.3 and 2.0.14.
-3. **Universe Web Wallet:** promoted separately to [wallet.bitcoinuniverse.io](https://wallet.bitcoinuniverse.io/), with its exact commit in `release.json`.
+| You use | Do this |
+| --- | --- |
+| Chrome extension | Chrome updates it by itself. To do it now, open `chrome://extensions`, switch on **Developer mode** and press **Update** |
+| Web Wallet | Reload the page. The exact version is in [release.json](https://wallet.bitcoinuniverse.io/release.json) |
 
-## Why committed source baselines authorize nothing
+Back up your 12 words first. An update keeps your wallet, removing the extension deletes it.
+[Back up](/docs-wallet/start/back-up)
 
-The baseline committed in the `bitcoinuniverseio/wallet` repository (the `{snapshot.walletVersion}`
-`PUBLIC-CAPABILITY-SUMMARY.json` baseline captured here) reports **`0` authorized
-protocols** on purpose.
+## A newer version from somewhere else?
 
-Authorization is never hard-coded into the source branch. It is attached at release time to one
-exact artifact after end-to-end verification covering the wallet, API, indexer, confirmation policy,
-and reconciliation. If an unauthorized build is run directly, Send reports `"This build cannot send"`
-and provider signing fails closed. See
-[What this release authorizes](/docs-wallet/assets/support-state) and
-[Why an action is missing](/docs-wallet/assets/why-unavailable).
+Do not install it. New versions come only from the Chrome Web Store.
+[Install](/docs-wallet/start/install)
 
-## How to check your own build
+## What works in it?
 
-1. For the Chrome extension: open the extension, go to **Settings**, then **About**, and read the version shown there.
-2. For Universe Web Wallet: inspect [https://wallet.bitcoinuniverse.io/release.json](https://wallet.bitcoinuniverse.io/release.json).
-
-That live build version, and the screens you can actually reach, are always the authoritative answer for you.
-
-## What this site does with that
-
-Every page carries provenance metadata stating the source snapshot and verification date. Anything
-that could not be verified in source is stated as unavailable rather than described. See
-[What it cannot do yet](/docs-wallet/reference/known-limitations) and the
-[portal version matrix](https://docs.bitcoinuniverse.io/products/wallet/versions/).
+[What is switched on](/docs-wallet/assets/support-state)

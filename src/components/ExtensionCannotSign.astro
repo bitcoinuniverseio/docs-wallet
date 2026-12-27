@@ -1,0 +1,12 @@
+---
+// The one place that says the published extension cannot sign for sites. Proven
+// on 27 December 2026 with the store package 2.0.26: a site connects, then
+// signMessage, signPsbt and sendBitcoin are refused before a window opens.
+// Remove it, and its uses, once a release can sign.
+import { Aside } from '@astrojs/starlight/components';
+---
+
+<Aside type="caution" title="The Chrome extension cannot sign for sites yet">
+  With version 2.0.26 a site can connect and see your address. When it asks you to sign, it gets an error: no window
+  opens, and nothing is signed or sent. So you cannot log in with a signature, buy or sell with it yet.
+</Aside>

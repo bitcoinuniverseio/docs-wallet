@@ -197,11 +197,11 @@ export default defineConfig({
         {
           label: 'Assets and protocols',
           items: [
-            { label: 'What a digital artifact is', slug: 'assets/what-a-digital-artifact-is' },
-            { label: 'What this release authorizes', slug: 'assets/support-state' },
-            { label: 'The protocol registry', slug: 'assets/protocol-registry' },
+            { label: 'Inscriptions, tokens and rare sats', slug: 'assets/what-a-digital-artifact-is' },
+            { label: 'What is switched on', slug: 'assets/support-state' },
+            { label: 'Coins and tokens the wallet knows', slug: 'assets/protocol-registry' },
             { label: 'Why an action is missing', slug: 'assets/why-unavailable' },
-            { label: 'Media and large portfolios', slug: 'assets/media-and-performance' },
+            { label: 'Pictures and large collections', slug: 'assets/media-and-performance' },
             { label: 'Dogecoin marketplace', slug: 'assets/dogecoin-marketplace' },
             { label: 'Zcash market', slug: 'assets/zcash-market-listings' },
           ],
@@ -220,7 +220,7 @@ export default defineConfig({
           items: [
             { label: 'What the wallet can do', slug: 'reference/supported-features' },
             { label: 'What it cannot do yet', slug: 'reference/known-limitations' },
-            { label: 'Capability evidence', slug: 'reference/capability-evidence' },
+            { label: 'How an action gets switched on', slug: 'reference/capability-evidence' },
             { label: 'Release notes', slug: 'reference/release-notes' },
             { label: 'Glossary', slug: 'reference/glossary' },
             { label: 'Diagram conventions', slug: 'reference/diagram-conventions' },

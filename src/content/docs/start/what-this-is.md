@@ -30,7 +30,7 @@ treats a coin carrying a digital artifact differently from a coin carrying only 
   [Privacy](/docs-wallet/safety/privacy).
 - **Not a guarantee that a protocol works.** The wallet ships a protocol action only when the exact
   build carries evidence for the whole path behind it. See
-  [What this release authorizes](/docs-wallet/assets/support-state).
+  [What is switched on](/docs-wallet/assets/support-state).
 
 ## Who it is for
 
