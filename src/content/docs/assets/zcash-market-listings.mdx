@@ -1,96 +1,68 @@
 ---
-title: Zcash market listings
-description: Review Zerdinal listings and full token lots with exact total prices, clear quantities, and a separate purchase approval.
+title: Buy and sell on the Zcash market
+description: What the wallet shows before you buy or list a Zerdinal, ZRune or ZRC-20 token, and how to really end a listing.
 sourceRepo: bitcoinuniverseio/wallet
-sourcePath: backend/shared/utils/zcash-market-settlement.ts, frontend/ui/pages/Approval/components/ZcashSignMarketSettlement/index.tsx
+sourcePath: backend/shared/utils/zcash-market-settlement.ts, frontend/ui/pages/Approval/components/ZcashSignMarketSettlement/index.tsx, frontend/ui/pages/Approval/components/ZcashSignMarketListing/index.tsx
 chain: [zcash]
 lifecycle: not-released
-lastVerified: 2026-09-17
+lastVerified: 2026-12-27
 ---
 
 import { Aside } from '@astrojs/starlight/components';
 
-Universe Wallet's source supports Zerdinal listings and full-lot purchases of ZRune and ZRC-20
-tokens. A full lot moves everything listed on one outpoint in one purchase. It does not split the
-lot into partial fills.
+You pick a listing on a market site. The wallet then shows what you pay or get, and you decide there.
 
-<Aside type="caution" title="Check your installed build">
-This source update is not an extension release. Listing and purchase signing require the installed
-build to authorize the corresponding operation. Source tests alone do not make the controls
-available. If the wallet reports that an operation is unavailable, keep that restriction in place.
-See [Which version you are running](/docs-wallet/start/versions) and
-[What this release authorizes](/docs-wallet/assets/support-state).
+<Aside type="caution" title="Not in every version yet">
+If your wallet says this is unavailable, nothing is wrong with your setup.
+[See what your version can do](/docs-wallet/assets/support-state).
 </Aside>
 
-## What you are buying
+## Buy
 
-| Asset | What the lot represents |
+Check four lines, then press **Approve and sign purchase**:
+
+| Line | What to look for |
 | --- | --- |
-| ZRune | The listed token balance carried by one outpoint |
-| ZRC-20 (zord) | One pending transfer inscription evaluated under zord rules |
-| ZRC-20 (zecscriptions) | One pending transfer inscription evaluated under zecscriptions rules |
+| **Full lot** | How much you get. You always buy all of it. |
+| **Buyer debit** | What leaves your wallet, fees included. It can never pass **Maximum debit**. |
+| **Receive at** | Your address for the token. |
+| **Change returns to** | Your address for the rest of your ZEC. |
 
-The two ZRC-20 rulesets have separate identities and balances. A matching ticker does not make them
-interchangeable. The purchase approval names the selected ruleset.
+<Aside type="caution" title="Full lot counts the smallest units">
+A token with 18 decimals shows 100 tokens as `100000000000000000000`. Compare with the amount on the market.
+</Aside>
 
-## Read the quantity and total together
+It is yours once the transaction is confirmed. If the page closes before that, open that purchase on the market again and
+look at its state. Do not buy a second time until you know what happened.
 
-The approval shows **Full lot** in base units and **Total lot price** in ZEC or testnet ZEC.
-Base units are the token's smallest units, not necessarily whole tokens. For a token with 18 decimal
-places, `100000000000000000000` base units represent 100 tokens. Confirm the token's decimal places
-and lot on the market before approving.
+**ZRC-20 comes in two kinds**, zord and zecscriptions. The same ticker in both is two different tokens. The wallet names
+the kind.
 
-New total-price lots can have a price smaller than one zatoshi per base unit. The wallet shows their
-exact total without inventing a rounded unit price. Existing per-unit listings retain their exact
-price per base unit and also show the derived total.
+## Sell
 
-Review **Buyer debit**, the seller proceeds, creator payout, platform fee, network fee, change, and
-maximum debit. Check the delivery address separately from the address receiving your change.
-A signature does not mean the asset has arrived: delivery remains pending until the transaction is
-confirmed and indexed.
+Check three lines, then press **Approve and sign the listing**:
 
-## What a listing signature allows
+| Line | What to look for |
+| --- | --- |
+| **You are paid exactly** | Your money. It goes to your connected address. |
+| **Expires at block** | When the offer ends. **No expiry** means it does not end by itself. |
+| **Outpoint** | The coin you sell. Everything on it goes along, its ZEC too. |
 
-A listing signature commits one asset outpoint to an exact seller payout. The payout must return
-to your connected wallet address. Anyone holding the signature can settle a conforming purchase;
-it does not reserve the offer for a particular buyer.
+You keep the token until someone buys. Anyone can buy at that price, and nobody asks you again.
 
-There is no escrow or service custody. Review the exact amount you will receive, the listed
-outpoint and everything it carries, its expiry, and the selected network before signing.
+## End a listing for good
 
-## Why an approval can be blocked
+<Aside type="danger" title="Cancelling on the market is not enough">
+It hides the offer. Your signature still counts, and someone who kept it can still buy at the old price. Disconnecting
+the site does not change that.
+</Aside>
 
-The wallet refuses an unverifiable asset outpoint, a mismatched account or network, a changed
-consensus branch, invalid transaction bytes, or a buyer debit above the approved maximum.
-A token purchase must settle the full lot from one outpoint. Partial fills and additional lot
-outpoints are refused.
+It ends when the block in **Expires at block** has passed, or when the coin you listed is spent and that is confirmed. You
+can do that yourself: send the token to your own address.
 
-The wallet verifies its own funding and checks asset claims from Universe-operated services.
-The market and indexer establish the token quantity and ruleset. Missing or conflicting evidence
-must be resolved before approval; a disabled approve control is not a warning to click through.
+## The wallet says no
 
-## Cancellation and expiry
+It stops when something does not match: another account or network, an asset it cannot verify, or a price above your
+maximum. Go back to the market and open the listing again.
 
-1. **A listing is public.** Anyone can settle it while its signature remains valid.
-2. **Cancellation removes the market offer.** It does not revoke a signature already supplied.
-   A confirmed spend of the listed outpoint invalidates that offer. A positive expiry also limits
-   the signature; an offer marked **No expiry** has no expiry block.
-3. **The ZEC riding on the asset outpoint transfers with it.** Consider that value when setting
-   your selling price.
-
-Disconnecting a site does not revoke a previously issued listing signature.
-
-## After you approve
-
-The wallet checks the request again before signing. Changes to the account, network, site,
-reviewed order, transaction, or maximum debit require a fresh approval. Purchase signing touches
-only the reviewed buyer inputs and preserves the seller's authorization and transaction outputs.
-
-If a submitted purchase has an unknown outcome, retain its execution identity and check its
-recorded status before retrying. Do not assume an interrupted page means the transaction failed.
-
-## Related
-
-- [What a signature allows](/docs-wallet/concepts/what-a-signature-authorizes)
-- [What a site can see](/docs-wallet/concepts/connections)
-- [What this release authorizes](/docs-wallet/assets/support-state)
+[What a signature allows](/docs-wallet/concepts/what-a-signature-authorizes)
