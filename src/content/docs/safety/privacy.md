@@ -62,5 +62,5 @@ handling, and it applies where this summary and the policy differ.
 
 ## Related
 
-- [Connection permissions](/docs-wallet/concepts/connections)
+- [What a site can see](/docs-wallet/concepts/connections)
 - [Security model](/docs-wallet/safety/security-model)

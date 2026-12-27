@@ -53,9 +53,7 @@ honest substitute. See [Known limitations](/docs-wallet/reference/known-limitati
 | --- | --- | --- |
 | Address lanes | One phrase, four address types, and why there is no asset address | [Payment and asset addresses](/docs-wallet/concepts/addresses) |
 | Protected outputs | Why an asset-bearing coin never funds a plain payment | [Protected outputs](/docs-wallet/concepts/protected-outputs) |
-| Signature scope | Four kinds of approval and the boundary of each | [What a signature authorizes](/docs-wallet/concepts/what-a-signature-authorizes) |
 | Transaction anatomy | Inputs, outputs, fee, and change, with arithmetic that adds up | [Inputs, outputs, fees, change](/docs-wallet/concepts/inputs-outputs-fees) |
-| Connection permissions | What a site is granted, what it never is, and how access ends | [Connection permissions](/docs-wallet/concepts/connections) |
 | Backup and recovery | Which loss the phrase covers, and the one it does not | [Backup and recovery](/docs-wallet/concepts/backup-and-recovery) |
 | Review anatomy | The order the approval screen is built in | [Review a transaction](/docs-wallet/tasks/review-a-transaction) |
 | Release evidence | Why an action appears only when evidence covers the path | [Capability evidence](/docs-wallet/reference/capability-evidence) |

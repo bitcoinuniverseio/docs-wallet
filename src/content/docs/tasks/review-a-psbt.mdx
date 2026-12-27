@@ -1,114 +1,70 @@
 ---
-title: Review a PSBT
-description: How to read a partially signed transaction someone else built, which sighash flags change what you are agreeing to, and when to refuse outright.
+title: Check a request from a site
+description: What to read before you sign a transaction a website prepared, what the wallet refuses for you, and when to press Reject.
 sourceRepo: bitcoinuniverseio/wallet
-sourcePath: backend/shared/utils/psbt-safety.ts, frontend/ui/pages/Approval/components/SignPsbt.tsx, backend/background/controller/provider/product-provider-boundary.ts
+sourcePath: backend/shared/utils/psbt-safety.ts, frontend/ui/pages/Approval/components/SignPsbt
 lifecycle: experimental
-lastVerified: 2026-12-20
+lastVerified: 2026-12-27
 ---
 
 import Approval from '../../../components/Approval.astro';
-import { Aside } from '@astrojs/starlight/components';
 
-**Intended reader:** anyone approving a signature request that came from a site rather than from the
-send screen.
-**Goal:** knowing what the finished transaction can become, not just what it looks like now.
-**Prerequisites:** a pending PSBT approval.
-**Safety:** a PSBT is a transaction that someone else wrote. Everything on it was chosen by them.
+When you buy, sell or mint on a site, the site prepares the transaction and your wallet asks you to sign it.
+Developers call this draft a PSBT. **The site chose everything in it, so read it first.**
 
-## What a PSBT is
-
-A partially signed Bitcoin transaction is a draft that can carry some signatures and be completed
-later. Marketplaces and applications use them because a trade needs inputs from two people who are
-never online at the same moment.
-
-The important consequence: **you are signing something you did not construct**. The inputs, the
-outputs, the fee, and the flags were all chosen by whoever sent it.
-
-## What the wallet shows you
-
-<Approval label="What you are about to sign">
+<Approval label="Sample request: you sell an item for 0.04 BTC">
   <dl>
-    <dt>Origin</dt>
-    <dd>app.example</dd>
-    <dt>Your input</dt>
-    <dd>7c9b...:0 (protected, inscription)</dd>
-    <dt>Leaves your wallet</dt>
-    <dd>1 inscription</dd>
-    <dt>Comes back to you</dt>
+    <dt>Site</dt>
+    <dd>example-site.test</dd>
+    <dt>YOU SEND</dt>
+    <dd>0.00010000 BTC and 1 inscription</dd>
+    <dt>YOU RECEIVE</dt>
     <dd>0.04000000 BTC</dd>
-    <dt>Signature scope</dt>
-    <dd>SIGHASH_SINGLE | ANYONECANPAY</dd>
-    <dt>Fee</dt>
-    <dd>Paid by the other party</dd>
+    <dt>NET CHANGE</dt>
+    <dd>+0.03990000 BTC</dd>
   </dl>
 </Approval>
 
-The screen lists every input and output, marks which inputs are yours, marks which of your inputs are
-protected, and computes the net effect on your wallet. A manual input selector is available inside
-this flow when the request allows you to choose which of your coins fund it.
+## Check four things
 
-## The line that decides everything
+1. **The site** on top is the one you are using.
+2. **YOU SEND** has only what you want to give.
+3. **YOU RECEIVE** is the price you agreed.
+4. The mark says **Ready**. With **Review**, read the reason below it first.
 
-**Signature scope.** This is the sighash setting, and it determines what your signature commits to.
+Then press **Sign**, **Sign & pay** or **Reject**. Rejecting is free.
 
-| Scope | You are agreeing to |
-| --- | --- |
-| `SIGHASH_ALL` | The whole transaction, exactly as shown. Nothing can change without invalidating your signature. |
-| `SIGHASH_SINGLE \| ANYONECANPAY` | Only your input and one matching output. **Everyone else can still change their part.** |
-| `SIGHASH_NONE` | Your input, and no output at all. Whoever completes it decides where the money goes. |
+## Press Reject if
 
-<Aside type="danger" title="A partial signature is an open offer, and it does not expire">
-If the scope is not the whole transaction, anyone holding your signed fragment can complete it, on
-their own terms, at any time, for as long as that coin stays unspent. Removing a listing from a
-marketplace does not revoke it. The only real cancellation is to spend the coin yourself into a
-transaction you control.
-</Aside>
+- the price or the site is wrong,
+- an item leaves that you did not want to sell,
+- you see **RESERVED COINS** or **UNVERIFIED EFFECTS** and did not expect it.
 
-## Steps
+## What the wallet refuses for you
 
-1. Read the **origin** at the top. Confirm it is the site you are actually using.
-2. Read **what leaves** and **what comes back**. Compare against the price you were quoted.
-3. Read the **signature scope**. If it is not the whole transaction, decide whether you are willing to
-   leave an open offer standing.
-4. Check whether any of **your protected coins** are being spent, and whether that is what you meant.
-5. Check the **fee** and who pays it.
-6. Check for anything marked <span class="u-mark u-mark--unknown">UNKNOWN</span>.
-7. Approve, or reject.
+- **A Bitcoin request from a site that leaves open where the money goes.** Developers know these as `SIGHASH_NONE` and
+  `SIGHASH_SINGLE`.
+- **A request that changed** after you looked at it, or that belongs to another account or network. Open it again from
+  the site.
+- **A request it cannot read.** The button then says why, for example **Not valid**.
 
-## Refuse outright when
+:::danger[A sale offer stays open]
+When you list an item for sale, you sign your side in advance. Anyone with that offer can complete it at your price
+until the item moves. Taking the listing down is not enough. To cancel for good, send the item to yourself.
+:::
 
-- The scope is `SIGHASH_NONE`. There is almost no legitimate reason for a wallet to be asked for that.
-- The amount coming back does not match the price you agreed.
-- A protected coin is being spent and you did not start an asset sale.
-- The origin is not the site you are on.
-- The wallet could not decode part of the request.
+## After you sign
 
-## Expected result
+The site may wait for the other person before it sends the transaction. Until then you may not see it in your activity.
 
-The source candidate checks that selected signing inputs belong to the current account and that the
-returned approval still matches the reviewed transaction. Changing accounts or networks, locking the
-wallet, or revoking the requesting site can invalidate an unexecuted approval. If that happens,
-return to the current request and review it again; do not broaden the selected inputs to bypass a
-refusal. These checks do not establish that every hardware or website integration is available.
+## Read a transaction without signing
 
-Approving returns your signature to the requesting site. It does not necessarily broadcast anything:
-the site may hold your signature until a counterparty completes the transaction.
+In the Web Wallet, **Decode a transaction** shows what is inside a PSBT. Paste it as hex or base64. It works offline and
+needs no keys.
 
-## How to verify
+If you sign on an offline device, each request works once and expires. The wallet never sends the result by itself.
 
-Check your activity. A PSBT you signed may not appear as a transaction until it is completed and
-broadcast by the other party. That gap is normal, and it is also why a partial signature deserves more
-thought than a payment: there may be no immediate evidence of what you agreed to.
+## Next
 
-## Offline BIP-174 PSBT review and durable replay protection
-
-In addition to live site approval prompts, Universe Web Wallet's **Decode a transaction** panel decodes unsigned BIP-174 PSBT v0 payloads in both hex (`70736274ff...`) and base64 (`cHNidP8...`) completely offline with zero network requests. It displays inputs, prevout proof state, outputs, fee, RBF signaling, and the immutable SHA-256 review digest without holding any signing keys.
-
-For air-gapped offline signing, each reviewed PSBT creates a random, expiring, one-use session with durable replay protection across workers, concurrent tabs, and restarts. Returning a mutated, expired, wrong-account, wrong-origin, or replayed PSBT is rejected before finalization, and a verified signature never triggers automatic broadcast. If a broadcast times out, Universe Wallet reconciles status by exact transaction id instead of auto-resending.
-
-## Related
-
-- [What a signature authorizes](/docs-wallet/concepts/what-a-signature-authorizes)
-- [Coin control](/docs-wallet/tasks/coin-control)
-- [Protected outputs](/docs-wallet/concepts/protected-outputs)
+- [What a signature allows](/docs-wallet/concepts/what-a-signature-authorizes)
+- [Coins the wallet protects](/docs-wallet/concepts/protected-outputs)

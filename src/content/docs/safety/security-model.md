@@ -38,7 +38,7 @@ hours. The default is 30 minutes, and the lock-time screen recommends 5 minutes.
 at the bottom of Settings.
 
 **Approval on everything.** No connected site can spend or sign without a request you read and accept.
-See [Connection permissions](/docs-wallet/concepts/connections).
+See [What a site can see](/docs-wallet/concepts/connections).
 
 **Asset-aware spending.** Coins carrying assets never fund ordinary payments. See
 [Protected outputs](/docs-wallet/concepts/protected-outputs).
@@ -70,7 +70,7 @@ none.
   you whether the deal is a good one.
 - **An outstanding partial signature.** Once given, it can be completed by anyone holding it while the
   coin is unspent. See
-  [What a signature authorizes](/docs-wallet/concepts/what-a-signature-authorizes).
+  [What a signature allows](/docs-wallet/concepts/what-a-signature-authorizes).
 - **Another wallet using the same phrase.** Protections here are Universe Wallet behaviours, not
   properties of your keys.
 

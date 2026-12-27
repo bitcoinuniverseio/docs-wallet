@@ -46,7 +46,7 @@ Everything here is computed on your device. None of it is a report sent anywhere
 - **Whether a signature you gave was a good idea.** It can tell you what you signed, not what it
   meant.
 - **Whether an outstanding partial signature can still be completed by someone.** See
-  [What a signature authorizes](/docs-wallet/concepts/what-a-signature-authorizes).
+  [What a signature allows](/docs-wallet/concepts/what-a-signature-authorizes).
 - **Anything happening in another wallet using the same phrase.**
 
 A clean dashboard is reassuring and it is not proof. Treat it as one input.
