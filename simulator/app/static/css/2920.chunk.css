@@ -1,0 +1,301 @@
+html body .verdict-gauge {
+  --gauge-tone: var(--u3-dim);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 18px 16px 20px;
+  border: 1px solid var(--u3-line);
+  border-radius: 20px;
+  background: var(--u3-card);
+  text-align: center;
+}
+html body .verdict-gauge--good {
+  --gauge-tone: var(--u5-in);
+}
+html body .verdict-gauge--fair {
+  --gauge-tone: var(--u5-warn);
+}
+html body .verdict-gauge--poor {
+  --gauge-tone: var(--u3-red, #ef4444);
+}
+html body .verdict-gauge__dial {
+  position: relative;
+  width: 200px;
+  max-width: 100%;
+}
+html body .verdict-gauge__dial svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+html body .verdict-gauge__track,
+html body .verdict-gauge__fill {
+  fill: none;
+  stroke-linecap: round;
+  stroke-width: 10;
+}
+html body .verdict-gauge__track {
+  stroke: var(--u5-out-bg);
+}
+html body .verdict-gauge__fill {
+  stroke: var(--gauge-tone);
+}
+html body .verdict-gauge__value {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+html body .verdict-gauge__value strong {
+  color: var(--u3-text);
+  font: 750 30px/1 var(--u3-font);
+  letter-spacing: -0.02em;
+}
+html body .verdict-gauge__value span {
+  color: var(--u3-dim);
+  font: 600 12px/1.2 var(--u3-font);
+}
+html body .verdict-gauge__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--gauge-tone) 16%, transparent);
+  color: var(--u3-text);
+  font: 650 12px/1.2 var(--u3-font);
+}
+html body .verdict-gauge__pill::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--gauge-tone);
+}
+html body .verdict-gauge__verdict {
+  max-width: 30ch;
+  margin: 0;
+  color: var(--u3-text);
+  font: 650 16px/1.35 var(--u3-font);
+}
+html body .u5-page.coin-health-page {
+  width: 100%;
+  margin: 0 auto;
+}
+html body .coin-health-iconbtn {
+  width: 44px;
+  height: 44px;
+}
+html body .coin-health-tone--available {
+  --coin-tone: var(--u5-in);
+}
+html body .coin-health-tone--protected {
+  --coin-tone: var(--u5-warn);
+}
+html body .coin-health-tone--pending {
+  --coin-tone: var(--u3-orange);
+}
+html body .coin-health-tone--unknown {
+  --coin-tone: var(--u3-dim);
+}
+html body .coin-health-dot {
+  display: inline-block;
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--coin-tone, var(--u3-dim));
+}
+html body .coin-health-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--u5-warn-bg);
+  color: var(--u3-text);
+}
+html body .coin-health-warning svg {
+  flex: none;
+  margin-top: 1px;
+  color: var(--u5-warn);
+}
+html body .coin-health-buckets {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+html body .coin-health-bucket {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  min-height: 44px;
+  padding: 12px;
+  border: 1px solid var(--u3-line);
+  border-radius: 14px;
+  background: var(--u3-card);
+  color: var(--u3-text);
+  text-align: left;
+  cursor: pointer;
+}
+html body .coin-health-bucket strong {
+  font: 700 18px/1.1 var(--u3-font);
+}
+html body .coin-health-bucket--on {
+  border-color: var(--coin-tone);
+  box-shadow: 0 0 0 1px var(--coin-tone) inset;
+}
+html body .coin-health-bucket:focus-visible {
+  outline: 2px solid var(--u3-orange);
+  outline-offset: 2px;
+}
+html body .coin-health-bucket__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--u3-dim);
+  font: 600 12px/1.2 var(--u3-font);
+}
+html body .coin-health-bucket__sats {
+  color: var(--u3-dim);
+  font: 500 11.5px/1.3 var(--u3-font);
+  overflow-wrap: anywhere;
+}
+html body .coin-health-list-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 32px;
+}
+html body .coin-health-empty {
+  padding: 24px 16px;
+}
+html body .coin-health-coin + .coin-health-coin {
+  border-top: 1px solid var(--u3-line);
+}
+html body .coin-health-outpoint {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+html body .coin-health-pill {
+  gap: 6px;
+}
+html body .coin-health-coin__details {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 0 14px 14px;
+  color: var(--u3-dim);
+  font: 500 12.5px/1.45 var(--u3-font);
+}
+html body .coin-health-coin__details p {
+  margin: 0;
+}
+html body .coin-health-coin__details strong {
+  color: var(--u3-text);
+  font-weight: 650;
+}
+html body .coin-health-copy {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+html body .coin-health-copy code {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--u3-text);
+  font: 500 11.5px/1.3 ui-monospace, SFMono-Regular, Menlo, monospace;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+html body .coin-health-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+}
+html body .coin-health-link {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--u3-dim);
+  font: 600 13px/1 var(--u3-font);
+  cursor: pointer;
+}
+html body .coin-health-link:hover {
+  color: var(--u3-text);
+  background: var(--u5-out-bg);
+}
+html body .coin-health-link:focus-visible {
+  outline: 2px solid var(--u3-orange);
+  outline-offset: 2px;
+}
+html body .coin-health-details {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 0 4px;
+}
+html body .coin-health-details > summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  color: var(--u3-dim);
+  font: 600 13px/1 var(--u3-font);
+  cursor: pointer;
+}
+html body .coin-health-details > summary:focus-visible {
+  outline: 2px solid var(--u3-orange);
+  outline-offset: 2px;
+}
+html body .coin-health-details p {
+  margin: 0 0 6px;
+}
+html body .coin-health-sources {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--u3-text);
+  font: 500 12.5px/1.3 var(--u3-font);
+}
+html body .coin-health-sources li {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+html body .coin-health-source {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 650;
+}
+html body .coin-health-source--ok {
+  color: var(--u5-in);
+}
+html body .coin-health-source--warn {
+  color: var(--u5-warn);
+}
+html body .coin-health-source--wait {
+  color: var(--u3-dim);
+}
