@@ -57,7 +57,7 @@
 - [Check before you send](https://bitcoinuniverseio.github.io/docs-wallet/tasks/review-a-transaction): The three numbers to read before you sign a payment, which one is the real cost, and when to press Reject.
 - [Security screen](https://bitcoinuniverseio.github.io/docs-wallet/tasks/security-dashboard): See what is still open, limit what can be sent, and check a link before you connect.
 - [Send bitcoin](https://bitcoinuniverseio.github.io/docs-wallet/tasks/send): Address, amount, fee, check, send. And what to do when it does not arrive.
-- [Sign a message](https://bitcoinuniverseio.github.io/docs-wallet/tasks/sign-a-message): What message signing proves, why the wallet has no screen for composing one yourself, and why raw data signing is off by default.
+- [Sign a message](https://bitcoinuniverseio.github.io/docs-wallet/tasks/sign-a-message): A site can ask you to sign a text, often just to log in. How to see if it is harmless, and when to say no.
 - [Set a spending limit](https://bitcoinuniverseio.github.io/docs-wallet/tasks/spending-limits): Let an app or an AI agent pay small amounts for you, with a limit per payment and per day that you can stop at any time.
 - [Switch chain and network](https://bitcoinuniverseio.github.io/docs-wallet/tasks/switch-chain-and-network): Change which chain and network the wallet is showing, and understand what that does to connected sites and to your addresses.
 - [Watch-only wallets](https://bitcoinuniverseio.github.io/docs-wallet/tasks/watch-only): See the balance of a Bitcoin wallet without its keys, from an address, a public key or a file of your hardware wallet. Watching can never spend.
