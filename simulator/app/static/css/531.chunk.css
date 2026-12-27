@@ -1,0 +1,25 @@
+html body .locked-text-art {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 4px;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid var(--u3-line);
+  background: var(--u3-card);
+  color: var(--u3-text);
+  box-sizing: border-box;
+}
+html body .locked-text-art__snippet {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 8px;
+  line-height: 1.2;
+  text-align: left;
+  word-break: break-word;
+}

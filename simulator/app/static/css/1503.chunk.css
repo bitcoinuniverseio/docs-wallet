@@ -1,0 +1,204 @@
+html body .u5-page.abook-page {
+  width: 100%;
+  margin: 0 auto;
+}
+html body .abook-iconbtn {
+  width: 44px;
+  height: 44px;
+}
+html body .abook-message {
+  margin: 0;
+}
+html body .abook-cleanup__icon {
+  color: var(--u5-warn);
+  background: var(--u5-warn-bg);
+}
+html body .abook-small {
+  min-height: 44px;
+}
+html body .abook-empty {
+  padding-top: 56px;
+}
+html body .abook-empty__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+  width: 100%;
+  max-width: 280px;
+  margin-top: 14px;
+}
+html body .abook-quiet-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px 4px;
+}
+html body .abook-quiet {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--u3-dim);
+  font: 600 13px/1 var(--u3-font);
+  cursor: pointer;
+}
+html body .abook-quiet:hover:not(:disabled) {
+  color: var(--u3-text);
+  background: var(--u5-out-bg);
+}
+html body .abook-quiet:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+html body .abook-quiet:focus-visible {
+  outline: 2px solid var(--u3-orange);
+  outline-offset: 2px;
+}
+html body .abook-search {
+  position: relative;
+  display: block;
+}
+html body .abook-search > svg {
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  z-index: 1;
+  color: var(--u3-dim);
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+html body .abook-search input {
+  padding-left: 40px !important;
+  padding-right: 44px !important;
+}
+html body .abook-search__clear {
+  position: absolute;
+  top: 50%;
+  right: 2px;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--u3-dim);
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+html body .abook-search__clear:focus-visible {
+  outline: 2px solid var(--u3-orange);
+  outline-offset: -2px;
+}
+html body .abook-group__label {
+  display: flex;
+  justify-content: space-between;
+}
+html body .abook-contact + .abook-contact {
+  border-top: 1px solid var(--u3-line);
+}
+html body .abook-contact__avatar {
+  font: 700 13px/1 var(--u3-font);
+}
+html body .abook-contact__address {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+html body .abook-contact__chev {
+  transition: transform 0.18s var(--u3-ease);
+}
+html body .abook-contact--open .abook-contact__chev {
+  transform: rotate(180deg);
+}
+html body .abook-contact__panel {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 14px 14px 62px;
+}
+html body .abook-contact__panel p {
+  margin: 0;
+}
+html body .abook-contact__note {
+  color: var(--u3-text);
+}
+html body .abook-contact__actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(48px, 1fr));
+  gap: 6px;
+  margin-left: -48px;
+}
+html body .abook-action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 56px;
+  padding: 6px 4px;
+  border: 1px solid var(--u3-line);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--u3-text);
+  font: 600 11.5px/1.2 var(--u3-font);
+  cursor: pointer;
+}
+html body .abook-action svg {
+  color: var(--u3-dim);
+}
+html body .abook-action:hover {
+  background: var(--u5-out-bg);
+}
+html body .abook-action:focus-visible {
+  outline: 2px solid var(--u3-orange);
+  outline-offset: 2px;
+}
+html body .abook-action--main svg {
+  color: var(--u3-orange);
+}
+html body .abook-action--danger svg {
+  color: var(--u3-red, var(--u3-dim));
+}
+html body .abook-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+html body .abook-chip {
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--u3-line);
+  border-radius: 999px;
+  background: var(--u3-card);
+  color: var(--u3-text);
+  font: 600 13px/1 var(--u3-font);
+  cursor: pointer;
+}
+html body .abook-chip--on {
+  border-color: var(--u3-orange);
+  background: color-mix(in srgb, var(--u3-orange) 14%, transparent);
+}
+html body .abook-chip:focus-visible {
+  outline: 2px solid var(--u3-orange);
+  outline-offset: 2px;
+}
+html body .abook-more > summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--u3-dim);
+  font: 600 13px/1 var(--u3-font);
+  cursor: pointer;
+}
+html body .abook-more > summary:focus-visible {
+  outline: 2px solid var(--u3-orange);
+  outline-offset: 2px;
+}

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkuniverse_bitcoin_wallet=self.webpackChunkuniverse_bitcoin_wallet||[]).push([[1384],{57400(e,n,t){t.r(n),t.d(n,{default:()=>s}),t(96540);var i=t(99988),u=t(74848);function s(){return(0,u.jsx)(i.A,{kind:"agent"})}}}]);

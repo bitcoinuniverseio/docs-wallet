@@ -1,0 +1,107 @@
+# Universe Wallet documentation
+
+> User documentation for Universe Wallet, a self-custody browser extension for Bitcoin, Dogecoin,
+> Zcash, and Fractal Bitcoin. It keeps coins carrying digital artifacts out of ordinary payments
+> and puts a readable account of every signature in front of the user.
+
+## Facts that govern every claim on this site
+
+- Screen Atlas documented baseline: Universe Wallet 2.0.25, from the screen snapshot.
+- Published Chrome Web Store version: 2.0.26 (item fjalkkkbjffhgdoheannkodafhemfdba, live since 23 December 2026). It can receive and connect to sites, but it cannot send or sign for sites yet. The Web Wallet can send bitcoin.
+- Live Web Wallet: https://wallet.bitcoinuniverse.io/ (self-custody browser wallet with 11 documented / 10 broker-callable skills at /.well-known/agent-card.json).
+- Protocol authorization in the committed baseline: 0 of 43 protocols.
+- No protocol operation is available in any released build. Ordinary Bitcoin sending is also gated.
+- There is no fee bump, no speed up, and no child-pays-for-parent flow anywhere in the product.
+- Universe cannot recover a lost recovery phrase, move funds, or reverse a transaction.
+- Lifecycle: experimental. Chains: Bitcoin, Dogecoin, Zcash, Fractal Bitcoin.
+
+- [Documentation home](https://bitcoinuniverseio.github.io/docs-wallet/): entry point, current version position, and safety index.
+
+## Start here
+
+- [Back up your wallet](https://bitcoinuniverseio.github.io/docs-wallet/start/back-up): Write your 12 words on paper, twice, and check that they work.
+- [Create a wallet](https://bitcoinuniverseio.github.io/docs-wallet/start/create-a-wallet): Set a password, write down 12 words, check them, and your wallet is ready.
+- [Receive for the first time](https://bitcoinuniverseio.github.io/docs-wallet/start/first-receive): Share your address, start with a small amount, and know when the money is yours.
+- [Send for the first time](https://bitcoinuniverseio.github.io/docs-wallet/start/first-send): Send a small test first, check three things, then send the rest.
+- [Bring in a wallet you already have](https://bitcoinuniverseio.github.io/docs-wallet/start/import-a-wallet): Pick your old wallet, enter its words, and choose the address you know.
+- [Install](https://bitcoinuniverseio.github.io/docs-wallet/start/install): Add the real Universe Wallet to Chrome in a minute, or open the Web Wallet on your phone.
+- [Holding your own keys](https://bitcoinuniverseio.github.io/docs-wallet/start/self-custody): What it means that only you hold the keys, and four habits that protect your money.
+- [Which version you are running](https://bitcoinuniverseio.github.io/docs-wallet/start/versions): Find your version of Universe Wallet, see the newest one, and update.
+- [Universe Web Wallet](https://bitcoinuniverseio.github.io/docs-wallet/start/web-wallet): The extension-free Universe Web Wallet and Universe Shielded Wallet, how they differ from the extension, and what a wallet stored in a browser page can lose.
+- [What Universe Wallet is](https://bitcoinuniverseio.github.io/docs-wallet/start/what-this-is): A self-custody browser extension for Bitcoin, Dogecoin, Zcash, and Fractal Bitcoin, built so that coins carrying digital artifacts never fund an ordinary payment.
+
+## How it works
+
+- [Address types](https://bitcoinuniverseio.github.io/docs-wallet/concepts/address-types): The four kinds of Bitcoin address, how to tell them apart, and what happens when you switch.
+- [Payment and asset addresses](https://bitcoinuniverseio.github.io/docs-wallet/concepts/addresses): Which of your Bitcoin addresses to give to whom, and why an inscription can leave by accident.
+- [Backup and recovery](https://bitcoinuniverseio.github.io/docs-wallet/concepts/backup-and-recovery): What the recovery phrase restores, what it does not, and which of the five ways to lose a wallet has no way back.
+- [Chains and networks](https://bitcoinuniverseio.github.io/docs-wallet/concepts/chains-and-networks): The networks in the wallet, real money and test money, and what changes when you switch.
+- [Confidence marks](https://bitcoinuniverseio.github.io/docs-wallet/concepts/confidence-marks): What EXACT, ESTIMATED and UNKNOWN mean when the wallet asks you to approve, and what to do.
+- [What a site can see](https://bitcoinuniverseio.github.io/docs-wallet/concepts/connections): What a connected site gets, what it never gets, how the connection ends, and what stays valid after you disconnect.
+- [How coins and change work](https://bitcoinuniverseio.github.io/docs-wallet/concepts/inputs-outputs-fees): Why a payment uses whole coins, what comes back to you, and where the fee comes from.
+- [Protected coins](https://bitcoinuniverseio.github.io/docs-wallet/concepts/protected-outputs): Why you cannot spend all of your balance, what the wallet holds back so your inscriptions stay safe, and how to use such a coin on purpose.
+- [What a signature allows](https://bitcoinuniverseio.github.io/docs-wallet/concepts/what-a-signature-authorizes): Connecting, signing a text, signing a payment and offering an item for sale, and what each one lets somebody else do.
+
+## Everyday tasks
+
+- [See your payments](https://bitcoinuniverseio.github.io/docs-wallet/tasks/activity): Find a payment, see if it arrived, and know what to do when it takes long.
+- [Choose a fee](https://bitcoinuniverseio.github.io/docs-wallet/tasks/choose-a-fee): Pay more to go faster. What each choice means, and when to wait.
+- [Coin control](https://bitcoinuniverseio.github.io/docs-wallet/tasks/coin-control): See which coins your wallet holds, check their health, choose coins when a site asks you to sign, and tidy up many small coins safely.
+- [Connect to a site](https://bitcoinuniverseio.github.io/docs-wallet/tasks/connect-an-application): What a site can see, what it can never do, and how to spot a fake one.
+- [Hardware wallets and offline signing](https://bitcoinuniverseio.github.io/docs-wallet/tasks/hardware-wallet): How Universe Wallet reviews unsigned PSBTs, enforces one-use offline signing sessions, and verifies returned signatures before finalization.
+- [Inspect a Lightning invoice](https://bitcoinuniverseio.github.io/docs-wallet/tasks/inspect-lightning-invoice): Read invoice details without sending a payment.
+- [Lock your wallet](https://bitcoinuniverseio.github.io/docs-wallet/tasks/lock-and-password): Your password, automatic locking, and what to do when you forget it.
+- [Manage your sites](https://bitcoinuniverseio.github.io/docs-wallet/tasks/manage-connections): See which sites are connected to your wallet, disconnect the ones you do not need, and check that it worked.
+- [Receive](https://bitcoinuniverseio.github.io/docs-wallet/tasks/receive): Show your address or its QR code, and get paid.
+- [Check a request from a site](https://bitcoinuniverseio.github.io/docs-wallet/tasks/review-a-psbt): What to read before you sign a transaction a website prepared, what the wallet refuses for you, and when to press Reject.
+- [Check before you send](https://bitcoinuniverseio.github.io/docs-wallet/tasks/review-a-transaction): The three numbers to read before you sign a payment, which one is the real cost, and when to press Reject.
+- [Security screen](https://bitcoinuniverseio.github.io/docs-wallet/tasks/security-dashboard): See what is still open, limit what can be sent, and check a link before you connect.
+- [Send bitcoin](https://bitcoinuniverseio.github.io/docs-wallet/tasks/send): Address, amount, fee, check, send. And what to do when it does not arrive.
+- [Sign a message](https://bitcoinuniverseio.github.io/docs-wallet/tasks/sign-a-message): A site can ask you to sign a text, often just to log in. How to see if it is harmless, and when to say no.
+- [Set a spending limit](https://bitcoinuniverseio.github.io/docs-wallet/tasks/spending-limits): Let an app or an AI agent pay small amounts for you, with a limit per payment and per day that you can stop at any time.
+- [Switch chain and network](https://bitcoinuniverseio.github.io/docs-wallet/tasks/switch-chain-and-network): Change which chain and network the wallet is showing, and understand what that does to connected sites and to your addresses.
+- [Watch-only wallets](https://bitcoinuniverseio.github.io/docs-wallet/tasks/watch-only): See the balance of a Bitcoin wallet without its keys, from an address, a public key or a file of your hardware wallet. Watching can never spend.
+
+## Assets and protocols
+
+- [Dogecoin marketplace](https://bitcoinuniverseio.github.io/docs-wallet/assets/dogecoin-marketplace): What the wallet verifies before signing an integrated Dogecoin marketplace transaction, and what it still leaves for you to check.
+- [Pictures and large collections](https://bitcoinuniverseio.github.io/docs-wallet/assets/media-and-performance): What a dimmed number, a last known count or a missing picture means, and how to refresh.
+- [Coins and tokens the wallet knows](https://bitcoinuniverseio.github.io/docs-wallet/assets/protocol-registry): Every kind of coin, token and inscription Universe Wallet knows, by network, and what is planned for each.
+- [What is switched on](https://bitcoinuniverseio.github.io/docs-wallet/assets/support-state): What works in Universe Wallet today, what is still locked, and why.
+- [Inscriptions, tokens and rare sats](https://bitcoinuniverseio.github.io/docs-wallet/assets/what-a-digital-artifact-is): What an inscription, a token and a rare sat are, and why an ordinary wallet can lose them.
+- [Why an action is missing](https://bitcoinuniverseio.github.io/docs-wallet/assets/why-unavailable): What a lock or "Not available yet" means, and what you can do about it.
+- [Buy and sell on the Zcash market](https://bitcoinuniverseio.github.io/docs-wallet/assets/zcash-market-listings): What the wallet shows before you buy or list a Zerdinal, ZRune or ZRC-20 token, and how to really end a listing.
+
+## Safety
+
+- [If your wallet is compromised](https://bitcoinuniverseio.github.io/docs-wallet/safety/compromised-wallet): What to do first when somebody saw your recovery phrase, coins moved without you, or you signed something you regret.
+- [Phishing and impostors](https://bitcoinuniverseio.github.io/docs-wallet/safety/phishing): The one rule that stops most thefts, the six tricks people fall for, and what to do about each.
+- [Privacy](https://bitcoinuniverseio.github.io/docs-wallet/safety/privacy): What stays on your device, what our servers see, and what everybody can see on the chain.
+- [How your wallet is protected](https://bitcoinuniverseio.github.io/docs-wallet/safety/security-model): Where your keys are, what the wallet stops for you, and the three things only you can protect.
+
+## Reference
+
+- [How an action gets switched on](https://bitcoinuniverseio.github.io/docs-wallet/reference/capability-evidence): What has to be tested before Universe Wallet opens an action, and how you can check it yourself.
+- [Diagram conventions](https://bitcoinuniverseio.github.io/docs-wallet/reference/diagram-conventions): How to draw a diagram for this site so that it reads well on a phone, in dark mode and without colour.
+- [Glossary](https://bitcoinuniverseio.github.io/docs-wallet/reference/glossary): The words you meet in Universe Wallet, each explained in one or two sentences.
+- [What it cannot do yet](https://bitcoinuniverseio.github.io/docs-wallet/reference/known-limitations): What Universe Wallet cannot do today, and what you can do instead.
+- [Release notes](https://bitcoinuniverseio.github.io/docs-wallet/reference/release-notes): What is new in Universe Wallet, newest version first.
+- [What the wallet can do](https://bitcoinuniverseio.github.io/docs-wallet/reference/supported-features): Everything Universe Wallet can do today, by task, with the guide for each one.
+
+## Developers
+
+- [Integrating with the wallet](https://bitcoinuniverseio.github.io/docs-wallet/developers/integration): How to build an integration that a careful user will approve, what to never ask for, and the failure modes to handle before you ship.
+- [Provider API](https://bitcoinuniverseio.github.io/docs-wallet/developers/provider-api): The JavaScript provider Universe Wallet injects into pages, with the object name, every method, its real parameters and return type, the event API, and the error codes.
+
+## Help
+
+- [Questions and answers](https://bitcoinuniverseio.github.io/docs-wallet/help/faq): Short answers about your words, your coins, phones and fees.
+- [Support and reporting](https://bitcoinuniverseio.github.io/docs-wallet/help/support): Where to ask, what to send, and what never to send.
+- [Troubleshooting](https://bitcoinuniverseio.github.io/docs-wallet/help/troubleshooting): The failures people actually hit, what each one means about your funds, and what to do about it.
+
+## Source
+
+- [Product source](https://github.com/bitcoinuniverseio/wallet): the wallet extension, private to the organization.
+- [Documentation source](https://github.com/bitcoinuniverseio/docs-wallet): this site.
+- [Release candidates](https://github.com/bitcoinuniverseio/wallet/releases): pre-releases named by commit. A pre-release is not an authorized build.
+- [Bitcoin Universe documentation portal](https://docs.bitcoinuniverse.io): every component.

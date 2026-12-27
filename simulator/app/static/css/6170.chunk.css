@@ -1,0 +1,192 @@
+html body .hw-logo-strip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+html body .hw-logo-strip__mark {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  overflow: hidden;
+  border-radius: 16px;
+  background: var(--u3-card);
+  border: 1px solid var(--u3-line);
+}
+html body .hw-logo-strip__mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+html body .hw-logo-strip__mark:nth-child(2) {
+  width: 60px;
+  height: 60px;
+  border-radius: 18px;
+}
+html body button.hw-choice {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+html body button.hw-choice:hover:not(:disabled) {
+  background: var(--u5-out-bg);
+}
+html body button.hw-choice:focus-visible {
+  outline: 2px solid var(--u3-orange);
+  outline-offset: -2px;
+}
+html body button.hw-choice[aria-checked='true'] {
+  box-shadow: inset 0 0 0 2px var(--u3-orange);
+  border-radius: 14px;
+}
+html body .hw-choice__dot {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border: 2px solid var(--u3-line-strong);
+  border-radius: 50%;
+  color: var(--u3-bg);
+}
+html body [aria-checked='true'] > .hw-choice__dot {
+  border-color: var(--u3-orange);
+  background: var(--u3-orange);
+}
+html body .hw-chip {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 14px 0 6px;
+  border: 1px solid var(--u3-line-strong);
+  border-radius: 999px;
+  background: var(--u3-card);
+  color: var(--u3-text);
+  font: 600 13px/1 var(--u3-font);
+  white-space: nowrap;
+  cursor: pointer;
+}
+html body .hw-chip .u5-row__mark {
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+}
+html body .hw-chip:hover {
+  background: var(--u3-card-2);
+}
+html body .hw-chip:focus-visible {
+  outline: 2px solid var(--u3-orange);
+  outline-offset: 2px;
+}
+html body .hw-chip[aria-checked='true'] {
+  border-color: var(--u3-orange);
+  box-shadow: inset 0 0 0 1px var(--u3-orange);
+}
+html body .hw-select {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 14px;
+  border: 1px solid var(--u3-line);
+  border-radius: 12px;
+  background: var(--u3-card);
+  color: var(--u3-text);
+  font: 600 14px/1.2 var(--u3-font);
+}
+html body .hw-select:focus-visible {
+  outline: 2px solid var(--u3-orange);
+  outline-offset: 1px;
+}
+html body .hw-field-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+html body .hw-linkbtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--u3-line);
+  border-radius: 12px;
+  background: var(--u3-card);
+  color: var(--u3-text);
+  font: 600 13px/1 var(--u3-font);
+  cursor: pointer;
+}
+html body .hw-linkbtn svg {
+  color: var(--u3-orange);
+}
+html body .hw-linkbtn:hover {
+  background: var(--u3-card-2);
+}
+html body .hw-linkbtn:focus-visible {
+  outline: 2px solid var(--u3-orange);
+  outline-offset: 2px;
+}
+html body .hw-verdict--ok .u5-status__icon {
+  background: var(--u5-in-bg);
+  color: var(--u5-in);
+}
+html body .hw-verdict--warn .u5-status__icon {
+  background: var(--u5-warn-bg);
+  color: var(--u5-warn);
+}
+html body .hw-verdict--bad .u5-status__icon {
+  background: var(--u-danger-soft);
+  color: var(--u-danger);
+}
+html body .hw-value {
+  flex: none;
+  color: var(--u3-text);
+  font: 650 14px/1.2 var(--u3-font);
+  font-feature-settings: "tnum";
+  font-variant-numeric: tabular-nums;
+}
+html body .hw-error {
+  margin: 0;
+  color: var(--u-danger);
+  font: 600 13px/1.4 var(--u3-font);
+}
+html body .hw-ok {
+  margin: 0;
+  color: var(--u5-in);
+  font: 600 13px/1.4 var(--u3-font);
+}
+html body .hw-details > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 4px 2px 8px;
+  color: var(--u3-dim);
+  font: 500 12px/1.45 var(--u3-font);
+  overflow-wrap: anywhere;
+}
+html body .hw-details p {
+  margin: 0;
+}
+html body .hw-step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 4px;
+  color: var(--u3-dim);
+  font: 600 12px/1.3 var(--u3-font);
+}
+html body .hw-step__num {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--u5-out-bg);
+  color: var(--u3-text);
+  font-size: 11.5px;
+}

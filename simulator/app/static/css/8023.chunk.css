@@ -1,0 +1,33 @@
+html body .u5-tile.u5-tap-type {
+  min-height: 72px;
+}
+html body .u5-tile.u5-tap-type[aria-pressed='true'] {
+  border-color: var(--u3-orange);
+  background: color-mix(in srgb, var(--u3-orange) 10%, var(--u3-card));
+}
+html body .u5-tile.u5-tap-type:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+html body .u5-tile.u5-tap-file {
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 60px;
+  border-style: dashed;
+}
+html body .u5-tile.u5-tap-file span {
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+html body .u5-tap-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+html body .u5-tap-chips > .u3x-chip {
+  padding: 0 16px;
+  font-size: 12.5px;
+}
