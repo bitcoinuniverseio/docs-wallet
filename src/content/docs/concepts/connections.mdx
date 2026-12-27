@@ -1,92 +1,51 @@
 ---
-title: Connection permissions
-description: What a connected site is granted, the five things it is never granted, and how the idle window ends access on its own.
+title: What a site can see
+description: What a connected site gets, what it never gets, how the connection ends, and what stays valid after you disconnect.
 sourceRepo: bitcoinuniverseio/wallet
-sourcePath: frontend/ui/pages/Approval/components/Connect.tsx, frontend/ui/pages/ConnectedSites
+sourcePath: frontend/ui/pages/Approval/components/Connect.tsx, frontend/ui/pages/Approval/ConnectedSitesScreen.tsx, backend/shared/constant/connection-expiry.ts
 lifecycle: experimental
-lastVerified: 2026-12-09
+lastVerified: 2026-12-27
 ---
 
-import Diagram from '../../../components/Diagram.astro';
-import ConnectionPermissions from '../../../components/diagrams/ConnectionPermissions.astro';
+import ProductShot from '../../../components/shots/ProductShot.astro';
 
-Connecting a site is the smallest permission in the product, and it is routinely mistaken for the
-largest one. It is worth being precise about.
+A connected site may **ask**. It can never sign for you.
 
-<Diagram title="What a connected site is granted, what it is never granted, and how access ends">
-  <ConnectionPermissions />
-  <span slot="caption">
-    Being connected is permission to <b>ask</b>. It is never permission to <b>sign</b>. Every
-    signature is its own screen, every time, for the life of the connection.
-  </span>
-</Diagram>
+| A connected site | |
+| --- | --- |
+| Sees the address you picked, on one network | Yes |
+| Sees the balance, items and history of that address | Yes. They are public on the blockchain anyway. |
+| Can ask you to sign | Yes, on a new screen every time |
+| Moves coins without you | Never |
+| Sees your recovery phrase or keys | Never |
+| Sees your other accounts and networks | Never |
 
-## Granted
+<ProductShot captureId="approval-connect--dark--400" compact plain />
 
-- **One address, on one network.** Not your wallet, not your accounts, not your other networks. The
-  one you selected when you approved.
-- **The public data at that address:** balance, assets, history. All of this is public on the chain
-  already, and anyone could read it without asking you.
-- **The right to put a signature request in front of you.**
+This is true for our own apps too. Before you connect, a site sees nothing from your wallet.
 
-## Never granted
+## Is it the real site?
 
-- Your recovery phrase.
-- Your private keys.
-- The ability to move a coin without a fresh approval.
-- Your other accounts and other networks.
-- The contents of the pages you visit. The wallet reads the origin the browser reports, not the page.
+Read the address on top of the wallet window. It comes from your browser. A site can copy any logo, but not that line.
 
-## The origin is what the browser says it is
+## How a connection ends
 
-The approval screen shows the origin the browser reports, not a name the page chose for itself. A page
-can print any brand it likes in its own body. It cannot change the origin line in the wallet. When you
-are checking whether you are on the real site, that line is the one to read.
+- **By itself**, after 30 days without use. Each visit starts the time again. You can change it to 24 hours, 7 days or
+  **Until I disconnect** under **Connected sites**, **Auto-disconnect**. It counts for all sites.
+- **By you**, under **Settings**, **Connected sites**. In the Web Wallet, open **Agent**, then **Requests**.
 
-## How access ends
+If a site says **Disconnected here. Check access in Wallet.**, it could not reach your wallet. Open **Connected sites**
+and disconnect it there too.
 
-You choose an idle window when you connect. Options are 24 hours, 7 days, 30 days, which is the
-default, or until you disconnect.
+## What stays after you disconnect
 
-It is an **idle** window, not an age limit. Each time you use the site, the window restarts. A site you
-use every day never expires on its own; a site you tried once in March is gone by April.
+- Payments you approved.
+- Offers you signed. [How to cancel one](/docs-wallet/concepts/what-a-signature-authorizes#offer-an-item-for-sale)
 
-When the window passes, access ends. The site has to ask again from the beginning, and you get the
-full approval screen again.
+Did something go wrong? Start with [If your wallet is compromised](/docs-wallet/safety/compromised-wallet).
 
-## Ending it yourself
+## Next
 
-Open **Connected sites** in Settings (or **Agent**, then **Requests**, in Web Wallet). You can see every connection, its exact origin, network, account, what it can read and when it ends, and disconnect any site or all of them at once. A site that lost access has to start over.
-
-Every web origin, including Bitcoin Universe apps such as Inscribe and the main website, requires your explicit consent before reading addresses or receiving account events. Visiting a page without connecting reveals zero private wallet data.
-
-## When disconnect cannot confirm remote revocation
-
-If you disconnect from a connected website while the wallet tab or provider channel is closed or unreachable, the site immediately clears its local display and shows **Disconnected here. Check access in Wallet.** Follow the link to Wallet Settings to verify or finish revoking that site's grant.
-
-## Spending limits and Check a payment
-
-In the Chrome extension (**App limits** in Lightning and **Agent limits** in Agent payments), you can set local spending limits for an app or agent without giving away automatic signing:
-
-- **Whole satoshis and ordered budgets.** Cap fields accept positive whole satoshis and enforce per-payment maximum (including fees) less than or equal to the daily budget, with cumulative windows ordered from shortest to longest.
-- **High-value review.** Any spending cap of 1,000,000 sats (0.01 BTC) or more requires an explicit second confirmation bound to the exact values, account, and network.
-- **Check a payment (read-only).** Before paying, you can test any proposed amount and maximum fee against live committed spend and unresolved holds. The check never signs, reserves, or sends funds. Unresolved holds count against remaining budget across UTC day resets until settled or voided with evidence.
-- **Pause, edit, resume, revoke, and emergency pause.** Editing a paused permission keeps it paused unless you explicitly review resuming it. Revoked permissions are permanent and can be archived from the default list without deleting receipts or holds. Global emergency pause stops every payment grant across all apps at once and cannot be cleared by resuming a single grant.
-
-## What disconnecting does not do
-
-Disconnecting stops a site from asking for anything new. It does not:
-
-- reverse a transaction you already approved,
-- revoke a signature you already gave, including a partial signature that someone can still complete
-  (see [What a signature authorizes](/docs-wallet/concepts/what-a-signature-authorizes)),
-- undo an approval on the chain.
-
-If you are disconnecting because something went wrong, disconnecting is the second step. The first is
-[If your wallet is compromised](/docs-wallet/safety/compromised-wallet).
-
-## Related
-
-- [Connect an application](/docs-wallet/tasks/connect-an-application)
-- [Manage connections](/docs-wallet/tasks/manage-connections)
-- [Provider API](/docs-wallet/developers/provider-api)
+- [Connect to a site](/docs-wallet/tasks/connect-an-application)
+- [Manage your sites](/docs-wallet/tasks/manage-connections)
+- [Set a spending limit](/docs-wallet/tasks/spending-limits)

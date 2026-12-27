@@ -37,10 +37,10 @@
 - [Backup and recovery](https://bitcoinuniverseio.github.io/docs-wallet/concepts/backup-and-recovery): What the recovery phrase restores, what it does not, and which of the five ways to lose a wallet has no way back.
 - [Chains and networks](https://bitcoinuniverseio.github.io/docs-wallet/concepts/chains-and-networks): The ten networks the wallet can switch between, what switching does and does not change, and why a test network address must never receive real money.
 - [Confidence marks](https://bitcoinuniverseio.github.io/docs-wallet/concepts/confidence-marks): Every interpreted fact on an approval screen carries EXACT, ESTIMATED, or UNKNOWN. What each one means, and why unknown is never rounded to zero.
-- [Connection permissions](https://bitcoinuniverseio.github.io/docs-wallet/concepts/connections): What a connected site is granted, the five things it is never granted, and how the idle window ends access on its own.
+- [What a site can see](https://bitcoinuniverseio.github.io/docs-wallet/concepts/connections): What a connected site gets, what it never gets, how the connection ends, and what stays valid after you disconnect.
 - [Inputs, outputs, fees, change](https://bitcoinuniverseio.github.io/docs-wallet/concepts/inputs-outputs-fees): What a Bitcoin transaction is actually made of, why the fee is not a field you fill in, and why a missing change output is the most expensive thing you can fail to notice.
 - [Protected outputs](https://bitcoinuniverseio.github.io/docs-wallet/concepts/protected-outputs): Why part of your balance refuses to spend, what puts a coin into that state, and why a coin the wallet could not check is held back rather than released.
-- [What a signature authorizes](https://bitcoinuniverseio.github.io/docs-wallet/concepts/what-a-signature-authorizes): Four kinds of approval, the exact boundary of each, and the one shape of signature that lets a stranger finish the transaction without asking you again.
+- [What a signature allows](https://bitcoinuniverseio.github.io/docs-wallet/concepts/what-a-signature-authorizes): Connecting, signing a text, signing a payment and offering an item for sale, and what each one lets somebody else do.
 
 ## Everyday tasks
 
@@ -51,13 +51,14 @@
 - [Hardware wallets and offline signing](https://bitcoinuniverseio.github.io/docs-wallet/tasks/hardware-wallet): How Universe Wallet reviews unsigned PSBTs, enforces one-use offline signing sessions, and verifies returned signatures before finalization.
 - [Inspect a Lightning invoice](https://bitcoinuniverseio.github.io/docs-wallet/tasks/inspect-lightning-invoice): Read invoice details without sending a payment.
 - [Lock your wallet](https://bitcoinuniverseio.github.io/docs-wallet/tasks/lock-and-password): Your password, automatic locking, and what to do when you forget it.
-- [Manage connections](https://bitcoinuniverseio.github.io/docs-wallet/tasks/manage-connections): Identify connected sites by origin and chain, read the displayed connection state, and verify that revocation was saved.
+- [Manage your sites](https://bitcoinuniverseio.github.io/docs-wallet/tasks/manage-connections): See which sites are connected to your wallet, disconnect the ones you do not need, and check that it worked.
 - [Receive](https://bitcoinuniverseio.github.io/docs-wallet/tasks/receive): Show your address or its QR code, and get paid.
-- [Review a PSBT](https://bitcoinuniverseio.github.io/docs-wallet/tasks/review-a-psbt): How to read a partially signed transaction someone else built, which sighash flags change what you are agreeing to, and when to refuse outright.
+- [Check a request from a site](https://bitcoinuniverseio.github.io/docs-wallet/tasks/review-a-psbt): What to read before you sign a transaction a website prepared, what the wallet refuses for you, and when to press Reject.
 - [Review a transaction](https://bitcoinuniverseio.github.io/docs-wallet/tasks/review-a-transaction): How to read the approval screen in the order it is built, the four lines that matter most, and the ones that should make you reject.
 - [Security dashboard](https://bitcoinuniverseio.github.io/docs-wallet/tasks/security-dashboard): What the security dashboard tracks, what it can tell you, and the limits of what any dashboard can see.
 - [Send bitcoin](https://bitcoinuniverseio.github.io/docs-wallet/tasks/send): Address, amount, fee, check, send. And what to do when it does not arrive.
 - [Sign a message](https://bitcoinuniverseio.github.io/docs-wallet/tasks/sign-a-message): What message signing proves, why the wallet has no screen for composing one yourself, and why raw data signing is off by default.
+- [Set a spending limit](https://bitcoinuniverseio.github.io/docs-wallet/tasks/spending-limits): Let an app or an AI agent pay small amounts for you, with a limit per payment and per day that you can stop at any time.
 - [Switch chain and network](https://bitcoinuniverseio.github.io/docs-wallet/tasks/switch-chain-and-network): Change which chain and network the wallet is showing, and understand what that does to connected sites and to your addresses.
 - [Watch-only wallets](https://bitcoinuniverseio.github.io/docs-wallet/tasks/watch-only): Watch a Bitcoin address, extended public key, public descriptor, COLDCARD Generic JSON, or Sparrow export without moving private keys or using a camera.
 

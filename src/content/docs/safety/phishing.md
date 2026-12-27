@@ -51,7 +51,7 @@ A request that is raw data rather than readable text, or a transaction whose eff
 explain. Sometimes framed as "just verifying your wallet".
 
 **Defence:** if you cannot say in one sentence what the request does, reject it. See
-[What a signature authorizes](/docs-wallet/concepts/what-a-signature-authorizes).
+[What a signature allows](/docs-wallet/concepts/what-a-signature-authorizes).
 
 ### The address swap
 
@@ -92,4 +92,4 @@ diagnosis.
 ## Related
 
 - [Security model](/docs-wallet/safety/security-model)
-- [Manage connections](/docs-wallet/tasks/manage-connections)
+- [Manage your sites](/docs-wallet/tasks/manage-connections)

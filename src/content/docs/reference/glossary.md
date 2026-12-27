@@ -32,7 +32,7 @@ See [Confidence marks](/docs-wallet/concepts/confidence-marks).
 
 **Connection.** Permission for a site to see one address on one network and to ask you for
 signatures. Never permission to spend. See
-[Connection permissions](/docs-wallet/concepts/connections).
+[What a site can see](/docs-wallet/concepts/connections).
 
 **Derivation path.** The recipe that turns a phrase into a specific set of keys, written like
 `m/84'/0'/0'/0`. Change it and you get a different, equally valid wallet.
@@ -59,7 +59,7 @@ asset, a rare-satoshi candidate, a lock you set, or because the check could not 
 [Protected outputs](/docs-wallet/concepts/protected-outputs).
 
 **PSBT.** Partially signed Bitcoin transaction. A draft someone else built that can collect signatures
-over time. See [Review a PSBT](/docs-wallet/tasks/review-a-psbt).
+over time. See [Check a request from a site](/docs-wallet/tasks/review-a-psbt).
 
 **RBF, replace by fee.** A network convention allowing an unconfirmed transaction to be replaced by a
 higher-fee version. Universe Wallet can mark a transaction as replaceable and **does not provide a way
@@ -74,7 +74,7 @@ to build the replacement**.
 
 **Sighash.** The part of a signature that says how much of a transaction it commits to. The difference
 between an approval that cannot change and one anyone can finish. See
-[What a signature authorizes](/docs-wallet/concepts/what-a-signature-authorizes).
+[What a signature allows](/docs-wallet/concepts/what-a-signature-authorizes).
 
 **Testnet, signet.** Networks with worthless coins, for practice. Their addresses are not
 interchangeable with mainnet.

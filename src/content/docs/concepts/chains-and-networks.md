@@ -63,7 +63,7 @@ does it. It is worth twenty minutes.
 
 A connection is granted for **one address on one network**. Switching networks does not extend an
 existing connection to the new one. A site that needs the other network has to request it, and you
-approve that separately. See [Connection permissions](/docs-wallet/concepts/connections).
+approve that separately. See [What a site can see](/docs-wallet/concepts/connections).
 
 ## Related
 
