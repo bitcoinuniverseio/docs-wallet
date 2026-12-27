@@ -26,7 +26,7 @@
 - [Bring in a wallet you already have](https://bitcoinuniverseio.github.io/docs-wallet/start/import-a-wallet): Pick your old wallet, enter its words, and choose the address you know.
 - [Install](https://bitcoinuniverseio.github.io/docs-wallet/start/install): Add the real Universe Wallet to Chrome in a minute, or open the Web Wallet on your phone.
 - [Holding your own keys](https://bitcoinuniverseio.github.io/docs-wallet/start/self-custody): What self-custody actually transfers to you, the four irreversible facts it creates, and the habits that keep it survivable.
-- [Which version you are running](https://bitcoinuniverseio.github.io/docs-wallet/start/versions): Evidence-backed distinction between the live Universe Web Wallet (wallet.bitcoinuniverse.io), the live Chrome Web Store build (2.0.26), and the committed capability snapshot.
+- [Which version you are running](https://bitcoinuniverseio.github.io/docs-wallet/start/versions): Find your version of Universe Wallet, see the newest one, and update.
 - [Universe Web Wallet](https://bitcoinuniverseio.github.io/docs-wallet/start/web-wallet): The extension-free Universe Web Wallet and Universe Shielded Wallet, how they differ from the extension, and what a wallet stored in a browser page can lose.
 - [What Universe Wallet is](https://bitcoinuniverseio.github.io/docs-wallet/start/what-this-is): A self-custody browser extension for Bitcoin, Dogecoin, Zcash, and Fractal Bitcoin, built so that coins carrying digital artifacts never fund an ordinary payment.
 
@@ -81,7 +81,7 @@
 
 ## Reference
 
-- [Capability evidence](https://bitcoinuniverseio.github.io/docs-wallet/reference/capability-evidence): The rule that decides whether an operation ships, what counts as evidence, and how to check a claim yourself instead of taking anyone's word.
+- [How an action gets switched on](https://bitcoinuniverseio.github.io/docs-wallet/reference/capability-evidence): What has to be tested before Universe Wallet opens an action, and how you can check it yourself.
 - [Diagram conventions](https://bitcoinuniverseio.github.io/docs-wallet/reference/diagram-conventions): The rules every diagram on this site follows, so that a contributor can add one that matches and a reader knows what the drawing is claiming.
 - [Glossary](https://bitcoinuniverseio.github.io/docs-wallet/reference/glossary): The words this documentation uses, defined precisely, including the ones that mean something different here than elsewhere.
 - [What it cannot do yet](https://bitcoinuniverseio.github.io/docs-wallet/reference/known-limitations): What Universe Wallet cannot do today, and what you can do instead.

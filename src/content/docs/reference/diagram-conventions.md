@@ -55,7 +55,7 @@ honest substitute. See [What it cannot do yet](/docs-wallet/reference/known-limi
 | Address lanes | One phrase, four address types, and why there is no asset address | [Payment and asset addresses](/docs-wallet/concepts/addresses) |
 | Transaction anatomy | Coins in, coins out, with arithmetic that adds up | [How coins and change work](/docs-wallet/concepts/inputs-outputs-fees) |
 | Backup and recovery | Which loss the phrase covers, and the one it does not | [Backup and recovery](/docs-wallet/concepts/backup-and-recovery) |
-| Release evidence | Why an action appears only when evidence covers the path | [Capability evidence](/docs-wallet/reference/capability-evidence) |
+| Release evidence | Why an action appears only when evidence covers the path | [How an action gets switched on](/docs-wallet/reference/capability-evidence) |
 
 ## Adding one
 

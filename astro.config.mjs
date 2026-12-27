@@ -220,7 +220,7 @@ export default defineConfig({
           items: [
             { label: 'What the wallet can do', slug: 'reference/supported-features' },
             { label: 'What it cannot do yet', slug: 'reference/known-limitations' },
-            { label: 'Capability evidence', slug: 'reference/capability-evidence' },
+            { label: 'How an action gets switched on', slug: 'reference/capability-evidence' },
             { label: 'Release notes', slug: 'reference/release-notes' },
             { label: 'Glossary', slug: 'reference/glossary' },
             { label: 'Diagram conventions', slug: 'reference/diagram-conventions' },

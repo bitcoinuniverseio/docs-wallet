@@ -14,7 +14,7 @@ lastVerified: 2026-09-01
 [Check before you send](/docs-wallet/tasks/review-a-transaction).
 
 **Authorized.** In this documentation, an operation the exact build you are running carries evidence
-for. Not the same as implemented. See [Capability evidence](/docs-wallet/reference/capability-evidence).
+for. Not the same as implemented. See [How an action gets switched on](/docs-wallet/reference/capability-evidence).
 
 **Available balance.** The part of your total balance that can fund an ordinary payment. Lower than
 the total when coins are protected.
