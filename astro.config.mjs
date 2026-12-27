@@ -153,7 +153,7 @@ export default defineConfig({
           items: [
             { label: 'Guided journeys', link: '/journeys/' },
             { label: 'Safe simulator', link: '/simulator/' },
-            { label: 'Transaction Safety Lab', link: '/safety-lab/' },
+            { label: 'Safety Lab', link: '/safety-lab/' },
             { label: 'Screen Atlas', link: '/atlas/' },
             { label: 'Answer Center', link: '/answer/' },
             { label: 'Emergency handbook', link: '/emergency/' },

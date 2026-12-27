@@ -63,6 +63,19 @@ const fixturesPath = join(root, 'src/data/safety/education-fixtures.json');
 if (!existsSync(fixturesPath)) fail('safety fixtures missing; run scripts/import-education-fixtures.mjs');
 const fixtures = existsSync(fixturesPath) ? JSON.parse(readFileSync(fixturesPath, 'utf8')) : { fixtures: [] };
 
+// Safety Lab requests: one per wallet fixture, and the sample amounts add up.
+const practice = JSON.parse(readFileSync(join(root, 'src/data/safety/practice-requests.json'), 'utf8'));
+const practiceIds = practice.requests.map((request) => request.id).sort();
+const fixtureIds = fixtures.fixtures.map((fixture) => fixture.id).sort();
+if (practiceIds.join() !== fixtureIds.join()) fail('safety practice: request ids do not match the wallet fixtures');
+for (const request of practice.requests) {
+  if (!request.fee) continue;
+  const total = (lines) => lines.reduce((sum, line) => sum + line.amount, 0);
+  if (total(request.from) !== total(request.to) + request.fee.amount) fail(`safety practice: ${request.id} does not add up`);
+  const flagged = Boolean(request.fee.flag) || request.to.some((line) => line.flag);
+  if (flagged !== (request.answer === 'reject')) fail(`safety practice: ${request.id} marks do not match its answer`);
+}
+
 // ------------------------------------------------------------ cross-references
 
 if (captures && journeys) {
