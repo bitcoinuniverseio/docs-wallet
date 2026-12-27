@@ -34,9 +34,9 @@ repository's verified artifacts:
 
 ## The two facts that govern this repository
 
-1. **The published Chrome Web Store build is 2.0.22, updated 9 December 2026.** This documentation is
-   synchronized from the 2.0.23 source tree (43 protocol rows, 0 authorized in committed baseline). Where the
-   documentation and a reader's wallet disagree, the wallet is correct.
+1. **The published Chrome Web Store build and the source tree are two different versions.** Both are kept
+   on one page, `src/content/docs/start/versions.mdx`, and not repeated here. Where the documentation and a
+   reader's wallet disagree, the wallet is correct.
 2. **The committed protocol baseline carries no authorized protocol operations.** Read the generated
    `capability-snapshot.json` for the current inventory. Authorization is attached at
    release time from evidence covering the whole path behind an operation. Nothing here may present an
