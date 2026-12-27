@@ -12,7 +12,7 @@ can bring it back.
 
 ## Four facts
 
-| | |
+| The fact | What follows |
 | --- | --- |
 | **Your 12 words are the wallet** | Whoever has them has everything, from anywhere |
 | **No one can reset your password** | Forgot it? You need the 12 words |
