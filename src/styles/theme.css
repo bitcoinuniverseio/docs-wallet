@@ -1012,6 +1012,9 @@
   display: block;
   inline-size: 100%;
   block-size: auto;
+  /* The text rhythm puts 1rem above an image that follows a sibling. Here the
+     siblings are its own sources, and the frame then cut off the buttons. */
+  margin: 0;
   image-rendering: -webkit-optimize-contrast;
 }
 .u-shot__caption {
