@@ -1,0 +1,11 @@
+---
+// The one place that says the published extension cannot send. Proven on
+// 27 December 2026: the store package 2.0.26 carries no authorization, so every
+// sending screen is locked. Remove it, and its uses, once a release can send.
+import { Aside } from '@astrojs/starlight/components';
+---
+
+<Aside type="caution" title="The Chrome extension cannot send yet">
+  Version 2.0.26 shows your coins and can receive, but Send is locked. To send bitcoin today, use the
+  <a href="/docs-wallet/start/web-wallet">Web Wallet</a>.
+</Aside>

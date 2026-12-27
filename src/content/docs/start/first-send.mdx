@@ -7,7 +7,10 @@ lifecycle: not-released
 lastVerified: 2026-12-27
 ---
 
+import ExtensionCannotSend from '../../../components/ExtensionCannotSend.astro';
 import ShotSequence from '../../../components/shots/ShotSequence.astro';
+
+<ExtensionCannotSend />
 
 A payment cannot be undone. So send a small amount first.
 
@@ -37,7 +40,7 @@ When the test arrives, send the rest.
 | **Not enough available** | Some coins hold collectibles or tokens and are [kept out of payments](/docs-wallet/concepts/protected-outputs). |
 | **Not verified yet** | Look in the explorer before you send again, so you do not pay twice. |
 | **It is taking long** | The fee was low. Wait. The wallet's Speed up button does not work in the current version. |
-| **Sending isn't available yet** | [Your version cannot send](/docs-wallet/assets/why-unavailable). Nothing was sent. |
+| **Sending isn't available yet** | The extension cannot send yet. Nothing was sent. Use the [Web Wallet](/docs-wallet/start/web-wallet). |
 
 ## Next
 

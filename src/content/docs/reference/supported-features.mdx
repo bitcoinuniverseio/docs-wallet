@@ -7,9 +7,11 @@ lifecycle: experimental
 lastVerified: 2026-12-27
 ---
 
-import snapshot from '../../../../capability-snapshot.json';
+import ExtensionCannotSend from '../../../components/ExtensionCannotSend.astro';
 
 Pick what you want to do. Each link opens a short guide.
+
+<ExtensionCannotSend />
 
 ## Start
 
@@ -24,7 +26,7 @@ Pick what you want to do. Each link opens a short guide.
 
 | You want to | Good to know |
 | --- | --- |
-| [Send](/docs-wallet/tasks/send) | You see the whole cost before you sign |
+| [Send](/docs-wallet/tasks/send) | Today only in the [Web Wallet](/docs-wallet/start/web-wallet), and only bitcoin |
 | [Receive](/docs-wallet/tasks/receive) | With a QR code, and an amount if you like |
 | [Choose a fee](/docs-wallet/tasks/choose-a-fee) | Slow, average, fast or your own |
 | [Choose your coins](/docs-wallet/tasks/coin-control) | Coins with inscriptions or tokens are [held back](/docs-wallet/concepts/protected-outputs) |
@@ -54,8 +56,7 @@ Bitcoin, Dogecoin, Zcash and Fractal Bitcoin, each with a test network.
 
 ## Inscriptions and tokens
 
-The wallet shows them and can receive them. Whether you can **send or trade** one depends on your version.
-In {snapshot.walletVersion}, {snapshot.supportedProtocolCount === 0 ? 'these actions are off until each one is proven' : `${snapshot.supportedProtocolCount} of ${snapshot.protocolCount} kinds are on`}.
+The wallet shows them and can receive them. **Sending and trading them is not switched on yet.**
 [Why an action is missing](/docs-wallet/assets/why-unavailable)
 
 ## Not there?
