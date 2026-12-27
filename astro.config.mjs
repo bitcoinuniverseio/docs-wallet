@@ -203,7 +203,7 @@ export default defineConfig({
             { label: 'Why an action is unavailable', slug: 'assets/why-unavailable' },
             { label: 'Media and large portfolios', slug: 'assets/media-and-performance' },
             { label: 'Dogecoin marketplace', slug: 'assets/dogecoin-marketplace' },
-            { label: 'Zcash market listings', slug: 'assets/zcash-market-listings' },
+            { label: 'Zcash market', slug: 'assets/zcash-market-listings' },
           ],
         },
         {
