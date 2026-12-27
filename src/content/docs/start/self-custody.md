@@ -1,60 +1,41 @@
 ---
 title: Holding your own keys
-description: What self-custody actually transfers to you, the four irreversible facts it creates, and the habits that keep it survivable.
+description: What it means that only you hold the keys, and four habits that protect your money.
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: backend/service/keyring
 lifecycle: experimental
-lastVerified: 2026-09-01
+lastVerified: 2026-12-27
 ---
 
-Self-custody means the keys that authorize spending exist only on your device, protected by a
-password only you know, derived from a phrase only you hold.
+Your keys are on your device and on your paper. Nowhere else. That is why nobody can block your money, and why nobody
+can bring it back.
 
-Nobody is holding a copy for you. Read that sentence twice, because everything below follows from it.
+## Four facts
 
-## The four facts
-
-### 1. There is no password reset
-
-Your password unlocks one installation of the extension on one device. It is not an account
-credential. There is no email link, no identity check, no support override. If you forget it, you
-need your recovery phrase, and the key of every account that has its own. Only with those in hand,
-reinstall and restore.
-
-### 2. The recovery phrase is the wallet
-
-Those words are not a hint or a backup code. They mathematically are every key in the wallet. Anyone
-who reads them owns everything they control, immediately and permanently, from anywhere.
-
-### 3. A confirmed transaction is final
-
-Once a Bitcoin transaction confirms, no one can reverse it: not you, not Universe, not the miner, not
-the exchange on the other end. A wrong address is not a mistake you can appeal.
-
-### 4. Nobody legitimate ever needs your phrase
-
-Not support, not a verification step, not a wallet upgrade, not a giveaway, not an airdrop claim, not
-a migration tool, not the person who says they are helping you recover it. There is no exception, and
-there never will be. See [Phishing and impostors](/docs-wallet/safety/phishing).
-
-## The habits that make this survivable
-
-- Write the phrase on paper before you fund the wallet. Not in a screenshot, not in a note app, not
-  in a password manager sync you do not control, not in a message to yourself.
-- Fund it with a small amount first and move that amount out again, so you have practised the whole
-  loop before it matters.
-- Read the approval screen every time, even when you are sure. The one you skim is the one that was
-  different.
-- Keep a second wallet for connecting to applications you are trying for the first time, and keep
-  your long-term holdings out of it.
-
-## What Universe can and cannot do for you
-
-| Universe can | Universe cannot |
+| | |
 | --- | --- |
-| Serve the balances and asset data the wallet displays | See or store your recovery phrase, keys, or password |
-| Ship a build that refuses to spend an asset-bearing coin by accident | Move, freeze, or return your funds |
-| Publish which operations a release authorized | Reverse a transaction you signed |
-| Answer documentation and product questions | Recover a lost phrase, for anyone, ever |
+| **Your 12 words are the wallet** | Whoever has them has everything, from anywhere |
+| **No one can reset your password** | Forgot it? You need the 12 words |
+| **A confirmed payment is final** | Nobody can undo it |
+| **Nobody honest asks for your words** | Not support, not an update, not a prize |
 
-Next: [Which version you are running](/docs-wallet/start/versions).
+[Phishing and impostors](/docs-wallet/safety/phishing)
+
+## Four habits
+
+1. **Paper first.** Write the 12 words down before you put money in. No photo, no notes app, no message to yourself.
+2. **Start small.** Receive a little, then more.
+3. **Read before you approve.** Every time.
+4. **Keep savings apart.** Use a second wallet for sites you do not know yet.
+
+:::note[Accounts from a single private key]
+The 12 words do not cover them. Save each of those keys as well. [Back up](/docs-wallet/start/back-up)
+:::
+
+## What we can do for you
+
+| We can | We cannot |
+| --- | --- |
+| Show your balance and your assets | See your words, keys or password |
+| Warn you before a coin with an inscription is spent | Move, freeze or return your money |
+| Answer questions | Undo a payment, or find lost words |

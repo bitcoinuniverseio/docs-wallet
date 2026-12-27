@@ -25,18 +25,18 @@
 - [Send for the first time](https://bitcoinuniverseio.github.io/docs-wallet/start/first-send): Send a small test first, check three things, then send the rest.
 - [Bring in a wallet you already have](https://bitcoinuniverseio.github.io/docs-wallet/start/import-a-wallet): Pick your old wallet, enter its words, and choose the address you know.
 - [Install](https://bitcoinuniverseio.github.io/docs-wallet/start/install): Add the real Universe Wallet to Chrome in a minute, or open the Web Wallet on your phone.
-- [Holding your own keys](https://bitcoinuniverseio.github.io/docs-wallet/start/self-custody): What self-custody actually transfers to you, the four irreversible facts it creates, and the habits that keep it survivable.
+- [Holding your own keys](https://bitcoinuniverseio.github.io/docs-wallet/start/self-custody): What it means that only you hold the keys, and four habits that protect your money.
 - [Which version you are running](https://bitcoinuniverseio.github.io/docs-wallet/start/versions): Find your version of Universe Wallet, see the newest one, and update.
 - [Universe Web Wallet](https://bitcoinuniverseio.github.io/docs-wallet/start/web-wallet): The extension-free Universe Web Wallet and Universe Shielded Wallet, how they differ from the extension, and what a wallet stored in a browser page can lose.
 - [What Universe Wallet is](https://bitcoinuniverseio.github.io/docs-wallet/start/what-this-is): A self-custody browser extension for Bitcoin, Dogecoin, Zcash, and Fractal Bitcoin, built so that coins carrying digital artifacts never fund an ordinary payment.
 
 ## How it works
 
-- [Address types](https://bitcoinuniverseio.github.io/docs-wallet/concepts/address-types): The six Bitcoin address variants Universe Wallet derives, their derivation paths, their prefixes, and which to choose.
-- [Payment and asset addresses](https://bitcoinuniverseio.github.io/docs-wallet/concepts/addresses): Why people talk about a payment address and an asset address, why Bitcoin has no such distinction, and what actually decides where your artifacts live.
+- [Address types](https://bitcoinuniverseio.github.io/docs-wallet/concepts/address-types): The four kinds of Bitcoin address, how to tell them apart, and what happens when you switch.
+- [Payment and asset addresses](https://bitcoinuniverseio.github.io/docs-wallet/concepts/addresses): Which of your Bitcoin addresses to give to whom, and why an inscription can leave by accident.
 - [Backup and recovery](https://bitcoinuniverseio.github.io/docs-wallet/concepts/backup-and-recovery): What the recovery phrase restores, what it does not, and which of the five ways to lose a wallet has no way back.
-- [Chains and networks](https://bitcoinuniverseio.github.io/docs-wallet/concepts/chains-and-networks): The ten networks the wallet can switch between, what switching does and does not change, and why a test network address must never receive real money.
-- [Confidence marks](https://bitcoinuniverseio.github.io/docs-wallet/concepts/confidence-marks): Every interpreted fact on an approval screen carries EXACT, ESTIMATED, or UNKNOWN. What each one means, and why unknown is never rounded to zero.
+- [Chains and networks](https://bitcoinuniverseio.github.io/docs-wallet/concepts/chains-and-networks): The networks in the wallet, real money and test money, and what changes when you switch.
+- [Confidence marks](https://bitcoinuniverseio.github.io/docs-wallet/concepts/confidence-marks): What EXACT, ESTIMATED and UNKNOWN mean when the wallet asks you to approve, and what to do.
 - [What a site can see](https://bitcoinuniverseio.github.io/docs-wallet/concepts/connections): What a connected site gets, what it never gets, how the connection ends, and what stays valid after you disconnect.
 - [How coins and change work](https://bitcoinuniverseio.github.io/docs-wallet/concepts/inputs-outputs-fees): Why a payment uses whole coins, what comes back to you, and where the fee comes from.
 - [Protected coins](https://bitcoinuniverseio.github.io/docs-wallet/concepts/protected-outputs): Why you cannot spend all of your balance, what the wallet holds back so your inscriptions stay safe, and how to use such a coin on purpose.
@@ -76,7 +76,7 @@
 
 - [If your wallet is compromised](https://bitcoinuniverseio.github.io/docs-wallet/safety/compromised-wallet): What to do first when somebody saw your recovery phrase, coins moved without you, or you signed something you regret.
 - [Phishing and impostors](https://bitcoinuniverseio.github.io/docs-wallet/safety/phishing): The one rule that stops most thefts, the six tricks people fall for, and what to do about each.
-- [Privacy](https://bitcoinuniverseio.github.io/docs-wallet/safety/privacy): What leaves your device by design, what never does, what a connected site can learn, and the limit no wallet can pass.
+- [Privacy](https://bitcoinuniverseio.github.io/docs-wallet/safety/privacy): What stays on your device, what our servers see, and what everybody can see on the chain.
 - [How your wallet is protected](https://bitcoinuniverseio.github.io/docs-wallet/safety/security-model): Where your keys are, what the wallet stops for you, and the three things only you can protect.
 
 ## Reference
@@ -96,7 +96,7 @@
 ## Help
 
 - [Questions and answers](https://bitcoinuniverseio.github.io/docs-wallet/help/faq): Short answers about your words, your coins, phones and fees.
-- [Support and reporting](https://bitcoinuniverseio.github.io/docs-wallet/help/support): Where to ask a question, where to report a security issue, what to include, and the one thing nobody will ever ask you for.
+- [Support and reporting](https://bitcoinuniverseio.github.io/docs-wallet/help/support): Where to ask, what to send, and what never to send.
 - [Troubleshooting](https://bitcoinuniverseio.github.io/docs-wallet/help/troubleshooting): The failures people actually hit, what each one means about your funds, and what to do about it.
 
 ## Source

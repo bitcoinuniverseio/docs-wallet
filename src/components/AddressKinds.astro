@@ -1,0 +1,112 @@
+---
+// The four Bitcoin address kinds, how each begins, and what one coin costs to
+// spend. The sizes are those of one signed input (148, 91, 68 and 57.5 virtual
+// bytes), times a fee rate of 10 sats.
+const kinds = [
+  { start: 'bc1q', name: 'Native SegWit', use: 'For everyday bitcoin', fee: 680 },
+  { start: 'bc1p', name: 'Taproot', use: 'For inscriptions and tokens', fee: 575 },
+  { start: '3', name: 'Nested SegWit', use: 'If a service refuses bc1', fee: 910 },
+  { start: '1', name: 'Legacy', use: 'Only if nothing else works', fee: 1480 },
+];
+const most = Math.max(...kinds.map((k) => k.fee));
+---
+
+<figure class="u-kinds not-content">
+  <ul role="list">
+    {
+      kinds.map((k) => (
+        <li>
+          <code>{k.start}</code>
+          <div class="u-kinds__text">
+            <strong>{k.name}</strong>
+            <span>{k.use}</span>
+          </div>
+          <div class="u-kinds__fee">
+            <span class="u-kinds__bar" style={`inline-size: ${(k.fee / most) * 100}%`} aria-hidden="true" />
+            <span class="u-kinds__sats">
+              <span class="sr-only">Fee to spend one coin: </span>
+              {k.fee.toLocaleString('en-US')} sats
+            </span>
+          </div>
+        </li>
+      ))
+    }
+  </ul>
+  <figcaption>The bar is the fee to spend one coin, at 10 sats per byte.</figcaption>
+</figure>
+
+<style>
+  .u-kinds {
+    margin: 1.5rem 0;
+    border: 1px solid var(--u-hairline-strong);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .u-kinds ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .u-kinds li {
+    display: grid;
+    grid-template-columns: 4.25rem minmax(0, 1fr);
+    gap: 0.5rem 0.75rem;
+    align-items: center;
+    padding: 0.9rem 1rem;
+    border-block-end: 1px solid var(--u-hairline);
+  }
+  .u-kinds code {
+    justify-self: start;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--sl-color-white);
+    background: none;
+    padding: 0;
+  }
+  .u-kinds__text {
+    display: grid;
+    color: var(--sl-color-gray-2);
+    line-height: 1.4;
+  }
+  .u-kinds__text strong {
+    color: var(--sl-color-white);
+  }
+  .u-kinds__fee {
+    grid-column: 2;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 5.5rem;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .u-kinds__bar {
+    block-size: 0.5rem;
+    border-radius: 0 4px 4px 0;
+    background: var(--sl-color-accent);
+  }
+  .u-kinds__sats {
+    text-align: end;
+    font-variant-numeric: tabular-nums;
+    color: var(--sl-color-gray-2);
+  }
+  .u-kinds figcaption {
+    padding: 0.75rem 1rem;
+    font-size: var(--sl-text-sm);
+    color: var(--sl-color-gray-2);
+  }
+  @media (min-width: 50rem) {
+    .u-kinds li {
+      grid-template-columns: 4.25rem minmax(0, 1fr) minmax(0, 1fr);
+    }
+    .u-kinds__fee {
+      grid-column: 3;
+    }
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+</style>
