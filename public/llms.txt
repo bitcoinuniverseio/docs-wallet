@@ -84,7 +84,7 @@
 - [Capability evidence](https://bitcoinuniverseio.github.io/docs-wallet/reference/capability-evidence): The rule that decides whether an operation ships, what counts as evidence, and how to check a claim yourself instead of taking anyone's word.
 - [Diagram conventions](https://bitcoinuniverseio.github.io/docs-wallet/reference/diagram-conventions): The rules every diagram on this site follows, so that a contributor can add one that matches and a reader knows what the drawing is claiming.
 - [Glossary](https://bitcoinuniverseio.github.io/docs-wallet/reference/glossary): The words this documentation uses, defined precisely, including the ones that mean something different here than elsewhere.
-- [Known limitations](https://bitcoinuniverseio.github.io/docs-wallet/reference/known-limitations): Every limit of Universe Wallet that could be established from source, including the ones that are inconvenient to admit.
+- [What it cannot do yet](https://bitcoinuniverseio.github.io/docs-wallet/reference/known-limitations): What Universe Wallet cannot do today, and what you can do instead.
 - [Release notes](https://bitcoinuniverseio.github.io/docs-wallet/reference/release-notes): What changed between the wallet builds this documentation can verify, and what has and has not reached users.
 - [Supported features](https://bitcoinuniverseio.github.io/docs-wallet/reference/supported-features): What is present with no gate, what is present behind a release gate, and what does not exist at all in the documented Universe Wallet build.
 

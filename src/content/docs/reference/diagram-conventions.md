@@ -42,7 +42,7 @@ invented. Nothing in any diagram comes from a real wallet.
 **No screenshots.** This documentation contains none. The product's own capture harness currently runs
 the wallet offline, so every screen it captures settles into an empty or error state, and presenting a
 mock as a real capture would be a false claim in image form. Diagrams and written descriptions are the
-honest substitute. See [Known limitations](/docs-wallet/reference/known-limitations).
+honest substitute. See [What it cannot do yet](/docs-wallet/reference/known-limitations).
 
 **No em dashes, no emoji.** The same copy rules as the prose, enforced by
 `npm run check:copy`.

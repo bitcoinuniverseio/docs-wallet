@@ -22,7 +22,7 @@ Most questions have an answer already:
 
 - [Troubleshooting](/docs-wallet/help/troubleshooting) covers the common failures.
 - [Frequently asked questions](/docs-wallet/help/faq) covers the common questions.
-- [Known limitations](/docs-wallet/reference/known-limitations) covers the things that are missing on
+- [What it cannot do yet](/docs-wallet/reference/known-limitations) covers the things that are missing on
   purpose.
 - [Why an action is unavailable](/docs-wallet/assets/why-unavailable) covers "the screen says it is
   not available".

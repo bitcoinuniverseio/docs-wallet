@@ -219,7 +219,7 @@ export default defineConfig({
           label: 'Reference',
           items: [
             { label: 'Supported features', slug: 'reference/supported-features' },
-            { label: 'Known limitations', slug: 'reference/known-limitations' },
+            { label: 'What it cannot do yet', slug: 'reference/known-limitations' },
             { label: 'Capability evidence', slug: 'reference/capability-evidence' },
             { label: 'Release notes', slug: 'reference/release-notes' },
             { label: 'Glossary', slug: 'reference/glossary' },

@@ -1,95 +1,42 @@
 ---
-title: Known limitations
-description: Every limit of Universe Wallet that could be established from source, including the ones that are inconvenient to admit.
+title: What it cannot do yet
+description: What Universe Wallet cannot do today, and what you can do instead.
 sourceRepo: bitcoinuniverseio/wallet
-sourcePath: docs/ROUTE-INVENTORY.json, docs/PUBLIC-CAPABILITY-SUMMARY.json, docs/STORE-LISTING.md
+sourcePath: frontend/ui/pages/HardwareSigners/HardwareSetupScreen.tsx, frontend/ui/pages/TxInspector/TxInspectorScreen.tsx, docs/PUBLIC-CAPABILITY-SUMMARY.json
 lifecycle: experimental
-lastVerified: 2026-12-22
+lastVerified: 2026-12-27
 ---
 
 import snapshot from '../../../../capability-snapshot.json';
 
-An undocumented limitation is treated as a bug in the documentation. If you find one missing, report
-it through [support](/docs-wallet/help/support).
+## Not yet
 
-## Release position
+| You want to | Today | Do this |
+| --- | --- | --- |
+| **Speed up a payment** | The button is there, but does not work yet. | Pick a good fee before you send. If it is too low, wait. |
+| **Use a Ledger or Trezor** | They are on the list, but only Keystone connects. | Use a [Keystone](/docs-wallet/tasks/hardware-wallet), or sign with a file. |
+| **Sign your own message** | Only when a site asks you. | [How that works](/docs-wallet/tasks/sign-a-message) |
+| **Install it on a phone** | There is no app yet. | Open the [Web Wallet](https://wallet.bitcoinuniverse.io/) in your browser. |
+| **Use it in Firefox or Safari** | There is no extension for them. | Open the [Web Wallet](https://wallet.bitcoinuniverse.io/). |
 
-- **The Chrome Web Store build is 2.0.25, published 22 December 2026.** This documentation describes
-  {snapshot.walletVersion}. See
-  [Which version you are running](/docs-wallet/start/versions).
-- **No protocol operation is authorized in the committed baseline.**
-  {snapshot.supportedProtocolCount} of {snapshot.protocolCount}. Authorization is attached at release
-  time from evidence, and the baseline carries none on purpose.
-- **Ordinary Bitcoin sending is behind a release gate**, exactly like a protocol operation. Whether
-  it works in your build was decided by that build.
+## Never
 
-## Transactions
+- **Undo a payment.** Once it is confirmed, nobody can.
+- **Find a lost phrase.** We do not have it.
+- **Hide your payments.** Anyone can see them on the chain. [Privacy](/docs-wallet/safety/privacy)
 
-- **There is no fee bump, no speed up, and no child-pays-for-parent.** You can mark a transaction
-  replaceable at creation, and the wallet gives you no way to build the replacement. A payment sent at
-  too low a rate can only be waited out or replaced using separate software.
-- **There is no standalone coin control screen.** Manual coin selection exists inside the PSBT
-  approval flow, where the request allows it. It is not offered on the ordinary send screen.
-- **Inspect transaction does not decode PSBTs.** It looks up an existing transaction by id. A
-  PSBT is reviewed on its approval screen.
+## Easy to miss
 
-## Signing
+| What | Why it matters |
+| --- | --- |
+| **Another wallet, same phrase** | It does not know which coins carry inscriptions or tokens, and may spend them. |
+| **A new device** | Contacts, labels, locked coins and limits do not come along. Set them up again. |
+| **New tokens** | They can show up later than the payment. |
+| **No price shown** | There is no current one. The amount in bitcoin is right. |
 
-- **You cannot compose and sign your own message.** Message signing appears only as an approval, in
-  response to a request from a connected site.
-- **Raw data signing is off by default** and requires a typed confirmation to enable, by design.
+## Which version is this?
 
-## Keys and devices
+The Chrome Web Store has **2.0.25**, since 22 December 2026. Pictures here come from {snapshot.walletVersion} and show
+sample data. If this page and your wallet differ, your wallet is right. [Check your version](/docs-wallet/start/versions)
 
-- **Ledger and Trezor cannot be connected.** They appear in the hardware list, disabled, marked coming
-  soon. Keystone is the one working integration.
-- **The hardware wallet feature is marked experimental** in the product. Verify addresses on the
-  device and start small.
-- **Watch-only import is behind developer mode**, and takes an extended public key by QR. There is no
-  flow for watching a single pasted address.
-- **New wallets are 12 words.** Longer phrases from other wallets import fine.
-
-## Networks and protocols
-
-- **Babylon and Cosmos are not selectable.** The registry carries a Babylon entry and the source tree
-  carries Babylon screens, whose design obligation is recorded as not intended, meaning only the
-  unavailable state ships.
-- **Firefox is not published.** Build targets exist in the source tree. No listing exists.
-- **Safari and mobile browsers are not supported**, and cannot be, because browser extensions do not
-  run there.
-
-## Data and display
-
-- **Asset data depends on indexers**, which read the chain and decide what a transaction meant. They
-  can lag behind confirmations, and a protocol the wallet does not index cannot be classified or
-  protected.
-- **Fiat display depends on a current Universe price source.** When no current price is available,
-  amounts show without a fiat figure rather than with a stale or third-party number.
-- **The language picker offers four languages**, English, Chinese, Japanese, and Spanish, while seven
-  locale files ship inside the artifact.
-
-## Custody and settings
-
-- **Settings do not travel with the phrase.** Contacts, labels, locked coins, limits, and connected
-  sites are device-local. After a restore, re-create them.
-- **A wallet cannot make chain data private.** Addresses and transactions are public by nature. See
-  [Privacy](/docs-wallet/safety/privacy).
-- **Protection is a Universe Wallet behaviour, not a property of your keys.** Import the same phrase
-  into another wallet and every coin becomes ordinary money again.
-
-## Things this documentation could not verify
-
-Stated here rather than described elsewhere, because an unverifiable claim in a wallet manual is a
-liability.
-
-- **Screenshots use sample data.** The product's capture harness runs the wallet offline with fixed
-  sample accounts, so every capture and the simulator carry a Sample data label. No balance, address
-  or activity shown is real.
-- **The store build's behaviour is described, not separately tested.** This documentation was
-  written against the {snapshot.walletVersion} source code. Where this site and your wallet disagree,
-  your wallet is correct.
-
-## Related
-
-- [Supported features](/docs-wallet/reference/supported-features)
-- [Troubleshooting](/docs-wallet/help/troubleshooting)
+Something missing here? [Tell us](/docs-wallet/help/support).
