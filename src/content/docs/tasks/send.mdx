@@ -1,90 +1,57 @@
 ---
 title: Send bitcoin
-description: Make an outgoing payment, understand the replaceable flag, and know what the wallet does not offer if the transaction gets stuck.
+description: Address, amount, fee, check, send. And what to do when it does not arrive.
 sourceRepo: bitcoinuniverseio/wallet
 sourcePath: frontend/ui/pages/Wallet/TxCreateScreen.tsx
 chain: [bitcoin]
 lifecycle: not-released
-lastVerified: 2026-09-01
+lastVerified: 2026-12-27
 ---
 
-import { Aside } from '@astrojs/starlight/components';
+import ShotSequence from '../../../components/shots/ShotSequence.astro';
 
-**Intended reader:** someone making a payment out of the wallet.
-**Goal:** the right amount reaching the right address, with no asset spent by accident.
-**Prerequisites:** available balance, the recipient address, an unlocked wallet.
-**Chain and network:** shown at the top of the wallet. Check it.
-**Safety:** irreversible once confirmed. There is no fee-bump flow to rescue a mistake.
+A payment cannot be undone. First time? [Start with a small test](/docs-wallet/start/first-send).
 
-<Aside type="caution" title="Sending is behind a release gate">
-The send and broadcast screens sit behind the `bitcoin/send` and `bitcoin/broadcast` gates. Whether
-they are usable in your build was decided at release time. If the screen states the operation is not
-available in this build, that is authoritative. See
-[Why an action is unavailable](/docs-wallet/assets/why-unavailable).
-</Aside>
+<ShotSequence
+  steps={[
+    { label: '1. Tap Send', captureId: 'home-populated--dark--400' },
+    {
+      label: '2. Fill in and check',
+      points: [
+        { title: 'Address', text: 'Paste it, or pick a contact.' },
+        { title: 'Amount', text: 'Coins known to hold art or tokens are kept out.' },
+        { title: 'Fee', text: 'Higher is faster. The wallet cannot raise it later.' },
+        { title: 'Review', text: 'Compare the address and the total once more.' },
+      ],
+    },
+    { label: '3. Follow it in the explorer', captureId: 'tx-submitted--dark--400' },
+  ]}
+/>
 
-## Steps
+Your balance falls by the amount and the fee. What is left of the coins you used comes back to you as
+change.
 
-1. Open **Send**.
-2. Confirm the account and network at the top.
-3. Enter the recipient address, or pick one from your address book.
-4. Enter the amount. The wallet spends from the available pool only, never from protected coins.
-5. Choose a fee rate. See [Choose a fee](/docs-wallet/tasks/choose-a-fee).
-6. Optionally mark the transaction **replaceable**. Read the section below before you rely on it.
-7. Read the review screen in full. See [Review a transaction](/docs-wallet/tasks/review-a-transaction).
-8. Approve, or reject.
+## Pay several people at once
 
-## The replaceable flag
+**Batch Send** puts them in one payment. That costs less than paying each one alone.
 
-Universe Wallet lets you mark a transaction as replaceable when you create it, and the flag is **off
-by default**. The review screen states which way it is set.
+## If something is not right
 
-<Aside type="danger" title="Marking a transaction replaceable does not give you a way to replace it">
-Universe Wallet has **no fee bump, no speed up, and no child-pays-for-parent flow**. The flag
-records that the network may accept a replacement; it does not add a control in this wallet for
-building one. If your payment is stuck, your options are to wait, or to construct a replacement using
-separate software that supports it. Do not send at a low rate on the assumption that you can raise it
-later.
-</Aside>
+| You see | What to do |
+| --- | --- |
+| **Not enough available** | Some coins are [kept safe](/docs-wallet/concepts/protected-outputs) because they hold art or tokens. |
+| **A very high fee** | Your balance is made of many small coins. Send less, or wait for a quieter time. |
+| **No change in the review** | The rest would go to the miners. Reject, unless you want that. |
+| **Pending for hours** | The fee was low. Wait. Do not send again. |
+| **Sending isn't available yet** | [Your version cannot send](/docs-wallet/assets/why-unavailable). Nothing was sent. |
 
-The flag also has a privacy and counterparty effect: some recipients treat a replaceable unconfirmed
-transaction as not yet received, and will wait for a confirmation before crediting you.
+:::note[Replaceable]
+This switch is off at first. It tells the network that you may replace the payment later, and some shops
+then wait for a confirmation. The wallet itself cannot replace a payment in the current version.
+:::
 
-## Batch sending
+## Next
 
-A batch send screen exists, paying several recipients in one transaction. It sits behind the same
-`bitcoin/send` gate as an ordinary payment, so its availability depends on your build. Batching is
-cheaper than separate payments because the fee follows total size rather than the number of
-recipients.
-
-## Expected result
-
-The transaction appears in **Activity** as pending, with the fee you chose, then gains confirmations.
-Your available balance falls by amount plus fee, and a change output returns to an address you own.
-
-## How to verify
-
-- The recipient confirms arrival.
-- The fee in your activity matches the fee you approved.
-- Every asset you held is still listed.
-
-## Common failures
-
-| What you see | What it means | What to do |
-| --- | --- | --- |
-| Insufficient funds while the total looks sufficient | Protected coins cannot fund a plain payment | See [Protected outputs](/docs-wallet/concepts/protected-outputs) |
-| Fee looks unreasonably large | Many small inputs are being consolidated, so the transaction is big | Review the input list. Consider sending less, or a different coin selection. |
-| No change output on the review | The remainder is being paid as fee | Reject unless you meant it |
-| Stuck pending for hours | The rate was below what blocks are currently clearing | Wait. See the replaceable section above. |
-| Screen says not available in this build | The release did not authorize the operation | Nothing you can change locally |
-
-## Recovery path
-
-Before approval: reject. It is free and complete.
-After confirmation: none exists.
-
-## Related
-
-- [Send for the first time](/docs-wallet/start/first-send)
-- [Coin control](/docs-wallet/tasks/coin-control)
-- [Inputs, outputs, fees, change](/docs-wallet/concepts/inputs-outputs-fees)
+- [Choose a fee](/docs-wallet/tasks/choose-a-fee)
+- [Choose the coins yourself](/docs-wallet/tasks/coin-control)
+- [See your payments](/docs-wallet/tasks/activity)
