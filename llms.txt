@@ -7,7 +7,7 @@
 ## Facts that govern every claim on this site
 
 - Screen Atlas documented baseline: Universe Wallet 2.0.25, from the screen snapshot.
-- Published Chrome Web Store version: 2.0.26 (item fjalkkkbjffhgdoheannkodafhemfdba, live since 23 December 2026). It can receive, but cannot send yet. The Web Wallet can send bitcoin.
+- Published Chrome Web Store version: 2.0.26 (item fjalkkkbjffhgdoheannkodafhemfdba, live since 23 December 2026). It can receive and connect to sites, but it cannot send or sign for sites yet. The Web Wallet can send bitcoin.
 - Live Web Wallet: https://wallet.bitcoinuniverse.io/ (self-custody browser wallet with 11 documented / 10 broker-callable skills at /.well-known/agent-card.json).
 - Protocol authorization in the committed baseline: 0 of 43 protocols.
 - No protocol operation is available in any released build. Ordinary Bitcoin sending is also gated.

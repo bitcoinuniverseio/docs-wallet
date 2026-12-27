@@ -7,10 +7,13 @@ lifecycle: experimental
 lastVerified: 2026-12-27
 ---
 
+import ExtensionCannotSign from '../../../components/ExtensionCannotSign.astro';
 import Approval from '../../../components/Approval.astro';
 
 When you buy, sell or mint on a site, the site prepares the transaction and your wallet asks you to sign it.
 Developers call this draft a PSBT. **The site chose everything in it, so read it first.**
+
+<ExtensionCannotSign />
 
 <Approval label="Sample request: you sell an item for 0.04 BTC">
   <dl>
