@@ -45,14 +45,14 @@
 ## Everyday tasks
 
 - [See your payments](https://bitcoinuniverseio.github.io/docs-wallet/tasks/activity): Find a payment, see if it arrived, and know what to do when it takes long.
-- [Choose a fee](https://bitcoinuniverseio.github.io/docs-wallet/tasks/choose-a-fee): What the presets mean, how to pick a custom rate, and why the choice matters more here than in most wallets.
+- [Choose a fee](https://bitcoinuniverseio.github.io/docs-wallet/tasks/choose-a-fee): Pay more to go faster. What each choice means, and when to wait.
 - [Coin control](https://bitcoinuniverseio.github.io/docs-wallet/tasks/coin-control): Where manual coin selection actually exists in this build, what the locked-coins and coin-health screens show, and what is not available.
 - [Connect to a site](https://bitcoinuniverseio.github.io/docs-wallet/tasks/connect-an-application): What a site can see, what it can never do, and how to spot a fake one.
 - [Hardware wallets and offline signing](https://bitcoinuniverseio.github.io/docs-wallet/tasks/hardware-wallet): How Universe Wallet reviews unsigned PSBTs, enforces one-use offline signing sessions, and verifies returned signatures before finalization.
 - [Inspect a Lightning invoice](https://bitcoinuniverseio.github.io/docs-wallet/tasks/inspect-lightning-invoice): Read invoice details without sending a payment.
-- [Locking and passwords](https://bitcoinuniverseio.github.io/docs-wallet/tasks/lock-and-password): What the password actually protects, how to set the auto-lock window, and what changing a password does and does not do.
+- [Lock your wallet](https://bitcoinuniverseio.github.io/docs-wallet/tasks/lock-and-password): Your password, automatic locking, and what to do when you forget it.
 - [Manage connections](https://bitcoinuniverseio.github.io/docs-wallet/tasks/manage-connections): Identify connected sites by origin and chain, read the displayed connection state, and verify that revocation was saved.
-- [Receive](https://bitcoinuniverseio.github.io/docs-wallet/tasks/receive): Get an address, create a payment request with an amount and a note, and understand what appears while a payment is still unconfirmed.
+- [Receive](https://bitcoinuniverseio.github.io/docs-wallet/tasks/receive): Show your address or its QR code, and get paid.
 - [Review a PSBT](https://bitcoinuniverseio.github.io/docs-wallet/tasks/review-a-psbt): How to read a partially signed transaction someone else built, which sighash flags change what you are agreeing to, and when to refuse outright.
 - [Review a transaction](https://bitcoinuniverseio.github.io/docs-wallet/tasks/review-a-transaction): How to read the approval screen in the order it is built, the four lines that matter most, and the ones that should make you reject.
 - [Security dashboard](https://bitcoinuniverseio.github.io/docs-wallet/tasks/security-dashboard): What the security dashboard tracks, what it can tell you, and the limits of what any dashboard can see.
@@ -94,7 +94,7 @@
 
 ## Help
 
-- [Frequently asked questions](https://bitcoinuniverseio.github.io/docs-wallet/help/faq): Direct answers to the questions people actually ask, including the ones with uncomfortable answers.
+- [Questions and answers](https://bitcoinuniverseio.github.io/docs-wallet/help/faq): Short answers about your words, your coins, phones and fees.
 - [Support and reporting](https://bitcoinuniverseio.github.io/docs-wallet/help/support): Where to ask a question, where to report a security issue, what to include, and the one thing nobody will ever ask you for.
 - [Troubleshooting](https://bitcoinuniverseio.github.io/docs-wallet/help/troubleshooting): The failures people actually hit, what each one means about your funds, and what to do about it.
 

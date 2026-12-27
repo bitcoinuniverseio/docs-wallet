@@ -190,7 +190,7 @@ export default defineConfig({
             { label: 'Watch-only wallets', slug: 'tasks/watch-only' },
             { label: 'Hardware wallets', slug: 'tasks/hardware-wallet' },
             { label: 'Security dashboard', slug: 'tasks/security-dashboard' },
-            { label: 'Locking and passwords', slug: 'tasks/lock-and-password' },
+            { label: 'Lock your wallet', slug: 'tasks/lock-and-password' },
           ],
         },
         {
