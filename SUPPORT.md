@@ -5,7 +5,7 @@
 - [Troubleshooting](https://bitcoinuniverseio.github.io/docs-wallet/help/troubleshooting)
 - [Frequently asked questions](https://bitcoinuniverseio.github.io/docs-wallet/help/faq)
 - [Known limitations](https://bitcoinuniverseio.github.io/docs-wallet/reference/known-limitations)
-- [Why an action is unavailable](https://bitcoinuniverseio.github.io/docs-wallet/assets/why-unavailable)
+- [Why an action is missing](https://bitcoinuniverseio.github.io/docs-wallet/assets/why-unavailable)
 
 ## Documentation problems
 

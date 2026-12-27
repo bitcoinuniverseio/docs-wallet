@@ -200,7 +200,7 @@ export default defineConfig({
             { label: 'What a digital artifact is', slug: 'assets/what-a-digital-artifact-is' },
             { label: 'What this release authorizes', slug: 'assets/support-state' },
             { label: 'The protocol registry', slug: 'assets/protocol-registry' },
-            { label: 'Why an action is unavailable', slug: 'assets/why-unavailable' },
+            { label: 'Why an action is missing', slug: 'assets/why-unavailable' },
             { label: 'Media and large portfolios', slug: 'assets/media-and-performance' },
             { label: 'Dogecoin marketplace', slug: 'assets/dogecoin-marketplace' },
             { label: 'Zcash market', slug: 'assets/zcash-market-listings' },
@@ -218,7 +218,7 @@ export default defineConfig({
         {
           label: 'Reference',
           items: [
-            { label: 'Supported features', slug: 'reference/supported-features' },
+            { label: 'What the wallet can do', slug: 'reference/supported-features' },
             { label: 'What it cannot do yet', slug: 'reference/known-limitations' },
             { label: 'Capability evidence', slug: 'reference/capability-evidence' },
             { label: 'Release notes', slug: 'reference/release-notes' },

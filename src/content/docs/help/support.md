@@ -24,7 +24,7 @@ Most questions have an answer already:
 - [Frequently asked questions](/docs-wallet/help/faq) covers the common questions.
 - [What it cannot do yet](/docs-wallet/reference/known-limitations) covers the things that are missing on
   purpose.
-- [Why an action is unavailable](/docs-wallet/assets/why-unavailable) covers "the screen says it is
+- [Why an action is missing](/docs-wallet/assets/why-unavailable) covers "the screen says it is
   not available".
 
 ## Documentation problems

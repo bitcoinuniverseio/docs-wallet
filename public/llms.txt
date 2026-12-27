@@ -69,7 +69,7 @@
 - [The protocol registry](https://bitcoinuniverseio.github.io/docs-wallet/assets/protocol-registry): Every protocol the wallet knows about, the chains it runs on, the operations the product intends, and what this release actually authorizes.
 - [What this release authorizes](https://bitcoinuniverseio.github.io/docs-wallet/assets/support-state): The generated answer to which protocol operations the documented Universe Wallet build authorizes, and why the number is what it is.
 - [What a digital artifact is](https://bitcoinuniverseio.github.io/docs-wallet/assets/what-a-digital-artifact-is): How an inscription, a token balance, and a rare satoshi actually exist on Bitcoin, and why that makes them fragile in an ordinary wallet.
-- [Why an action is unavailable](https://bitcoinuniverseio.github.io/docs-wallet/assets/why-unavailable): What the unavailable screen means, what it is not, and the list of things that will not change it.
+- [Why an action is missing](https://bitcoinuniverseio.github.io/docs-wallet/assets/why-unavailable): What a lock or "Not available yet" means, and what you can do about it.
 - [Buy and sell on the Zcash market](https://bitcoinuniverseio.github.io/docs-wallet/assets/zcash-market-listings): What the wallet shows before you buy or list a Zerdinal, ZRune or ZRC-20 token, and how to really end a listing.
 
 ## Safety
@@ -86,7 +86,7 @@
 - [Glossary](https://bitcoinuniverseio.github.io/docs-wallet/reference/glossary): The words this documentation uses, defined precisely, including the ones that mean something different here than elsewhere.
 - [What it cannot do yet](https://bitcoinuniverseio.github.io/docs-wallet/reference/known-limitations): What Universe Wallet cannot do today, and what you can do instead.
 - [Release notes](https://bitcoinuniverseio.github.io/docs-wallet/reference/release-notes): What changed between the wallet builds this documentation can verify, and what has and has not reached users.
-- [Supported features](https://bitcoinuniverseio.github.io/docs-wallet/reference/supported-features): What is present with no gate, what is present behind a release gate, and what does not exist at all in the documented Universe Wallet build.
+- [What the wallet can do](https://bitcoinuniverseio.github.io/docs-wallet/reference/supported-features): Everything Universe Wallet can do today, by task, with the guide for each one.
 
 ## Developers
 
