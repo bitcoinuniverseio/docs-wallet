@@ -711,6 +711,15 @@
   min-width: 30rem;
 }
 
+/* Drawn for a phone: fits without scrolling, and does not blow up on a desktop. */
+.u-figure__scroll > .u-dg--phone {
+  display: block;
+  min-width: 0;
+  width: 100%;
+  max-width: 24rem;
+  margin-inline: auto;
+}
+
 .u-dg {
   font-family: var(--sl-font);
 }

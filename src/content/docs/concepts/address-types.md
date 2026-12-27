@@ -53,4 +53,4 @@ consolidation of Native SegWit coins.
 ## Related
 
 - [Payment and asset addresses](/docs-wallet/concepts/addresses)
-- [Inputs, outputs, fees, change](/docs-wallet/concepts/inputs-outputs-fees)
+- [How coins and change work](/docs-wallet/concepts/inputs-outputs-fees)

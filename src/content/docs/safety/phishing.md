@@ -1,95 +1,40 @@
 ---
 title: Phishing and impostors
-description: The small number of attacks that account for almost all losses, the one rule that defeats most of them, and what the wallet does and does not filter.
+description: The one rule that stops most thefts, the six tricks people fall for, and what to do about each.
 sourceRepo: bitcoinuniverseio/wallet
-sourcePath: frontend/ui/pages/Phishing
+sourcePath: frontend/ui/pages/Phishing, frontend/ui/pages/Settings/SecurityDashboardScreen.tsx
 lifecycle: experimental
-lastVerified: 2026-09-01
+lastVerified: 2026-12-27
 ---
 
-## The one rule
+:::danger[Nobody ever needs your recovery phrase]
+Not support, not an upgrade, not an airdrop, not a check. Whoever asks for it wants to rob you. There is no exception.
+:::
 
-**Nobody legitimate ever needs your recovery phrase.**
+## Six tricks, six answers
 
-Not support. Not a verification step. Not a wallet upgrade. Not an airdrop claim. Not a migration
-tool. Not a security check. Not the person helping you recover funds. There is no exception, in any
-wallet, ever.
+| What happens | What you do |
+| --- | --- |
+| **A copy of the extension** asks you to import your phrase. | Install only from the [real store page](/docs-wallet/start/install). |
+| **"Support" writes to you first.** | Do not answer. Real support never writes first. [Contact us yourself](/docs-wallet/help/support). |
+| **A site looks right**, but one letter is different. | Open sites from your bookmarks. Trust the site name the wallet shows, not the page. |
+| **You are asked to sign** something you cannot read. | Reject it. [What a signature allows](/docs-wallet/concepts/what-a-signature-authorizes). |
+| **The address changes** after you paste it. | Compare the first and last characters every time. |
+| **"Only ten minutes left!"** | Take your time. The hurry is the trick. |
 
-If you follow only this rule, you avoid most of the ways people lose everything.
+The address of the real store page ends in this. A copy cannot have it:
 
-## The attacks that actually work
+```text
+fjalkkkbjffhgdoheannkodafhemfdba
+```
 
-### The counterfeit extension
+## Check a link first
 
-A store listing that copies the name, icon, and description. It asks you to import your phrase and
-takes everything the moment you do.
+Open **Settings**, then **Security**, then **Link checker**. It knows many bad sites, but not a brand new one. A link it
+does not know can still be dangerous.
 
-**Defence:** install only from the store listing with item id
-`fjalkkkbjffhgdoheannkodafhemfdba`. Names can be copied. Ids cannot. See
-[Install](/docs-wallet/start/install).
+When you open a known bad site, the wallet stops you with **This site may be unsafe**.
 
-### Support that contacts you first
+## It already happened
 
-Someone appears in a reply, a direct message, or a chat channel, offering to help with a problem you
-mentioned. They are friendly, they are competent, and eventually they need your phrase or a "sync
-code".
-
-**Defence:** real support never contacts you first and never needs your phrase. Go to
-[Support](/docs-wallet/help/support) yourself.
-
-### The look-alike site
-
-A site one character away from the real one, or a sponsored search result above it. Everything works
-until the signature request, which does something other than what the page says.
-
-**Defence:** bookmark the sites you use and reach them from your bookmarks. Read the origin line the
-wallet shows, which comes from the browser and cannot be faked by the page.
-
-### The unreadable signature
-
-A request that is raw data rather than readable text, or a transaction whose effect you cannot
-explain. Sometimes framed as "just verifying your wallet".
-
-**Defence:** if you cannot say in one sentence what the request does, reject it. See
-[What a signature allows](/docs-wallet/concepts/what-a-signature-authorizes).
-
-### The address swap
-
-Malware that replaces an address in your clipboard between copying and pasting. The ends often look
-plausible.
-
-**Defence:** compare the first four and last four characters after pasting, every time.
-
-### The urgent deadline
-
-A mint closing, a claim expiring, a compromise you must fix in the next ten minutes. Urgency exists to
-stop you reading.
-
-**Defence:** treat urgency itself as the warning. Nothing legitimate is destroyed by taking five
-minutes to check.
-
-## What the wallet does
-
-- Blocks known phishing domains through rules that ship inside the extension, applied locally rather
-  than by sending your browsing anywhere.
-- Screens signature request text for scam-language patterns and warns you.
-- Shows the origin the browser reports, not a name the page chose.
-- Provides a phishing URL checker in the security dashboard.
-
-## What the wallet cannot do
-
-- Recognise a site that is new, or convincing, or targeted at you specifically.
-- Tell whether the deal you are signing is a good one.
-- Stop you approving something after it warned you.
-
-Filtering catches the known. Your reading catches the rest.
-
-## If you already did
-
-Go to [If your wallet is compromised](/docs-wallet/safety/compromised-wallet). Speed matters more than
-diagnosis.
-
-## Related
-
-- [Security model](/docs-wallet/safety/security-model)
-- [Manage your sites](/docs-wallet/tasks/manage-connections)
+Do not look for the reason now. [Do these steps first](/docs-wallet/safety/compromised-wallet).

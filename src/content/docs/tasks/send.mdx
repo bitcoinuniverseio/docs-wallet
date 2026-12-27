@@ -8,7 +8,10 @@ lifecycle: not-released
 lastVerified: 2026-12-27
 ---
 
+import ExtensionCannotSend from '../../../components/ExtensionCannotSend.astro';
 import ShotSequence from '../../../components/shots/ShotSequence.astro';
+
+<ExtensionCannotSend />
 
 A payment cannot be undone. First time? [Start with a small test](/docs-wallet/start/first-send).
 
@@ -43,7 +46,7 @@ change.
 | **A very high fee** | Your balance is made of many small coins. Send less, or wait for a quieter time. |
 | **No change in the review** | The rest would go to the miners. Reject, unless you want that. |
 | **Pending for hours** | The fee was low. Wait. Do not send again. |
-| **Sending isn't available yet** | [Your version cannot send](/docs-wallet/assets/why-unavailable). Nothing was sent. |
+| **Sending isn't available yet** | The extension cannot send yet. Nothing was sent. Use the [Web Wallet](/docs-wallet/start/web-wallet). |
 
 :::note[Replaceable]
 This switch is off at first. It tells the network that you may replace the payment later, and some shops

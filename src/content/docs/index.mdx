@@ -31,7 +31,7 @@ import { resolve } from '../../lib/nav';
       <li><img src={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/chains/zcash.svg`} alt="" width="28" height="28" />Zcash</li>
       <li><img src={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/chains/fractal.svg`} alt="" width="28" height="28" />Fractal</li>
     </ul>
-    <p class="u-hero__fine">Free · No account<span class="u-hero__store"> · Store version 2.0.25 · <a href={resolve('/start/versions')}>Check my version</a></span></p>
+    <p class="u-hero__fine">Free · No account<span class="u-hero__store"> · Store version 2.0.26 · <a href={resolve('/start/versions')}>Check my version</a></span></p>
   </div>
   <div>
     <figure class="u-hero__device">
@@ -60,7 +60,7 @@ import { resolve } from '../../lib/nav';
 </ul>
 
 <p class="u-caution-line not-content">
-  {snapshot.supportedProtocolCount === 0 ? 'Protocol actions are off in this version.' : `${snapshot.supportedProtocolCount} of ${snapshot.protocolCount} protocols are on in this version.`}{' '}Your wallet screen is the final word.{' '}
+  The Chrome extension can receive, but cannot send yet. The web wallet can send bitcoin.{' '}
   <a href={resolve('/reference/supported-features')}>What works today</a>
 </p>
 
@@ -95,7 +95,7 @@ import { resolve } from '../../lib/nav';
   </div>
   <div class="u-fact">
     <dt>Chrome Web Store version</dt>
-    <dd>2.0.25</dd>
+    <dd>2.0.26</dd>
   </div>
   <div class="u-fact">
     <dt>Chains</dt>
@@ -140,8 +140,8 @@ import { resolve } from '../../lib/nav';
 
 <ul class="u-cards not-content">
   <li class="u-card">
-    <h3><a href={resolve('/reference/supported-features')}>Supported features</a></h3>
-    <p>What works, what is off, what does not exist.</p>
+    <h3><a href={resolve('/reference/supported-features')}>What the wallet can do</a></h3>
+    <p>Every task, with its guide.</p>
   </li>
   <li class="u-card">
     <h3><a href={resolve('/atlas/')}>Screen Atlas</a></h3>
@@ -160,7 +160,7 @@ import { resolve } from '../../lib/nav';
     <p>All {snapshot.protocolCount} protocols and their status.</p>
   </li>
   <li class="u-card">
-    <h3><a href={resolve('/reference/known-limitations')}>Known limitations</a></h3>
+    <h3><a href={resolve('/reference/known-limitations')}>What it cannot do yet</a></h3>
     <p>Every limit, stated plainly.</p>
   </li>
   <li class="u-card">

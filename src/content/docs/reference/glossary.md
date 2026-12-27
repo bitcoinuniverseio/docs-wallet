@@ -40,7 +40,7 @@ signatures. Never permission to spend. See
 **Dust.** An output too small to be worth spending, because spending it would cost more than it holds.
 
 **Gate.** A condition a screen sits behind. A protocol gate opens only when the release authorized
-that operation. See [Why an action is unavailable](/docs-wallet/assets/why-unavailable).
+that operation. See [Why an action is missing](/docs-wallet/assets/why-unavailable).
 
 **Idle window.** How long a connection survives without use. Resets on every use. 24 hours, 7 days,
 30 days as the default, or until you disconnect.
@@ -85,7 +85,7 @@ interchangeable with mainnet.
 anyone.
 
 **UTXO, unspent transaction output.** A coin you own that has not yet been spent. What "your balance"
-is actually made of. See [Inputs, outputs, fees, change](/docs-wallet/concepts/inputs-outputs-fees).
+is actually made of. See [How coins and change work](/docs-wallet/concepts/inputs-outputs-fees).
 
 **Virtual byte, vB.** The unit transaction size is measured in for fee purposes.
 

@@ -164,7 +164,7 @@ export default defineConfig({
           items: [
             { label: 'Payment and asset addresses', slug: 'concepts/addresses' },
             { label: 'Address types', slug: 'concepts/address-types' },
-            { label: 'Inputs, outputs, fees, change', slug: 'concepts/inputs-outputs-fees' },
+            { label: 'How coins and change work', slug: 'concepts/inputs-outputs-fees' },
             { label: 'Protected coins', slug: 'concepts/protected-outputs' },
             { label: 'What a signature allows', slug: 'concepts/what-a-signature-authorizes' },
             { label: 'What a site can see', slug: 'concepts/connections' },
@@ -190,7 +190,7 @@ export default defineConfig({
             { label: 'See your payments', slug: 'tasks/activity' },
             { label: 'Watch-only wallets', slug: 'tasks/watch-only' },
             { label: 'Hardware wallets', slug: 'tasks/hardware-wallet' },
-            { label: 'Security dashboard', slug: 'tasks/security-dashboard' },
+            { label: 'Security screen', slug: 'tasks/security-dashboard' },
             { label: 'Lock your wallet', slug: 'tasks/lock-and-password' },
           ],
         },
@@ -200,7 +200,7 @@ export default defineConfig({
             { label: 'What a digital artifact is', slug: 'assets/what-a-digital-artifact-is' },
             { label: 'What this release authorizes', slug: 'assets/support-state' },
             { label: 'The protocol registry', slug: 'assets/protocol-registry' },
-            { label: 'Why an action is unavailable', slug: 'assets/why-unavailable' },
+            { label: 'Why an action is missing', slug: 'assets/why-unavailable' },
             { label: 'Media and large portfolios', slug: 'assets/media-and-performance' },
             { label: 'Dogecoin marketplace', slug: 'assets/dogecoin-marketplace' },
             { label: 'Zcash market', slug: 'assets/zcash-market-listings' },
@@ -209,7 +209,7 @@ export default defineConfig({
         {
           label: 'Safety',
           items: [
-            { label: 'Security model', slug: 'safety/security-model' },
+            { label: 'How your wallet is protected', slug: 'safety/security-model' },
             { label: 'Phishing and impostors', slug: 'safety/phishing' },
             { label: 'If your wallet is compromised', slug: 'safety/compromised-wallet' },
             { label: 'Privacy', slug: 'safety/privacy' },
@@ -218,8 +218,8 @@ export default defineConfig({
         {
           label: 'Reference',
           items: [
-            { label: 'Supported features', slug: 'reference/supported-features' },
-            { label: 'Known limitations', slug: 'reference/known-limitations' },
+            { label: 'What the wallet can do', slug: 'reference/supported-features' },
+            { label: 'What it cannot do yet', slug: 'reference/known-limitations' },
             { label: 'Capability evidence', slug: 'reference/capability-evidence' },
             { label: 'Release notes', slug: 'reference/release-notes' },
             { label: 'Glossary', slug: 'reference/glossary' },

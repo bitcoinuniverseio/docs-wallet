@@ -1,0 +1,72 @@
+---
+title: Install
+description: Add the real Universe Wallet to Chrome in a minute, or open the Web Wallet on your phone.
+sourceRepo: bitcoinuniverseio/wallet
+sourcePath: frontend/build/_raw/manifest/_base_v3.json, frontend/build/_raw/manifest/chrome.json, docs/STORE-LISTING.md
+lifecycle: experimental
+lastVerified: 2026-12-27
+---
+
+import ShotSequence from '../../../components/shots/ShotSequence.astro';
+
+<ShotSequence
+  steps={[
+    {
+      label: '1. Open the store page',
+      points: [
+        { title: 'Use the link below', text: 'Not a search result, not a link from a chat.' },
+        { title: 'Check the address', text: 'It ends in the letters below.' },
+        { title: 'Press Add to Chrome', text: 'Then pin the icon to your toolbar.' },
+      ],
+    },
+    { label: '2. Open the wallet', captureId: 'welcome--dark--400' },
+  ]}
+/>
+
+**[Open the store page](https://chromewebstore.google.com/detail/universe-bitcoin-wallet/fjalkkkbjffhgdoheannkodafhemfdba)**.
+Its address ends in this. A copy cannot have it:
+
+```text
+fjalkkkbjffhgdoheannkodafhemfdba
+```
+
+:::danger[Never install a wallet someone sends you]
+No file, no "beta", no other site. That is how most people lose everything.
+:::
+
+## On which device?
+
+| You use | Take |
+| --- | --- |
+| **Chrome** on a computer | The extension. Chrome 114 or newer. |
+| **Edge, Brave or Opera** | The same extension, from the same page. |
+| **Firefox or Safari** | The [Web Wallet](https://wallet.bitcoinuniverse.io/). |
+| **iPhone or Android** | The [Web Wallet](https://wallet.bitcoinuniverse.io/). There is no app in the App Store or on Google Play yet. |
+
+## If something is off
+
+| You see | Do this |
+| --- | --- |
+| Other letters in the address | Do not install it. It is a copy. |
+| "Needs a newer version" | Update your browser. |
+| An empty window | [Troubleshooting](/docs-wallet/help/troubleshooting) |
+| You typed your phrase into a copy | [Move your money now](/docs-wallet/safety/compromised-wallet) |
+
+<details>
+<summary>What the extension may do in your browser</summary>
+
+| Chrome asks for | Because |
+| --- | --- |
+| Access to all sites | Any site could ask to connect. It gets nothing before you agree. |
+| Storage | Your locked wallet and settings stay on your device. |
+| Blocking pages | It stops known bad sites. |
+| Side panel | The wallet can stay open beside a page. |
+| Alarms | It can lock itself on time. |
+| Talking to another program | Only if you set up the Zcash companion. |
+
+</details>
+
+## Next
+
+- [Create a wallet](/docs-wallet/start/create-a-wallet)
+- [Bring in a wallet you already have](/docs-wallet/start/import-a-wallet)
