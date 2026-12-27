@@ -190,7 +190,7 @@ export default defineConfig({
             { label: 'See your payments', slug: 'tasks/activity' },
             { label: 'Watch-only wallets', slug: 'tasks/watch-only' },
             { label: 'Hardware wallets', slug: 'tasks/hardware-wallet' },
-            { label: 'Security dashboard', slug: 'tasks/security-dashboard' },
+            { label: 'Security screen', slug: 'tasks/security-dashboard' },
             { label: 'Lock your wallet', slug: 'tasks/lock-and-password' },
           ],
         },
@@ -209,7 +209,7 @@ export default defineConfig({
         {
           label: 'Safety',
           items: [
-            { label: 'Security model', slug: 'safety/security-model' },
+            { label: 'How your wallet is protected', slug: 'safety/security-model' },
             { label: 'Phishing and impostors', slug: 'safety/phishing' },
             { label: 'If your wallet is compromised', slug: 'safety/compromised-wallet' },
             { label: 'Privacy', slug: 'safety/privacy' },

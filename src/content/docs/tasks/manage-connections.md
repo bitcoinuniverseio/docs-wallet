@@ -48,4 +48,4 @@ If you lost something, go to [If your wallet is compromised](/docs-wallet/safety
 ## Next
 
 - [What a site can see](/docs-wallet/concepts/connections)
-- [Security dashboard](/docs-wallet/tasks/security-dashboard)
+- [Security screen](/docs-wallet/tasks/security-dashboard)

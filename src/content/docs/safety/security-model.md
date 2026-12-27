@@ -1,89 +1,38 @@
 ---
-title: Security model
-description: Where your keys live, what protects them, what Universe can and cannot do, and which decisions stay yours no matter what the product does.
+title: How your wallet is protected
+description: Where your keys are, what the wallet stops for you, and the three things only you can protect.
 sourceRepo: bitcoinuniverseio/wallet
-sourcePath: backend/service/keyring, docs/WALLET-SECURITY-AUDIT-2026-08-03.md
+sourcePath: backend/service/keyring, backend/shared/constant/auto-lock.ts, frontend/ui/pages/Settings/SecurityDashboardScreen.tsx
 lifecycle: experimental
-lastVerified: 2026-09-01
+lastVerified: 2026-12-27
 ---
 
-## Where your keys live
+Your recovery phrase and keys are made on your device, locked with your password, and stay there. Universe never gets
+them. With a [hardware wallet](/docs-wallet/tasks/hardware-wallet) they never even reach your computer.
 
-Your recovery phrase and private keys are generated inside the extension, encrypted with your
-password, and stored only on your device. They are never sent to Universe or to anyone else. Signing
-happens inside the extension, or on your hardware device for hardware accounts.
+So nobody at Universe can move, freeze or bring back your money, and nobody can undo a confirmed payment.
 
-## What Universe can do
+## What the wallet does for you
 
-- Serve chain data, asset indexes, and media from Universe-operated infrastructure.
-- Block known phishing sites before they load, and screen signature requests for scam language.
-- Ship releases in which each protocol action is enabled only with current, verified, end-to-end
-  evidence.
+| Protection | How it works |
+| --- | --- |
+| **It locks itself** | After 30 minutes. **5 minutes** is safer: [change it](/docs-wallet/tasks/lock-and-password). |
+| **It asks every time** | No site can spend or sign without your approval. |
+| **It guards inscriptions and tokens** | Their coins never pay for something else. [Protected coins](/docs-wallet/concepts/protected-outputs) |
+| **It notices a switch** | If a request changes after you saw it, it stops with **Request replaced**. |
+| **It blocks known bad sites** | On your device, without telling anyone what you visit. |
 
-## What Universe cannot do
+You can turn on more: **Trusted addresses** and **Send limits** are in the [Security screen](/docs-wallet/tasks/security-dashboard).
 
-- Move, freeze, or recover your funds.
-- Reverse a confirmed transaction. Nobody can.
-- Restore a lost recovery phrase. There is no account, no reset email, and no support override.
+## What only you can protect
 
-:::danger[Anyone claiming to be Universe support and asking for your phrase is committing fraud]
-There is no scenario, no upgrade, no verification, and no recovery procedure that requires your
-recovery phrase to be given to anyone. See [Phishing and impostors](/docs-wallet/safety/phishing).
+- **The paper with your phrase.** Who reads it, owns your money.
+- **Your computer.** A virus can use a wallet that is unlocked. For larger amounts, use a hardware wallet.
+- **Your yes.** The wallet shows what a request does. If you cannot say it in one sentence, reject it.
+
+:::caution[Signed is signed]
+An offer you signed stays valid until its coin is spent or it expires, even if you disconnect the site.
+[How to end one](/docs-wallet/concepts/what-a-signature-authorizes)
 :::
 
-## The defences in the product
-
-**Password and auto-lock.** The wallet locks itself after your chosen idle time, from 30 seconds to 4
-hours. The default is 30 minutes, and the lock-time screen recommends 5 minutes. **Lock now** sits
-at the bottom of Settings.
-
-**Approval on everything.** No connected site can spend or sign without a request you read and accept.
-See [What a site can see](/docs-wallet/concepts/connections).
-
-**Asset-aware spending.** Coins carrying assets never fund ordinary payments. See
-[Protected coins](/docs-wallet/concepts/protected-outputs).
-
-**Request integrity.** An approval is bound to the exact request that opened it. Approval authority is
-computed once per request identity and re-checked synchronously at every signing entry point. A
-request that changed after you saw it is blocked as **Request replaced**, rather than signed.
-
-**Optional hard limits.** Whitelists and spending caps, available in the security dashboard and
-enforced by the send flow. Off by default.
-
-**Raw-data signing off by default.** Enabling it requires a typed confirmation. See
-[Sign a message](/docs-wallet/tasks/sign-a-message).
-
-**Evidence-gated releases.** An operation reaches you only when the exact build carries current
-qualification evidence for the complete path. See
-[Capability evidence](/docs-wallet/reference/capability-evidence).
-
-## What the model does not cover
-
-Be clear about the boundary, because a security model that implies more than it delivers is worse than
-none.
-
-- **A compromised computer.** Malware with access to your browser profile and your keystrokes can
-  reach an unlocked wallet. Hardware signing raises this bar considerably. See
-  [Hardware wallets](/docs-wallet/tasks/hardware-wallet).
-- **Your recovery phrase on paper.** Nothing in software protects a piece of paper.
-- **A signature you gave deliberately.** The wallet can make a request readable. It cannot decide for
-  you whether the deal is a good one.
-- **An outstanding partial signature.** Once given, it can be completed by anyone holding it while the
-  coin is unspent. See
-  [What a signature allows](/docs-wallet/concepts/what-a-signature-authorizes).
-- **Another wallet using the same phrase.** Protections here are Universe Wallet behaviours, not
-  properties of your keys.
-
-## The decisions that stay yours
-
-The product cannot protect the phrase written on your paper, the address you paste, or the request you
-approve without reading. Its job is to make each of those decisions clear at the moment you take it.
-The words in the review are chosen so that you can explain what will happen before you sign.
-
-If you cannot explain what a request does, that is the signal to reject it.
-
-## Related
-
-- [If your wallet is compromised](/docs-wallet/safety/compromised-wallet)
-- [Privacy](/docs-wallet/safety/privacy)
-- [Security dashboard](/docs-wallet/tasks/security-dashboard)
+Using the same phrase in another wallet too? None of this protects you there.

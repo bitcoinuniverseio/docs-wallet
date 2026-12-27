@@ -1,0 +1,50 @@
+---
+title: Receive for the first time
+description: Share your address, start with a small amount, and know when the money is yours.
+sourceRepo: bitcoinuniverseio/wallet
+sourcePath: frontend/ui/pages/Wallet/ReceiveScreen/index.tsx
+lifecycle: experimental
+lastVerified: 2026-12-27
+---
+
+import ShotSequence from '../../../components/shots/ShotSequence.astro';
+
+Are your 12 words on paper? If not, [do that first](/docs-wallet/start/back-up).
+
+<ShotSequence
+  steps={[
+    { label: '1. Tap Receive', captureId: 'home-populated--dark--400' },
+    { label: '2. Share the code or address', captureId: 'receive--dark--400' },
+    {
+      label: '3. Start small',
+      points: [
+        { title: 'Compare both ends', text: 'The sender should see the same first and last characters.' },
+        { title: 'Try a small amount', text: 'Send the rest when it has arrived.' },
+        { title: 'Pending, then confirmed', text: 'Once it is confirmed, it is yours.' },
+      ],
+    },
+  ]}
+/>
+
+## Is it the right address?
+
+| It starts with | It is for |
+| --- | --- |
+| `bc1`, `3` or `1` | Bitcoin |
+| `tb1`, `m`, `n` or `2` | Bitcoin test networks. This is play money. |
+
+:::caution[Wrong coin, money gone]
+Money sent to an address of another coin or network does not come back. Pick the right one in the wallet first.
+:::
+
+Signet and Testnet4 addresses look the same. Check which one is open in the wallet.
+
+## If it does not arrive
+
+| You see | Do this |
+| --- | --- |
+| Nothing at all | Ask the sender for the transaction ID and check which address was paid. |
+| **Pending** for a long time | The sender's fee was low. Wait. |
+| Less than expected | The sender took the fee out of the amount. |
+| Bitcoin you cannot spend | It carries an inscription or token. [Why it is protected](/docs-wallet/concepts/protected-outputs) |
+| The bitcoin, but not the token | Tokens can take longer to show. |
